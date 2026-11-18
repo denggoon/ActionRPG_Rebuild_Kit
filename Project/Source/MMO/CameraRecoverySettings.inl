@@ -1,0 +1,13 @@
+// 버전 3 이하 파일의 새 자동 구도 기능은 꺼진 상태로 보충한다.
+CAMERA_REVIEW_SETTING(RecoveryPolicy, "충돌 대응 방식", "가림 대응 · 기본", 0, 1, 1, _cameraOcclusion->_collisionPolicy, 0)
+CAMERA_REVIEW_SETTING(RecoveryMinimum, "충돌 보정 최소 거리 (cm)", "가림 대응 · 기본", 80, 600, 10, _cameraOcclusion->_minimumDistance, 220)
+CAMERA_REVIEW_SETTING(RecoveryFadeTrigger, "구조물 걷어내기 시작", "시야 확보 · 자동 대처", 0, 1, 1, _cameraOcclusion->_fadeTrigger, 0)
+CAMERA_REVIEW_SETTING(RecoveryHighView, "높은 구도 전환 허용", "시야 확보 · 자동 대처", 0, 1, 1, _cameraOcclusion->_highViewEnabled, 0)
+CAMERA_REVIEW_SETTING(RecoverySafetyRadius, "카메라 안전 반경 (cm)", "카메라 충돌 · 고급", 5, 30, 1, _cameraOcclusion->_safetyRadius, 12)
+CAMERA_REVIEW_SETTING(RecoveryApproachMargin, "추가 접근 여유 (cm)", "카메라 충돌 · 고급", 0, 40, 1, _cameraOcclusion->_approachMargin, 12)
+CAMERA_REVIEW_SETTING(RecoveryHighAngle, "최대 내려다보는 각도 (도)", "높은 구도 · 고급", 45, 85, 1, _cameraOcclusion->_highViewAngle, 75)
+CAMERA_REVIEW_SETTING(RecoveryHighHeight, "최대 추가 높이 (cm)", "높은 구도 · 고급", 50, 500, 10, _cameraOcclusion->_highViewHeight, 200)
+CAMERA_REVIEW_SETTING(RecoveryHighDelay, "높은 구도 전환 대기 (초)", "높은 구도 · 고급", 0.1F, 2, 0.05F, _cameraOcclusion->_highViewDelay, 0.35F)
+CAMERA_REVIEW_SETTING(RecoveryHold, "보정 구도 최소 유지 (초)", "전환과 복귀 · 고급", 0.2F, 2, 0.1F, _cameraOcclusion->_minimumHold, 0.8F)
+CAMERA_REVIEW_SETTING(RecoveryReturn, "원래 구도 복귀 시간 (초)", "전환과 복귀 · 고급", 0.2F, 3, 0.1F, _cameraOcclusion->_returnTime, 1.2F)
+CAMERA_REVIEW_SETTING(RecoveryTransition, "보정 구도 전환 시간 (초)", "전환과 복귀 · 고급", 0.1F, 2, 0.05F, _cameraOcclusion->_transitionTime, 0.35F)

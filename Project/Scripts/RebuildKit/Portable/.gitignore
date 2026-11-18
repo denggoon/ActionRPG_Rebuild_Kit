@@ -1,0 +1,15 @@
+# 언리얼 빌드 파일과 편집기 캐시
+/Project/Binaries/
+/Project/DerivedDataCache/
+/Project/Intermediate/
+/Project/Saved/
+/Project/Plugins/**/Binaries/
+/Project/Plugins/**/Intermediate/
+
+# 개발 도구에서 생성하는 로컬 파일
+.vs/
+*.sln
+*.slnx
+*.suo
+__pycache__/
+*.pyc

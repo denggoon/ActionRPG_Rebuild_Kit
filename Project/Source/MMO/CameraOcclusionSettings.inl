@@ -1,0 +1,17 @@
+// 이전 파일에 없던 가림 기능은 불러올 때 꺼진 상태로 보충한다.
+CAMERA_REVIEW_SETTING(OcclusionDisplay, "캐릭터 가림 표시", "시야 확보 · 자동 대처", 0, 4, 1, _cameraOcclusionDisplay, 0)
+CAMERA_REVIEW_SETTING(OcclusionFade, "구조물 걷어내기 허용", "시야 확보 · 자동 대처", 0, 1, 1, _cameraOcclusion->_fadeEnabled, 0)
+CAMERA_REVIEW_SETTING(OcclusionMode, "걷어내기 방식", "가림 대응 · 세부 조정", 0, 2, 1, _cameraOcclusion->_fadeMode, 0)
+CAMERA_REVIEW_SETTING(OcclusionRadius, "반경 (cm)", "시야 확보 · 자동 대처", 30, 250, 5, _cameraOcclusion->_cutoutRadius, 90)
+CAMERA_REVIEW_SETTING(OcclusionOpacity, "최소 불투명도", "시야 확보 · 자동 대처", 0, 1, 0.01F, _cameraOcclusion->_minimumOpacity, 0.2F)
+CAMERA_REVIEW_SETTING(OcclusionDuration, "전환 시간 (초)", "시야 확보 · 자동 대처", 0.05F, 2, 0.05F, _cameraOcclusion->_fadeDuration, 0.25F)
+CAMERA_REVIEW_SETTING(OcclusionClearDelay, "가림 해제 대기 (초)", "가림 대응 · 세부 조정", 0, 2, 0.05F, _cameraOcclusion->_clearDelay, 0.15F)
+CAMERA_REVIEW_SETTING(OcclusionProbe, "가림 감지 반경 (cm)", "가림 대응 · 세부 조정", 5, 60, 1, _cameraOcclusion->_probeRadius, 20)
+CAMERA_REVIEW_SETTING(OcclusionZone, "지정 구역의 지붕·앞벽 숨기기", "시야 확보 · 자동 대처", 0, 1, 1, _cameraOcclusion->_zoneEnabled, 0)
+CAMERA_REVIEW_SETTING(OcclusionSilhouette, "가려진 PC 실루엣 표시", "시야 확보 · 자동 대처", 0, 1, 1, _cameraOcclusion->_silhouetteEnabled, 0)
+CAMERA_REVIEW_SETTING(OcclusionSilhouetteStrength, "PC 실루엣 강도", "시야 확보 · 자동 대처", 0, 1, 0.05F, _cameraOcclusion->_silhouetteStrength, 0.65F)
+CAMERA_REVIEW_SETTING(OcclusionAvoid, "좌우 시점 회피 허용", "시야 확보 · 자동 대처", 0, 1, 1, _cameraOcclusion->_avoidEnabled, 0)
+CAMERA_REVIEW_SETTING(OcclusionAvoidAngle, "최대 회피 각도 (도)", "가림 대응 · 세부 조정", 5, 60, 1, _cameraOcclusion->_avoidAngle, 35)
+CAMERA_REVIEW_SETTING(OcclusionAvoidDelay, "회피 시작 대기 (초)", "가림 대응 · 세부 조정", 0.1F, 3, 0.1F, _cameraOcclusion->_avoidDelay, 0.4F)
+CAMERA_REVIEW_SETTING(OcclusionAvoidSpeed, "회피·복귀 속도 (도/초)", "가림 대응 · 세부 조정", 5, 120, 1, _cameraOcclusion->_avoidSpeed, 40)
+#include "CameraRecoverySettings.inl"

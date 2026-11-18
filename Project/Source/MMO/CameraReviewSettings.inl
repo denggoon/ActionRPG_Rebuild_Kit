@@ -1,0 +1,22 @@
+// 기존 파일을 불러올 때 사용할 새 항목의 기본값도 함께 관리한다.
+CAMERA_REVIEW_SETTING(AutoAngle, "줌 자동 각도 조정", "줌 각도 연출", 0.0F, 1.0F, 1.0F, _zoomAutoAngle, 0.0F)
+CAMERA_REVIEW_SETTING(AngleStart, "변화 시작 (%)", "줌 각도 연출", -100.0F, 99.0F, 1.0F, _zoomAngleStart, 30.0F)
+CAMERA_REVIEW_SETTING(AngleEnd, "변화 완료 (%)", "줌 각도 연출", -99.0F, 100.0F, 1.0F, _zoomAngleEnd, 80.0F)
+CAMERA_REVIEW_SETTING(AngleMode, "각도 지정 방식", "줌 각도 연출", 0.0F, 1.0F, 1.0F, _zoomAngleMode, 0.0F)
+CAMERA_REVIEW_SETTING(AngleTarget, "최종 시선 각도 (도)", "줌 각도 연출", -60.0F, 85.0F, 1.0F, _zoomAngleTarget, 10.0F)
+CAMERA_REVIEW_SETTING(AngleDelta, "시선 변화량 (도)", "줌 각도 연출", -80.0F, 80.0F, 1.0F, _zoomAngleDelta, -20.0F)
+CAMERA_REVIEW_SETTING(AngleCurve, "변화 곡선", "줌 각도 연출", 0.0F, 3.0F, 1.0F, _zoomAngleCurve, 1.0F)
+CAMERA_REVIEW_SETTING(AngleSpeed, "최대 각도 속도 (도/초)", "줌 각도 연출", 1.0F, 360.0F, 1.0F, _zoomAngleSpeed, 90.0F)
+CAMERA_REVIEW_SETTING(ManualPolicy, "직접 회전했을 때", "줌 각도 연출", 0.0F, 1.0F, 1.0F, _zoomManualPolicy, 0.0F)
+CAMERA_REVIEW_SETTING(ReturnPolicy, "줌아웃 시 각도", "줌 각도 연출", 0.0F, 1.0F, 1.0F, _zoomReturnPolicy, 0.0F)
+CAMERA_REVIEW_SETTING(TrackHorizontal, "수평 추적 속도 (1/초)", "추적과 충돌 · 고급", 0.0F, 30.0F, 0.1F, _cameraTrackHorizontal, 0.0F)
+CAMERA_REVIEW_SETTING(TrackVertical, "수직 추적 속도 (1/초)", "추적과 충돌 · 고급", 0.0F, 30.0F, 0.1F, _cameraTrackVertical, 0.0F)
+CAMERA_REVIEW_SETTING(CollisionEnabled, "구조물 내부 진입 방지", "가림 대응 · 기본", 0.0F, 1.0F, 1.0F, _cameraCollisionEnabled, 0.0F)
+CAMERA_REVIEW_SETTING(CollisionIn, "충돌 접근 속도 (1/초)", "카메라 충돌 · 고급", 1.0F, 60.0F, 0.1F, _cameraCollisionIn, 30.0F)
+CAMERA_REVIEW_SETTING(CollisionOut, "충돌 후 복귀 속도 (1/초)", "카메라 충돌 · 고급", 0.1F, 30.0F, 0.1F, _cameraCollisionOut, 5.0F)
+#include "CameraOcclusionSettings.inl"
+CAMERA_REVIEW_SETTING(LockWeight, "주목 대상 비중 (%)", "주목 시점 · 고급", 0.0F, 100.0F, 1.0F, _cameraLockWeight, 40.0F)
+CAMERA_REVIEW_SETTING(InvertY, "상하 마우스 반전", "입력 · 고급", 0.0F, 1.0F, 1.0F, _cameraInvertY, 0.0F)
+
+CAMERA_REVIEW_SETTING(Projection, "투영 방식", "투영과 렌즈", 0.0F, 1.0F, 1.0F, _cameraProjectionMode, 0.0F)
+CAMERA_REVIEW_SETTING(OrthoWidth, "직교 기준 폭 (cm)", "투영과 렌즈", 200.0F, 20000.0F, 10.0F, _cameraOrthoWidth, 1900.0F)

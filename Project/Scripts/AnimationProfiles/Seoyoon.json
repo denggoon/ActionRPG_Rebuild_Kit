@@ -1,0 +1,18 @@
+{
+  "blueprint_name": "ABP_SeoyoonLocomotion",
+  "blend_space_name": "BS_SeoyoonMovement",
+  "anim_instance_class": "/Script/MMO.CharacterLocomotionAnimInstance",
+  "walk_speed": 180.0,
+  "run_speed": 450.0,
+  "posture": {
+    "neck_bone": "neck",
+    "head_bone": "Head",
+    "face_marker_bone": "headfront",
+    "neck_forward_ratio": 0.0875,
+    "gaze_motion_scale": 0.2,
+    "head_roll_motion_scale": 0.0,
+    "gaze_offset_degrees": 2.0,
+    "minimum_gaze_degrees": -5.0,
+    "maximum_gaze_degrees": 8.0
+  }
+}

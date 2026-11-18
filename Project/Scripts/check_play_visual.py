@@ -1,0 +1,10 @@
+import unreal
+world = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).get_game_world()
+pawn = unreal.GameplayStatics.get_player_character(world, 0)
+print("실제 재질", pawn.mesh.get_material(0))
+print("오버라이드", pawn.mesh.get_editor_property("override_materials"))
+print("현재 메시", pawn.mesh.get_skeletal_mesh_asset())
+print("애니메이션", pawn.mesh.get_editor_property("animation_data"))
+camera = pawn.get_component_by_class(unreal.CameraComponent)
+camera.set_field_of_view(25)
+pawn.mesh.set_material(0, unreal.load_asset("/Game/Ported/TestLevel/M_SeoyoonSurface"))
