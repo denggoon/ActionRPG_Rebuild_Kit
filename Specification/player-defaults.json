@@ -1,0 +1,94 @@
+{
+  "values": {
+    "_idleAnimation": "/Game/Characters/Seoyoon/Locomotion/Animations/A_Seoyoon_Idle.A_Seoyoon_Idle",
+    "_runAnimation": "/Game/Characters/Seoyoon/Locomotion/Animations/A_Seoyoon_Run.A_Seoyoon_Run",
+    "_jumpAnimation": "/Game/Characters/Seoyoon/Locomotion/Animations/A_Seoyoon_JumpStart.A_Seoyoon_JumpStart"
+  },
+  "components": [
+    {
+      "name": "CollisionCylinder",
+      "class": "CapsuleComponent"
+    },
+    {
+      "name": "Arrow",
+      "class": "ArrowComponent"
+    },
+    {
+      "name": "CharMoveComp",
+      "class": "CharacterMovementComponent"
+    },
+    {
+      "name": "CharacterMesh0",
+      "class": "SkeletalMeshComponent",
+      "skeletal_mesh_asset": "/Game/Characters/Seoyoon/SecondaryMotion/Seoyoon_SecondaryMotion/SkeletalMeshes/Seoyoon_SecondaryMotion.Seoyoon_SecondaryMotion",
+      "anim_class": "/Game/Characters/Seoyoon/Locomotion/ABP_SeoyoonLocomotion.ABP_SeoyoonLocomotion_C"
+    },
+    {
+      "name": "PlayerAppearance",
+      "class": "PlayerAppearanceComponent"
+    },
+    {
+      "name": "WadingMovement",
+      "class": "WadingMovementComponent"
+    },
+    {
+      "name": "ScreenshotMode",
+      "class": "ScreenshotModeComponent"
+    },
+    {
+      "name": "GraphicsSettings",
+      "class": "GraphicsSettingsComponent"
+    },
+    {
+      "name": "CharacterCombat",
+      "class": "CharacterCombatComponent",
+      "_attackSet": "/Game/Characters/Seoyoon/Combat/DA_SeoyoonAttacks.DA_SeoyoonAttacks"
+    },
+    {
+      "name": "CharacterGuard",
+      "class": "CharacterGuardComponent",
+      "_settings": "/Game/Combat/Guard/DA_CharacterGuard.DA_CharacterGuard"
+    },
+    {
+      "name": "CombatHitDetection",
+      "class": "CombatHitDetectionComponent"
+    },
+    {
+      "name": "CharacterDodge",
+      "class": "CharacterDodgeComponent"
+    },
+    {
+      "name": "CharacterTargeting",
+      "class": "CharacterTargetingComponent",
+      "_settings": "/Game/Combat/Targeting/DA_TargetingSettings.DA_TargetingSettings"
+    },
+    {
+      "name": "QuestProgress",
+      "class": "QuestProgressComponent"
+    },
+    {
+      "name": "IdleVariation",
+      "class": "IdleVariationComponent"
+    },
+    {
+      "name": "CombatHealth",
+      "class": "CombatHealthComponent"
+    },
+    {
+      "name": "CharacterGarmentContact",
+      "class": "CharacterGarmentContactComponent"
+    },
+    {
+      "name": "CameraArm",
+      "class": "SpringArmComponent"
+    },
+    {
+      "name": "Camera",
+      "class": "CameraComponent"
+    },
+    {
+      "name": "CameraOcclusion",
+      "class": "CameraOcclusionComponent"
+    }
+  ]
+}

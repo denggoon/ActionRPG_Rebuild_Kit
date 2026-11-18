@@ -1,0 +1,27 @@
+[
+  {
+    "name": "DwarfIdle",
+    "length": 7.0,
+    "montage": "/Game/Characters/Seoyoon/IdleVariations/Montages/AM_Seoyoon_DwarfIdle.AM_Seoyoon_DwarfIdle"
+  },
+  {
+    "name": "DwarfIdleOne",
+    "length": 2.0,
+    "montage": "/Game/Characters/Seoyoon/IdleVariations/Montages/AM_Seoyoon_DwarfIdleOne.AM_Seoyoon_DwarfIdleOne"
+  },
+  {
+    "name": "DwarfIdleTwo",
+    "length": 4.433333396911621,
+    "montage": "/Game/Characters/Seoyoon/IdleVariations/Montages/AM_Seoyoon_DwarfIdleTwo.AM_Seoyoon_DwarfIdleTwo"
+  },
+  {
+    "name": "Happy",
+    "length": 10.0,
+    "montage": "/Game/Characters/Seoyoon/IdleVariations/Montages/AM_Seoyoon_Happy.AM_Seoyoon_Happy"
+  },
+  {
+    "name": "Bashful",
+    "length": 11.0,
+    "montage": "/Game/Characters/Seoyoon/IdleVariations/Montages/AM_Seoyoon_Bashful.AM_Seoyoon_Bashful"
+  }
+]

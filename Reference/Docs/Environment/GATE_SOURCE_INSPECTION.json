@@ -1,0 +1,59 @@
+[
+  {
+    "actor": "/Game/Levels/MainSet08_MMO.MainSet08_MMO:PersistentLevel.StaticMeshActor_7",
+    "label": "Meshy_StaticMesh_Meshy_Model_Import0004",
+    "mesh": "/Game/Backgrounds/MainSet08/MeshyImports/castle-gateA/Meshy_Model_Import0004.Meshy_Model_Import0004",
+    "transform": "<Struct 'Transform' (0x000001D8539B5770) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: 0.000000, y: 0.000000, z: 0.000000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+    "origin": [
+      -0.019252777099609375,
+      -0.1514453887939453,
+      0.06435012817382812
+    ],
+    "extent": [
+      95.0483512878418,
+      27.553651809692383,
+      50.140254974365234
+    ],
+    "materials": [
+      "/Game/Backgrounds/MainSet08/MeshyImports/castle-gateA/Meshy_Model_Import0004_Mat.Meshy_Model_Import0004_Mat"
+    ]
+  },
+  {
+    "actor": "/Game/Levels/MainSet08_MMO.MainSet08_MMO:PersistentLevel.StaticMeshActor_9",
+    "label": "castle-gateA",
+    "mesh": "/Game/Backgrounds/MainSet08/MeshyImports/castle-gateA/Meshy_Model_Import0004.Meshy_Model_Import0004",
+    "transform": "<Struct 'Transform' (0x000001D8539B5770) {rotation: {x: -0.000000, y: 0.000000, z: -0.343616, w: 0.939110}, translation: {x: -8425.000000, y: -3555.000000, z: 528.000000}, scale3d: {x: 10.250000, y: 8.000000, z: 10.250000}}>",
+    "origin": [
+      -8425.93266595558,
+      -3555.798099519007,
+      528.6595888137817
+    ],
+    "extent": [
+      886.4459301763327,
+      797.1406968099377,
+      513.9376134872437
+    ],
+    "materials": [
+      "/Game/Backgrounds/MainSet08/MeshyImports/castle-gateA/Meshy_Model_Import0004_Mat.Meshy_Model_Import0004_Mat"
+    ]
+  },
+  {
+    "actor": "/Game/Levels/MainSet08_MMO.MainSet08_MMO:PersistentLevel.StaticMeshActor_8",
+    "label": "castle-gate-no-wings-tri_Import0003",
+    "mesh": "/Game/Backgrounds/MainSet08/MeshyImports/castle-gate/castle-gate-no-wings-tri_Import0003.castle-gate-no-wings-tri_Import0003",
+    "transform": "<Struct 'Transform' (0x000001D8539B5770) {rotation: {x: 0.000000, y: 0.000000, z: 0.000000, w: 1.000000}, translation: {x: -12019.000003, y: 5591.000000, z: 831.535722}, scale3d: {x: 10.000000, y: 10.000000, z: 10.000000}}>",
+    "origin": [
+      -12019.083011240391,
+      5590.706954956055,
+      830.4417047858601
+    ],
+    "extent": [
+      950.7669830322266,
+      317.65100479125977,
+      509.16900634765625
+    ],
+    "materials": [
+      "/Game/Backgrounds/MainSet08/MeshyImports/castle-gate/castle-gate-no-wings-tri_Import0003_Mat.castle-gate-no-wings-tri_Import0003_Mat"
+    ]
+  }
+]

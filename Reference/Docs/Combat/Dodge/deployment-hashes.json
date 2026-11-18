@@ -1,0 +1,37 @@
+[
+  {
+    "file": "MMO.exe",
+    "sha256": "44CBFDA97F7A5913E6D3604765561F3D3D0681D2A90DC3A0811A52924470E35E",
+    "identical": true
+  },
+  {
+    "file": "MMO/Binaries/Win64/MMO.exe",
+    "sha256": "C6BF5DD8BC3AB2C4816FA671143D72EC56787C9B5C220C346B5A1127B27C6CC2",
+    "identical": true
+  },
+  {
+    "file": "MMO/Content/Paks/MMO-Windows.pak",
+    "sha256": "7033B294EEDA9581E471F8E1EBB0C2AC5C6F0DAB63605EA27381031777B257FA",
+    "identical": true
+  },
+  {
+    "file": "MMO/Content/Paks/MMO-Windows.ucas",
+    "sha256": "6DE4BCA12732FDD244080514F248215D9410C06C2ED0AA9C421035207A889BB2",
+    "identical": true
+  },
+  {
+    "file": "MMO/Content/Paks/MMO-Windows.utoc",
+    "sha256": "BED1CBEC6AC53CAE5DAF8D86297D5986287558510D1D52229308F7F852E9FD2C",
+    "identical": true
+  },
+  {
+    "file": "MMO/Content/Paks/global.ucas",
+    "sha256": "959D8D48C2F4D80880F560B61462A72A06DA84FA13D0046CC740E2E8EC97BD0B",
+    "identical": true
+  },
+  {
+    "file": "MMO/Content/Paks/global.utoc",
+    "sha256": "2AD774DD783D97B21F96764EFD1446B8407A1FC8DB9A328D61E4AA0CD9810FAE",
+    "identical": true
+  }
+]

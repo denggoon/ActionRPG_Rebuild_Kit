@@ -1,0 +1,1315 @@
+{
+  "passed": true,
+  "samples": [
+    {
+      "variant": 0,
+      "jump": 1,
+      "elapsed": 0.0167,
+      "rise": 17.6867,
+      "vertical_speed": 1048.1327,
+      "left_knee": 3.067,
+      "right_knee": 27.648,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 0,
+      "jump": 1,
+      "elapsed": 0.0333,
+      "rise": 34.9378,
+      "vertical_speed": 1021.9993,
+      "left_knee": 8.505,
+      "right_knee": 25.75,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 0,
+      "jump": 1,
+      "elapsed": 0.05,
+      "rise": 51.7535,
+      "vertical_speed": 995.8658,
+      "left_knee": 10.156,
+      "right_knee": 18.867,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 0,
+      "jump": 1,
+      "elapsed": 0.0667,
+      "rise": 68.1336,
+      "vertical_speed": 969.7322,
+      "left_knee": 9.578,
+      "right_knee": 11.599,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 0,
+      "jump": 1,
+      "elapsed": 0.0833,
+      "rise": 84.0788,
+      "vertical_speed": 943.5977,
+      "left_knee": 10.004,
+      "right_knee": 9.998,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 0,
+      "jump": 1,
+      "elapsed": 0.1,
+      "rise": 99.5877,
+      "vertical_speed": 917.4642,
+      "left_knee": 11.233,
+      "right_knee": 10.856,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 0,
+      "jump": 1,
+      "elapsed": 0.1167,
+      "rise": 114.6611,
+      "vertical_speed": 891.3307,
+      "left_knee": 25.388,
+      "right_knee": 20.336,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 0,
+      "jump": 1,
+      "elapsed": 0.1333,
+      "rise": 129.299,
+      "vertical_speed": 865.1971,
+      "left_knee": 53.338,
+      "right_knee": 37.998,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 0,
+      "jump": 1,
+      "elapsed": 0.1878,
+      "rise": 174.1091,
+      "vertical_speed": 779.7701,
+      "left_knee": 112.995,
+      "right_knee": 76.082,
+      "state": "Fall"
+    },
+    {
+      "variant": 0,
+      "jump": 1,
+      "elapsed": 0.2045,
+      "rise": 186.8876,
+      "vertical_speed": 753.6366,
+      "left_knee": 112.995,
+      "right_knee": 76.082,
+      "state": "Fall"
+    },
+    {
+      "variant": 0,
+      "jump": 1,
+      "elapsed": 0.2211,
+      "rise": 199.2305,
+      "vertical_speed": 727.5032,
+      "left_knee": 112.995,
+      "right_knee": 76.082,
+      "state": "Fall"
+    },
+    {
+      "variant": 0,
+      "jump": 1,
+      "elapsed": 0.2378,
+      "rise": 211.1378,
+      "vertical_speed": 701.3698,
+      "left_knee": 112.995,
+      "right_knee": 76.082,
+      "state": "Fall"
+    },
+    {
+      "variant": 0,
+      "jump": 1,
+      "elapsed": 0.2545,
+      "rise": 222.6096,
+      "vertical_speed": 675.2363,
+      "left_knee": 112.995,
+      "right_knee": 76.082,
+      "state": "Fall"
+    },
+    {
+      "variant": 0,
+      "jump": 2,
+      "elapsed": 0.0167,
+      "rise": 14.2413,
+      "vertical_speed": 841.4149,
+      "left_knee": 98.244,
+      "right_knee": 67.751,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 0,
+      "jump": 2,
+      "elapsed": 0.0333,
+      "rise": 28.0473,
+      "vertical_speed": 815.2814,
+      "left_knee": 60.336,
+      "right_knee": 45.227,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 0,
+      "jump": 2,
+      "elapsed": 0.05,
+      "rise": 41.4175,
+      "vertical_speed": 789.148,
+      "left_knee": 21.608,
+      "right_knee": 19.346,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 0,
+      "jump": 2,
+      "elapsed": 0.0667,
+      "rise": 54.3523,
+      "vertical_speed": 763.0144,
+      "left_knee": 10.377,
+      "right_knee": 10.375,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 0,
+      "jump": 2,
+      "elapsed": 0.0833,
+      "rise": 66.8515,
+      "vertical_speed": 736.881,
+      "left_knee": 10.004,
+      "right_knee": 9.998,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 0,
+      "jump": 2,
+      "elapsed": 0.1,
+      "rise": 78.9151,
+      "vertical_speed": 710.7477,
+      "left_knee": 11.233,
+      "right_knee": 10.856,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 0,
+      "jump": 2,
+      "elapsed": 0.1167,
+      "rise": 90.5432,
+      "vertical_speed": 684.6141,
+      "left_knee": 25.387,
+      "right_knee": 20.336,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 0,
+      "jump": 2,
+      "elapsed": 0.1333,
+      "rise": 101.7357,
+      "vertical_speed": 658.4807,
+      "left_knee": 53.336,
+      "right_knee": 37.997,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 0,
+      "jump": 2,
+      "elapsed": 0.1879,
+      "rise": 135.3197,
+      "vertical_speed": 572.9549,
+      "left_knee": 112.995,
+      "right_knee": 76.082,
+      "state": "Fall"
+    },
+    {
+      "variant": 0,
+      "jump": 2,
+      "elapsed": 0.2045,
+      "rise": 144.6512,
+      "vertical_speed": 546.8216,
+      "left_knee": 112.995,
+      "right_knee": 76.082,
+      "state": "Fall"
+    },
+    {
+      "variant": 0,
+      "jump": 2,
+      "elapsed": 0.2212,
+      "rise": 153.5471,
+      "vertical_speed": 520.6882,
+      "left_knee": 112.995,
+      "right_knee": 76.082,
+      "state": "Fall"
+    },
+    {
+      "variant": 0,
+      "jump": 2,
+      "elapsed": 0.2379,
+      "rise": 162.0075,
+      "vertical_speed": 494.5548,
+      "left_knee": 112.995,
+      "right_knee": 76.082,
+      "state": "Fall"
+    },
+    {
+      "variant": 0,
+      "jump": 2,
+      "elapsed": 0.2545,
+      "rise": 170.0323,
+      "vertical_speed": 468.4212,
+      "left_knee": 112.995,
+      "right_knee": 76.082,
+      "state": "Fall"
+    },
+    {
+      "variant": 1,
+      "jump": 1,
+      "elapsed": 0.0167,
+      "rise": 17.6867,
+      "vertical_speed": 1048.1327,
+      "left_knee": 15.943,
+      "right_knee": 6.068,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 1,
+      "jump": 1,
+      "elapsed": 0.0333,
+      "rise": 34.9379,
+      "vertical_speed": 1021.9992,
+      "left_knee": 17.475,
+      "right_knee": 10.49,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 1,
+      "jump": 1,
+      "elapsed": 0.05,
+      "rise": 51.7536,
+      "vertical_speed": 995.8656,
+      "left_knee": 14.684,
+      "right_knee": 11.135,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 1,
+      "jump": 1,
+      "elapsed": 0.0667,
+      "rise": 68.1336,
+      "vertical_speed": 969.7322,
+      "left_knee": 10.631,
+      "right_knee": 9.8,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 1,
+      "jump": 1,
+      "elapsed": 0.0833,
+      "rise": 84.0781,
+      "vertical_speed": 943.5988,
+      "left_knee": 10.002,
+      "right_knee": 10.0,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 1,
+      "jump": 1,
+      "elapsed": 0.1,
+      "rise": 99.587,
+      "vertical_speed": 917.4655,
+      "left_knee": 10.969,
+      "right_knee": 10.042,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 1,
+      "jump": 1,
+      "elapsed": 0.1167,
+      "rise": 114.6604,
+      "vertical_speed": 891.3319,
+      "left_knee": 21.985,
+      "right_knee": 10.497,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 1,
+      "jump": 1,
+      "elapsed": 0.1333,
+      "rise": 129.2982,
+      "vertical_speed": 865.1985,
+      "left_knee": 43.589,
+      "right_knee": 11.301,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 1,
+      "jump": 1,
+      "elapsed": 0.1867,
+      "rise": 173.2687,
+      "vertical_speed": 781.4582,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 1,
+      "jump": 1,
+      "elapsed": 0.2034,
+      "rise": 186.0753,
+      "vertical_speed": 755.3247,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 1,
+      "jump": 1,
+      "elapsed": 0.2201,
+      "rise": 198.4463,
+      "vertical_speed": 729.1913,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 1,
+      "jump": 1,
+      "elapsed": 0.2367,
+      "rise": 210.3818,
+      "vertical_speed": 703.0578,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 1,
+      "jump": 1,
+      "elapsed": 0.2534,
+      "rise": 221.8818,
+      "vertical_speed": 676.9242,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 1,
+      "jump": 2,
+      "elapsed": 0.0167,
+      "rise": 14.2415,
+      "vertical_speed": 841.4149,
+      "left_knee": 78.866,
+      "right_knee": 16.471,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 1,
+      "jump": 2,
+      "elapsed": 0.0333,
+      "rise": 28.0474,
+      "vertical_speed": 815.2814,
+      "left_knee": 50.883,
+      "right_knee": 19.05,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 1,
+      "jump": 2,
+      "elapsed": 0.05,
+      "rise": 41.4178,
+      "vertical_speed": 789.1477,
+      "left_knee": 20.251,
+      "right_knee": 14.899,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 1,
+      "jump": 2,
+      "elapsed": 0.0667,
+      "rise": 54.3526,
+      "vertical_speed": 763.0141,
+      "left_knee": 10.373,
+      "right_knee": 10.375,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 1,
+      "jump": 2,
+      "elapsed": 0.0833,
+      "rise": 66.8518,
+      "vertical_speed": 736.8807,
+      "left_knee": 10.002,
+      "right_knee": 10.0,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 1,
+      "jump": 2,
+      "elapsed": 0.1,
+      "rise": 78.9154,
+      "vertical_speed": 710.7472,
+      "left_knee": 10.969,
+      "right_knee": 10.042,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 1,
+      "jump": 2,
+      "elapsed": 0.1167,
+      "rise": 90.5435,
+      "vertical_speed": 684.6136,
+      "left_knee": 21.985,
+      "right_knee": 10.497,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 1,
+      "jump": 2,
+      "elapsed": 0.1333,
+      "rise": 101.7361,
+      "vertical_speed": 658.4801,
+      "left_knee": 43.59,
+      "right_knee": 11.301,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 1,
+      "jump": 2,
+      "elapsed": 0.1852,
+      "rise": 133.7903,
+      "vertical_speed": 577.1257,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 1,
+      "jump": 2,
+      "elapsed": 0.2019,
+      "rise": 143.1913,
+      "vertical_speed": 550.9921,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 1,
+      "jump": 2,
+      "elapsed": 0.2186,
+      "rise": 152.1568,
+      "vertical_speed": 524.8586,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 1,
+      "jump": 2,
+      "elapsed": 0.2352,
+      "rise": 160.6868,
+      "vertical_speed": 498.725,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 1,
+      "jump": 2,
+      "elapsed": 0.2519,
+      "rise": 168.7811,
+      "vertical_speed": 472.5915,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 2,
+      "jump": 1,
+      "elapsed": 0.0167,
+      "rise": 17.6867,
+      "vertical_speed": 1048.1327,
+      "left_knee": 15.943,
+      "right_knee": 6.068,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 2,
+      "jump": 1,
+      "elapsed": 0.0333,
+      "rise": 34.9378,
+      "vertical_speed": 1021.9993,
+      "left_knee": 17.475,
+      "right_knee": 10.49,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 2,
+      "jump": 1,
+      "elapsed": 0.05,
+      "rise": 51.7534,
+      "vertical_speed": 995.8659,
+      "left_knee": 14.684,
+      "right_knee": 11.135,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 2,
+      "jump": 1,
+      "elapsed": 0.0667,
+      "rise": 68.1335,
+      "vertical_speed": 969.7324,
+      "left_knee": 10.631,
+      "right_knee": 9.8,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 2,
+      "jump": 1,
+      "elapsed": 0.0833,
+      "rise": 84.0781,
+      "vertical_speed": 943.5988,
+      "left_knee": 10.002,
+      "right_knee": 10.0,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 2,
+      "jump": 1,
+      "elapsed": 0.1,
+      "rise": 99.5871,
+      "vertical_speed": 917.4653,
+      "left_knee": 10.969,
+      "right_knee": 10.042,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 2,
+      "jump": 1,
+      "elapsed": 0.1167,
+      "rise": 114.6604,
+      "vertical_speed": 891.3319,
+      "left_knee": 21.985,
+      "right_knee": 10.497,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 2,
+      "jump": 1,
+      "elapsed": 0.1333,
+      "rise": 129.2983,
+      "vertical_speed": 865.1984,
+      "left_knee": 43.589,
+      "right_knee": 11.301,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 2,
+      "jump": 1,
+      "elapsed": 0.1856,
+      "rise": 172.3529,
+      "vertical_speed": 783.2936,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 2,
+      "jump": 1,
+      "elapsed": 0.2022,
+      "rise": 185.1902,
+      "vertical_speed": 757.16,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 2,
+      "jump": 1,
+      "elapsed": 0.2189,
+      "rise": 197.5918,
+      "vertical_speed": 731.0265,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 2,
+      "jump": 1,
+      "elapsed": 0.2356,
+      "rise": 209.5578,
+      "vertical_speed": 704.8931,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 2,
+      "jump": 1,
+      "elapsed": 0.2522,
+      "rise": 221.0884,
+      "vertical_speed": 678.7596,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 2,
+      "jump": 2,
+      "elapsed": 0.0167,
+      "rise": 14.2414,
+      "vertical_speed": 841.4147,
+      "left_knee": 78.866,
+      "right_knee": 16.471,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 2,
+      "jump": 2,
+      "elapsed": 0.0333,
+      "rise": 28.0473,
+      "vertical_speed": 815.2812,
+      "left_knee": 50.883,
+      "right_knee": 19.05,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 2,
+      "jump": 2,
+      "elapsed": 0.05,
+      "rise": 41.4176,
+      "vertical_speed": 789.1477,
+      "left_knee": 20.251,
+      "right_knee": 14.899,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 2,
+      "jump": 2,
+      "elapsed": 0.0667,
+      "rise": 54.3523,
+      "vertical_speed": 763.0143,
+      "left_knee": 10.373,
+      "right_knee": 10.375,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 2,
+      "jump": 2,
+      "elapsed": 0.0833,
+      "rise": 66.8515,
+      "vertical_speed": 736.8807,
+      "left_knee": 10.002,
+      "right_knee": 10.0,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 2,
+      "jump": 2,
+      "elapsed": 0.1,
+      "rise": 78.9151,
+      "vertical_speed": 710.7473,
+      "left_knee": 10.969,
+      "right_knee": 10.042,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 2,
+      "jump": 2,
+      "elapsed": 0.1167,
+      "rise": 90.5432,
+      "vertical_speed": 684.614,
+      "left_knee": 21.985,
+      "right_knee": 10.497,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 2,
+      "jump": 2,
+      "elapsed": 0.1333,
+      "rise": 101.7357,
+      "vertical_speed": 658.4804,
+      "left_knee": 43.589,
+      "right_knee": 11.301,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 2,
+      "jump": 2,
+      "elapsed": 0.1847,
+      "rise": 133.4992,
+      "vertical_speed": 577.9155,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 2,
+      "jump": 2,
+      "elapsed": 0.2014,
+      "rise": 142.9134,
+      "vertical_speed": 551.7819,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 2,
+      "jump": 2,
+      "elapsed": 0.218,
+      "rise": 151.892,
+      "vertical_speed": 525.6485,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 2,
+      "jump": 2,
+      "elapsed": 0.2347,
+      "rise": 160.4351,
+      "vertical_speed": 499.515,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 2,
+      "jump": 2,
+      "elapsed": 0.2514,
+      "rise": 168.5426,
+      "vertical_speed": 473.3816,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 3,
+      "jump": 1,
+      "elapsed": 0.0167,
+      "rise": 17.6866,
+      "vertical_speed": 1048.1329,
+      "left_knee": 15.944,
+      "right_knee": 6.068,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 3,
+      "jump": 1,
+      "elapsed": 0.0333,
+      "rise": 34.9378,
+      "vertical_speed": 1021.9993,
+      "left_knee": 17.474,
+      "right_knee": 10.49,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 3,
+      "jump": 1,
+      "elapsed": 0.05,
+      "rise": 51.7535,
+      "vertical_speed": 995.8658,
+      "left_knee": 14.685,
+      "right_knee": 11.135,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 3,
+      "jump": 1,
+      "elapsed": 0.0667,
+      "rise": 68.1336,
+      "vertical_speed": 969.7322,
+      "left_knee": 10.632,
+      "right_knee": 9.8,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 3,
+      "jump": 1,
+      "elapsed": 0.0833,
+      "rise": 84.0781,
+      "vertical_speed": 943.5988,
+      "left_knee": 10.002,
+      "right_knee": 9.998,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 3,
+      "jump": 1,
+      "elapsed": 0.1,
+      "rise": 99.587,
+      "vertical_speed": 917.4655,
+      "left_knee": 10.969,
+      "right_knee": 10.044,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 3,
+      "jump": 1,
+      "elapsed": 0.1167,
+      "rise": 114.6603,
+      "vertical_speed": 891.3321,
+      "left_knee": 21.985,
+      "right_knee": 10.494,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 3,
+      "jump": 1,
+      "elapsed": 0.1333,
+      "rise": 129.2981,
+      "vertical_speed": 865.1987,
+      "left_knee": 43.589,
+      "right_knee": 11.304,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 3,
+      "jump": 1,
+      "elapsed": 0.1839,
+      "rise": 171.0347,
+      "vertical_speed": 785.928,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 3,
+      "jump": 1,
+      "elapsed": 0.2006,
+      "rise": 183.9158,
+      "vertical_speed": 759.7944,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 3,
+      "jump": 1,
+      "elapsed": 0.243,
+      "rise": 214.7841,
+      "vertical_speed": 693.1701,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 3,
+      "jump": 1,
+      "elapsed": 0.2597,
+      "rise": 226.1192,
+      "vertical_speed": 667.0367,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 3,
+      "jump": 2,
+      "elapsed": 0.0167,
+      "rise": 14.2414,
+      "vertical_speed": 841.4149,
+      "left_knee": 78.866,
+      "right_knee": 16.471,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 3,
+      "jump": 2,
+      "elapsed": 0.0333,
+      "rise": 28.0472,
+      "vertical_speed": 815.2815,
+      "left_knee": 50.883,
+      "right_knee": 19.049,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 3,
+      "jump": 2,
+      "elapsed": 0.05,
+      "rise": 41.4175,
+      "vertical_speed": 789.1481,
+      "left_knee": 20.251,
+      "right_knee": 14.9,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 3,
+      "jump": 2,
+      "elapsed": 0.0667,
+      "rise": 54.3523,
+      "vertical_speed": 763.0146,
+      "left_knee": 10.373,
+      "right_knee": 10.375,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 3,
+      "jump": 2,
+      "elapsed": 0.0833,
+      "rise": 66.8515,
+      "vertical_speed": 736.881,
+      "left_knee": 10.002,
+      "right_knee": 9.998,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 3,
+      "jump": 2,
+      "elapsed": 0.1,
+      "rise": 78.9152,
+      "vertical_speed": 710.7475,
+      "left_knee": 10.969,
+      "right_knee": 10.044,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 3,
+      "jump": 2,
+      "elapsed": 0.1167,
+      "rise": 90.5432,
+      "vertical_speed": 684.6141,
+      "left_knee": 21.985,
+      "right_knee": 10.494,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 3,
+      "jump": 2,
+      "elapsed": 0.1333,
+      "rise": 101.7357,
+      "vertical_speed": 658.4807,
+      "left_knee": 43.589,
+      "right_knee": 11.304,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 3,
+      "jump": 2,
+      "elapsed": 0.1829,
+      "rise": 132.4743,
+      "vertical_speed": 580.6897,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 3,
+      "jump": 2,
+      "elapsed": 0.1996,
+      "rise": 141.9348,
+      "vertical_speed": 554.5562,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 3,
+      "jump": 2,
+      "elapsed": 0.2163,
+      "rise": 150.9597,
+      "vertical_speed": 528.4226,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 3,
+      "jump": 2,
+      "elapsed": 0.2329,
+      "rise": 159.549,
+      "vertical_speed": 502.2891,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 3,
+      "jump": 2,
+      "elapsed": 0.2496,
+      "rise": 167.7027,
+      "vertical_speed": 476.1557,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 3,
+      "jump": 2,
+      "elapsed": 0.2663,
+      "rise": 175.421,
+      "vertical_speed": 450.0222,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 4,
+      "jump": 1,
+      "elapsed": 0.0167,
+      "rise": 17.6866,
+      "vertical_speed": 1048.1329,
+      "left_knee": 15.943,
+      "right_knee": 6.068,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 4,
+      "jump": 1,
+      "elapsed": 0.0333,
+      "rise": 34.9377,
+      "vertical_speed": 1021.9995,
+      "left_knee": 17.475,
+      "right_knee": 10.49,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 4,
+      "jump": 1,
+      "elapsed": 0.05,
+      "rise": 51.7533,
+      "vertical_speed": 995.8661,
+      "left_knee": 14.685,
+      "right_knee": 11.135,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 4,
+      "jump": 1,
+      "elapsed": 0.0667,
+      "rise": 68.1334,
+      "vertical_speed": 969.7325,
+      "left_knee": 10.631,
+      "right_knee": 9.8,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 4,
+      "jump": 1,
+      "elapsed": 0.0833,
+      "rise": 84.078,
+      "vertical_speed": 943.599,
+      "left_knee": 10.002,
+      "right_knee": 10.0,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 4,
+      "jump": 1,
+      "elapsed": 0.1,
+      "rise": 99.5869,
+      "vertical_speed": 917.4656,
+      "left_knee": 10.969,
+      "right_knee": 10.042,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 4,
+      "jump": 1,
+      "elapsed": 0.1167,
+      "rise": 114.6603,
+      "vertical_speed": 891.3321,
+      "left_knee": 21.985,
+      "right_knee": 10.497,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 4,
+      "jump": 1,
+      "elapsed": 0.1333,
+      "rise": 129.2981,
+      "vertical_speed": 865.1987,
+      "left_knee": 43.589,
+      "right_knee": 11.301,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 4,
+      "jump": 1,
+      "elapsed": 0.1854,
+      "rise": 172.2435,
+      "vertical_speed": 783.5126,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 4,
+      "jump": 1,
+      "elapsed": 0.2021,
+      "rise": 185.0844,
+      "vertical_speed": 757.3789,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 4,
+      "jump": 1,
+      "elapsed": 0.2188,
+      "rise": 197.4897,
+      "vertical_speed": 731.2454,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 4,
+      "jump": 1,
+      "elapsed": 0.2354,
+      "rise": 209.4596,
+      "vertical_speed": 705.1117,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 4,
+      "jump": 1,
+      "elapsed": 0.2521,
+      "rise": 220.9937,
+      "vertical_speed": 678.9781,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 4,
+      "jump": 2,
+      "elapsed": 0.0167,
+      "rise": 14.2414,
+      "vertical_speed": 841.4147,
+      "left_knee": 78.866,
+      "right_knee": 16.471,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 4,
+      "jump": 2,
+      "elapsed": 0.0333,
+      "rise": 28.0472,
+      "vertical_speed": 815.2814,
+      "left_knee": 50.883,
+      "right_knee": 19.05,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 4,
+      "jump": 2,
+      "elapsed": 0.05,
+      "rise": 41.4176,
+      "vertical_speed": 789.1478,
+      "left_knee": 20.251,
+      "right_knee": 14.899,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 4,
+      "jump": 2,
+      "elapsed": 0.0667,
+      "rise": 54.3523,
+      "vertical_speed": 763.0144,
+      "left_knee": 10.373,
+      "right_knee": 10.375,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 4,
+      "jump": 2,
+      "elapsed": 0.0833,
+      "rise": 66.8514,
+      "vertical_speed": 736.881,
+      "left_knee": 10.002,
+      "right_knee": 10.0,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 4,
+      "jump": 2,
+      "elapsed": 0.1,
+      "rise": 78.9151,
+      "vertical_speed": 710.7475,
+      "left_knee": 10.969,
+      "right_knee": 10.042,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 4,
+      "jump": 2,
+      "elapsed": 0.1167,
+      "rise": 90.5432,
+      "vertical_speed": 684.614,
+      "left_knee": 21.985,
+      "right_knee": 10.497,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 4,
+      "jump": 2,
+      "elapsed": 0.1333,
+      "rise": 101.7357,
+      "vertical_speed": 658.4806,
+      "left_knee": 43.589,
+      "right_knee": 11.301,
+      "state": "JumpStart"
+    },
+    {
+      "variant": 4,
+      "jump": 2,
+      "elapsed": 0.1832,
+      "rise": 132.6149,
+      "vertical_speed": 580.3098,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 4,
+      "jump": 2,
+      "elapsed": 0.1999,
+      "rise": 142.0691,
+      "vertical_speed": 554.1761,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 4,
+      "jump": 2,
+      "elapsed": 0.2165,
+      "rise": 151.0876,
+      "vertical_speed": 528.0426,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 4,
+      "jump": 2,
+      "elapsed": 0.2332,
+      "rise": 159.6706,
+      "vertical_speed": 501.909,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 4,
+      "jump": 2,
+      "elapsed": 0.2499,
+      "rise": 167.8181,
+      "vertical_speed": 475.7755,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    },
+    {
+      "variant": 4,
+      "jump": 2,
+      "elapsed": 0.2665,
+      "rise": 175.5299,
+      "vertical_speed": 449.6421,
+      "left_knee": 89.505,
+      "right_knee": 13.046,
+      "state": "Fall"
+    }
+  ]
+}

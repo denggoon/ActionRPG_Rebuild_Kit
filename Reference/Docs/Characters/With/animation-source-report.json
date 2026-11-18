@@ -1,0 +1,174 @@
+{
+  "meshes": {
+    "4_3": {
+      "path": "/Game/Characters/With/Variants/V_4_3/SK_With_4_3.SK_With_4_3",
+      "bounds": "<Struct 'BoxSphereBounds' (0x0000017264DE1E80) {origin: {x: -0.003712, y: 0.095899, z: 86.000000}, box_extent: {x: 30.723574, y: 21.161672, z: 86.000000}, sphere_radius: 93.743023}>",
+      "bones": {
+        "Hips": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.707107, y: -0.000000, z: 0.000000, w: 0.707107}, translation: {x: 0.000000, y: -0.860000, z: 77.056000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "Spine02": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.707054, y: 0.008664, z: -0.008664, w: -0.707054}, translation: {x: 0.000000, y: -0.000002, z: 86.860000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "Spine01": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.707054, y: -0.008664, z: 0.008664, w: 0.707054}, translation: {x: 0.000000, y: -0.000004, z: 99.759993}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "Spine": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.706503, y: 0.029214, z: -0.029214, w: -0.706503}, translation: {x: 0.000000, y: -0.000006, z: 109.439894}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "neck": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.706818, y: -0.020210, z: 0.020210, w: 0.706818}, translation: {x: 0.000000, y: -0.000008, z: 123.199926}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "Head": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.706859, y: 0.018719, z: -0.018719, w: -0.706859}, translation: {x: 0.000000, y: -0.000009, z: 130.939909}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "HeadTop_End": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.707107, y: -0.000000, z: 0.000000, w: 0.707107}, translation: {x: 0.000000, y: -0.000015, z: 166.840009}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "headfront": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.000000, y: 0.707107, z: -0.707107, w: 0.000000}, translation: {x: 0.000000, y: 17.199989, z: 136.959916}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftShoulder": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.000000, y: 0.707107, z: -0.707107, w: -0.000000}, translation: {x: 7.740001, y: -0.000006, z: 113.739920}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftArm": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.659709, y: -0.254527, z: 0.254527, w: 0.659709}, translation: {x: 18.060001, y: -0.000006, z: 113.739912}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftForeArm": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.647207, y: 0.284822, z: -0.284822, w: -0.647207}, translation: {x: 24.596001, y: 0.859998, z: 91.699950}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftHand": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.677140, y: -0.203671, z: 0.203671, w: 0.677140}, translation: {x: 26.488001, y: 1.376002, z: 69.660017}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftHandEnd": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.707107, y: -0.000000, z: 0.000000, w: -0.707107}, translation: {x: 26.487997, y: 2.064002, z: 60.544004}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightShoulder": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.000000, y: 0.707107, z: -0.707107, w: -0.000000}, translation: {x: -7.740001, y: -0.000006, z: 113.739920}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightArm": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.670856, y: 0.223500, z: -0.223500, w: 0.670856}, translation: {x: -18.060001, y: -0.000006, z: 113.739912}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightForeArm": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.627124, y: -0.326673, z: 0.326673, w: -0.627124}, translation: {x: -24.596001, y: 0.859999, z: 91.699965}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightHand": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.677278, y: 0.203211, z: -0.203211, w: 0.677278}, translation: {x: -26.487997, y: 1.376001, z: 69.660017}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightHandEnd": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.707107, y: 0.000000, z: -0.000000, w: -0.707107}, translation: {x: -26.487999, y: 2.064005, z: 60.543996}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftUpLeg": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.704495, y: 0.060718, z: -0.060718, w: -0.704495}, translation: {x: 12.900001, y: -0.860000, z: 77.056000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftLeg": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.704505, y: -0.060600, z: 0.060600, w: 0.704505}, translation: {x: 15.135999, y: 2.064005, z: 45.923998}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftFoot": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.707093, y: -0.004391, z: 0.004391, w: -0.707093}, translation: {x: 15.824000, y: -2.579990, z: 17.544000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftToeBase": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.000030, y: 0.707107, z: -0.707107, w: -0.000030}, translation: {x: 15.996000, y: 9.460011, z: 6.880003}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftToeEnd": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.707107, y: -0.000000, z: 0.000000, w: 0.707107}, translation: {x: 15.996000, y: 16.340010, z: 6.020006}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightUpLeg": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.702971, y: -0.076368, z: 0.076368, w: -0.702971}, translation: {x: -12.900001, y: -0.860000, z: 77.056000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightLeg": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.704505, y: 0.060601, z: -0.060601, w: 0.704505}, translation: {x: -15.136000, y: 2.064006, z: 45.924006}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightFoot": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.705758, y: -0.043647, z: 0.043647, w: -0.705758}, translation: {x: -15.824001, y: -2.579990, z: 17.544000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightToeBase": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.000001, y: 0.707107, z: -0.707107, w: -0.000001}, translation: {x: -15.996000, y: 9.460012, z: 6.880004}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightToeEnd": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.707107, y: 0.000000, z: -0.000000, w: 0.707107}, translation: {x: -15.996000, y: 16.340012, z: 6.020007}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>"
+      }
+    },
+    "3_5": {
+      "path": "/Game/Characters/With/Variants/V_3_5_Final/SK_With_3_5.SK_With_3_5",
+      "bounds": "<Struct 'BoxSphereBounds' (0x0000017299773A00) {origin: {x: 0.344439, y: -0.543151, z: 86.000000}, box_extent: {x: 35.307432, y: 25.644338, z: 86.000000}, sphere_radius: 96.437787}>",
+      "bones": {
+        "Hips": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.707107, y: -0.000000, z: 0.000000, w: 0.707107}, translation: {x: 0.000000, y: -0.860000, z: 77.056000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "Spine02": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.707054, y: 0.008664, z: -0.008664, w: -0.707054}, translation: {x: 0.000000, y: -0.000001, z: 83.979805}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "Spine01": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.707054, y: -0.008664, z: 0.008664, w: 0.707054}, translation: {x: 0.000000, y: -0.000002, z: 90.903602}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "Spine": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.706503, y: 0.029214, z: -0.029214, w: -0.706503}, translation: {x: 0.000000, y: -0.000004, z: 97.827414}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "neck": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.706818, y: -0.020210, z: 0.020210, w: 0.706818}, translation: {x: 0.000000, y: -0.000006, z: 111.587416}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "Head": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.706859, y: 0.018719, z: -0.018719, w: -0.706859}, translation: {x: 0.000000, y: -0.000007, z: 119.327405}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "HeadTop_End": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.707107, y: -0.000000, z: 0.000000, w: 0.707107}, translation: {x: 0.000000, y: -0.000015, z: 166.840006}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "headfront": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.000000, y: 0.707107, z: -0.707107, w: 0.000000}, translation: {x: 0.000000, y: 17.199992, z: 125.347420}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftShoulder": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.000000, y: 0.707107, z: -0.707107, w: -0.000000}, translation: {x: 7.739999, y: -0.000004, z: 102.127417}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftArm": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.659709, y: -0.254527, z: 0.254527, w: 0.659709}, translation: {x: 18.059999, y: -0.000004, z: 102.127417}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftForeArm": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.647207, y: 0.284822, z: -0.284822, w: -0.647207}, translation: {x: 24.596001, y: 0.859999, z: 85.893698}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftHand": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.677140, y: -0.203671, z: 0.203671, w: 0.677140}, translation: {x: 26.487997, y: 1.376001, z: 69.660004}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftHandEnd": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.707107, y: 0.000000, z: -0.000000, w: -0.707107}, translation: {x: 26.487999, y: 2.064004, z: 60.543998}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightShoulder": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.000000, y: 0.707107, z: -0.707107, w: -0.000000}, translation: {x: -7.739999, y: -0.000004, z: 102.127417}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightArm": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.670856, y: 0.223500, z: -0.223500, w: 0.670856}, translation: {x: -18.059999, y: -0.000004, z: 102.127417}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightForeArm": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.627124, y: -0.326673, z: 0.326673, w: -0.627124}, translation: {x: -24.596000, y: 0.860000, z: 85.893698}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightHand": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.677278, y: 0.203211, z: -0.203211, w: 0.677278}, translation: {x: -26.487999, y: 1.376002, z: 69.660003}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightHandEnd": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.707107, y: 0.000000, z: -0.000000, w: -0.707107}, translation: {x: -26.487999, y: 2.064004, z: 60.543990}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftUpLeg": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.704495, y: 0.060718, z: -0.060718, w: -0.704495}, translation: {x: 12.900001, y: -0.860000, z: 77.056000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftLeg": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.704505, y: -0.060600, z: 0.060600, w: 0.704505}, translation: {x: 15.135999, y: 2.064005, z: 45.923998}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftFoot": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.707093, y: -0.004391, z: 0.004391, w: -0.707093}, translation: {x: 15.824000, y: -2.579990, z: 17.544000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftToeBase": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.000030, y: 0.707107, z: -0.707107, w: -0.000030}, translation: {x: 15.996000, y: 9.460011, z: 6.880003}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftToeEnd": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.707107, y: -0.000000, z: 0.000000, w: 0.707107}, translation: {x: 15.996000, y: 16.340010, z: 6.020006}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightUpLeg": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.702971, y: -0.076368, z: 0.076368, w: -0.702971}, translation: {x: -12.900001, y: -0.860000, z: 77.056000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightLeg": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.704505, y: 0.060601, z: -0.060601, w: 0.704505}, translation: {x: -15.136000, y: 2.064006, z: 45.924006}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightFoot": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.705758, y: -0.043647, z: 0.043647, w: -0.705758}, translation: {x: -15.824001, y: -2.579990, z: 17.544000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightToeBase": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.000001, y: 0.707107, z: -0.707107, w: -0.000001}, translation: {x: -15.996000, y: 9.460012, z: 6.880004}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightToeEnd": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.707107, y: 0.000000, z: -0.000000, w: 0.707107}, translation: {x: -15.996000, y: 16.340012, z: 6.020007}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>"
+      }
+    },
+    "4_0": {
+      "path": "/Game/Characters/With/Variants/V_4_0/SK_With_4_0.SK_With_4_0",
+      "bounds": "<Struct 'BoxSphereBounds' (0x0000017299771500) {origin: {x: -0.026350, y: 0.683739, z: 86.000000}, box_extent: {x: 30.933641, y: 22.883028, z: 86.000000}, sphere_radius: 94.215302}>",
+      "bones": {
+        "Hips": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.707107, y: -0.000000, z: 0.000000, w: 0.707107}, translation: {x: 0.000000, y: -0.860000, z: 77.056000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "Spine02": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.707054, y: 0.008664, z: -0.008664, w: -0.707054}, translation: {x: 0.000000, y: -0.000002, z: 86.860000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "Spine01": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.707054, y: -0.008664, z: 0.008664, w: 0.707054}, translation: {x: 0.000000, y: -0.000004, z: 99.759993}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "Spine": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.706503, y: 0.029214, z: -0.029214, w: -0.706503}, translation: {x: 0.000000, y: -0.000005, z: 104.980673}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "neck": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.706818, y: -0.020210, z: 0.020210, w: 0.706818}, translation: {x: 0.000000, y: -0.000007, z: 118.740705}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "Head": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.706859, y: 0.018719, z: -0.018719, w: -0.706859}, translation: {x: 0.000000, y: -0.000008, z: 126.480687}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "HeadTop_End": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.707107, y: 0.000000, z: -0.000000, w: 0.707107}, translation: {x: 0.000000, y: -0.000015, z: 166.840008}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "headfront": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.000000, y: 0.707107, z: -0.707107, w: 0.000000}, translation: {x: 0.000000, y: 17.199993, z: 132.500687}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftShoulder": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.000000, y: 0.707107, z: -0.707107, w: -0.000000}, translation: {x: 7.740000, y: -0.000005, z: 109.280707}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftArm": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.659709, y: -0.254527, z: 0.254527, w: 0.659709}, translation: {x: 18.059999, y: -0.000005, z: 109.280691}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftForeArm": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.647207, y: 0.284822, z: -0.284822, w: -0.647207}, translation: {x: 24.596000, y: 0.859999, z: 89.470345}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftHand": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.677140, y: -0.203671, z: 0.203671, w: 0.677140}, translation: {x: 26.488000, y: 1.376002, z: 69.659998}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftHandEnd": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.707107, y: 0.000000, z: -0.000000, w: -0.707107}, translation: {x: 26.487997, y: 2.064001, z: 60.543998}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightShoulder": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.000000, y: 0.707107, z: -0.707107, w: -0.000000}, translation: {x: -7.740000, y: -0.000006, z: 109.280707}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightArm": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.670856, y: 0.223500, z: -0.223500, w: 0.670856}, translation: {x: -18.059999, y: -0.000005, z: 109.280691}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightForeArm": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.627124, y: -0.326673, z: 0.326673, w: -0.627124}, translation: {x: -24.596000, y: 0.859996, z: 89.470337}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightHand": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.677278, y: 0.203211, z: -0.203211, w: 0.677278}, translation: {x: -26.487999, y: 1.376003, z: 69.659983}, scale3d: {x: 1.000000, y: 0.999999, z: 1.000000}}>",
+        "RightHandEnd": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.707107, y: -0.000000, z: 0.000000, w: -0.707107}, translation: {x: -26.487999, y: 2.064001, z: 60.543997}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftUpLeg": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.704495, y: 0.060718, z: -0.060718, w: -0.704495}, translation: {x: 12.900001, y: -0.860000, z: 77.056000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftLeg": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.704505, y: -0.060600, z: 0.060600, w: 0.704505}, translation: {x: 15.135999, y: 2.064005, z: 45.923998}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftFoot": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.707093, y: -0.004391, z: 0.004391, w: -0.707093}, translation: {x: 15.824000, y: -2.579990, z: 17.544000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftToeBase": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.000030, y: 0.707107, z: -0.707107, w: -0.000030}, translation: {x: 15.996000, y: 9.460011, z: 6.880003}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftToeEnd": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.707107, y: -0.000000, z: 0.000000, w: 0.707107}, translation: {x: 15.996000, y: 16.340010, z: 6.020006}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightUpLeg": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.702971, y: -0.076368, z: 0.076368, w: -0.702971}, translation: {x: -12.900001, y: -0.860000, z: 77.056000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightLeg": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.704505, y: 0.060601, z: -0.060601, w: 0.704505}, translation: {x: -15.136000, y: 2.064006, z: 45.924006}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightFoot": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.705758, y: -0.043647, z: 0.043647, w: -0.705758}, translation: {x: -15.824001, y: -2.579990, z: 17.544000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightToeBase": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.000001, y: 0.707107, z: -0.707107, w: -0.000001}, translation: {x: -15.996000, y: 9.460012, z: 6.880004}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightToeEnd": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.707107, y: 0.000000, z: -0.000000, w: 0.707107}, translation: {x: -15.996000, y: 16.340012, z: 6.020007}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>"
+      }
+    },
+    "4_5": {
+      "path": "/Game/Characters/With/Variants/V_4_5/SK_With_4_5.SK_With_4_5",
+      "bounds": "<Struct 'BoxSphereBounds' (0x0000017299773480) {origin: {x: -0.003582, y: 0.092601, z: 86.000000}, box_extent: {x: 29.667362, y: 20.434178, z: 86.000000}, sphere_radius: 93.240056}>",
+      "bones": {
+        "Hips": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.707107, y: -0.000000, z: 0.000000, w: 0.707107}, translation: {x: 0.000000, y: -0.860000, z: 77.056000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "Spine02": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.707054, y: 0.008664, z: -0.008664, w: -0.707054}, translation: {x: 0.000000, y: -0.000002, z: 86.860000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "Spine01": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.707054, y: -0.008664, z: 0.008664, w: 0.707054}, translation: {x: 0.000000, y: -0.000004, z: 99.759993}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "Spine": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.706503, y: 0.029214, z: -0.029214, w: -0.706503}, translation: {x: 0.000000, y: -0.000006, z: 111.324507}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "neck": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.706818, y: -0.020210, z: 0.020210, w: 0.706818}, translation: {x: 0.000000, y: -0.000008, z: 125.084531}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "Head": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.706859, y: 0.018719, z: -0.018719, w: -0.706859}, translation: {x: 0.000000, y: -0.000009, z: 132.824521}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "HeadTop_End": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.707107, y: 0.000000, z: -0.000000, w: 0.707107}, translation: {x: 0.000000, y: -0.000015, z: 166.840008}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "headfront": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.000000, y: 0.707107, z: -0.707107, w: 0.000000}, translation: {x: 0.000000, y: 17.199992, z: 138.844528}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftShoulder": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.000000, y: 0.707107, z: -0.707107, w: -0.000000}, translation: {x: 7.740000, y: -0.000007, z: 115.624533}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftArm": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.659709, y: -0.254527, z: 0.254527, w: 0.659709}, translation: {x: 18.059999, y: -0.000007, z: 115.624525}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftForeArm": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.647207, y: 0.284822, z: -0.284822, w: -0.647207}, translation: {x: 24.596000, y: 0.859998, z: 92.642258}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftHand": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.677140, y: -0.203671, z: 0.203671, w: 0.677140}, translation: {x: 26.487996, y: 1.376001, z: 69.660021}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftHandEnd": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.707107, y: -0.000000, z: 0.000000, w: -0.707107}, translation: {x: 26.487998, y: 2.064002, z: 60.544009}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightShoulder": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.000000, y: 0.707107, z: -0.707107, w: -0.000000}, translation: {x: -7.740000, y: -0.000007, z: 115.624533}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightArm": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.670856, y: 0.223500, z: -0.223500, w: 0.670856}, translation: {x: -18.059999, y: -0.000007, z: 115.624525}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightForeArm": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.627124, y: -0.326673, z: 0.326673, w: -0.627124}, translation: {x: -24.596000, y: 0.859997, z: 92.642243}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightHand": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.677278, y: 0.203211, z: -0.203211, w: 0.677278}, translation: {x: -26.487998, y: 1.376004, z: 69.659999}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightHandEnd": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.707107, y: -0.000000, z: 0.000000, w: -0.707107}, translation: {x: -26.488000, y: 2.064004, z: 60.543998}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftUpLeg": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.704495, y: 0.060718, z: -0.060718, w: -0.704495}, translation: {x: 12.900001, y: -0.860000, z: 77.056000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftLeg": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.704505, y: -0.060600, z: 0.060600, w: 0.704505}, translation: {x: 15.135999, y: 2.064005, z: 45.923998}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftFoot": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.707093, y: -0.004391, z: 0.004391, w: -0.707093}, translation: {x: 15.824000, y: -2.579990, z: 17.544000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftToeBase": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.000030, y: 0.707107, z: -0.707107, w: -0.000030}, translation: {x: 15.996000, y: 9.460011, z: 6.880003}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "LeftToeEnd": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.707107, y: -0.000000, z: 0.000000, w: 0.707107}, translation: {x: 15.996000, y: 16.340010, z: 6.020006}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightUpLeg": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.702971, y: -0.076368, z: 0.076368, w: -0.702971}, translation: {x: -12.900001, y: -0.860000, z: 77.056000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightLeg": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.704505, y: 0.060601, z: -0.060601, w: 0.704505}, translation: {x: -15.136000, y: 2.064006, z: 45.924006}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightFoot": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.705758, y: -0.043647, z: 0.043647, w: -0.705758}, translation: {x: -15.824001, y: -2.579990, z: 17.544000}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightToeBase": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: 0.000001, y: 0.707107, z: -0.707107, w: -0.000001}, translation: {x: -15.996000, y: 9.460012, z: 6.880004}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>",
+        "RightToeEnd": "<Struct 'Transform' (0x000001726550B540) {rotation: {x: -0.707107, y: 0.000000, z: -0.000000, w: 0.707107}, translation: {x: -15.996000, y: 16.340012, z: 6.020007}, scale3d: {x: 1.000000, y: 1.000000, z: 1.000000}}>"
+      }
+    }
+  },
+  "male": {
+    "Idle": {
+      "path": "/Game/Characters/With/Source/Male/A_Male_Idle.A_Male_Idle",
+      "duration": 8.333333015441895
+    },
+    "Walk": {
+      "path": "/Game/Characters/With/Source/Male/A_Male_Walk.A_Male_Walk",
+      "duration": 1.0333333015441895
+    },
+    "Run": {
+      "path": "/Game/Characters/With/Source/Male/A_Male_Run.A_Male_Run",
+      "duration": 0.7333333492279053
+    },
+    "Jump": {
+      "path": "/Game/Characters/With/Source/Male/A_Male_Jump.A_Male_Jump",
+      "duration": 2.1666667461395264
+    },
+    "WalkLeft": {
+      "path": "/Game/Characters/With/Source/Male/A_Male_WalkLeft.A_Male_WalkLeft",
+      "duration": 1.0333333015441895
+    },
+    "WalkRight": {
+      "path": "/Game/Characters/With/Source/Male/A_Male_WalkRight.A_Male_WalkRight",
+      "duration": 1.0333333015441895
+    },
+    "StrafeLeft": {
+      "path": "/Game/Characters/With/Source/Male/A_Male_StrafeLeft.A_Male_StrafeLeft",
+      "duration": 0.6666666865348816
+    },
+    "StrafeRight": {
+      "path": "/Game/Characters/With/Source/Male/A_Male_StrafeRight.A_Male_StrafeRight",
+      "duration": 0.6666666865348816
+    }
+  }
+}

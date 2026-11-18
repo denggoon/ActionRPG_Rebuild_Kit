@@ -1,0 +1,13 @@
+{
+  "mesh": "/Game/Characters/Seoyoon/SecondaryMotion/Seoyoon_SecondaryMotion/SkeletalMeshes/Seoyoon_SecondaryMotion.Seoyoon_SecondaryMotion",
+  "skeleton": "/Game/Ported/TestLevel/RunLoopRepair/Seoyoon_RunLoop/SkeletalMeshes/Seoyoon_RunLoop_Skeleton.Seoyoon_RunLoop_Skeleton",
+  "physics": null,
+  "lod_vertices": [
+    1090884,
+    217151,
+    47677
+  ],
+  "materials": [
+    "/Game/Ported/TestLevel/M_SeoyoonSurface.M_SeoyoonSurface"
+  ]
+}

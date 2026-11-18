@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "executable_sha256": "93FB016F250F10500CD31AF2D21A8284ECA8D3FC0582EF3DDF7C518F390025EB",
+  "drag_lock_checks": 42,
+  "camera_checks": 40,
+  "map_checks": 50,
+  "total_checks": 132
+}

@@ -1,0 +1,22 @@
+{
+  "updated": "2026-10-29",
+  "mesh": "/Game/Characters/Seoyoon/SecondaryMotion/Seoyoon_SecondaryMotion/SkeletalMeshes/Seoyoon_SecondaryMotion.Seoyoon_SecondaryMotion",
+  "morph": "GuardHandGrip",
+  "base_hand_vertices_unchanged": true,
+  "base_hand_vertices_sha256": "b24618e3bad9b720ed22d888b97eb53fc6488c15a8291e1fcd77f330a4020410",
+  "palm_local": {
+    "right": [
+      2.6,
+      0,
+      13
+    ],
+    "left": [
+      -2.6,
+      0,
+      12
+    ]
+  },
+  "right_handle_height": -5,
+  "hand_spacing": 11,
+  "fingers_skeleton_present": false
+}

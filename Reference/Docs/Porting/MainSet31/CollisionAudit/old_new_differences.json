@@ -1,0 +1,16 @@
+[
+  {
+    "label": "Rocky-Mountain-8K-Texture_Import0005",
+    "component": "StaticMeshComponent0",
+    "changes": {
+      "pawn": [
+        "ECR_IGNORE: 0>",
+        "ECR_BLOCK: 2>"
+      ],
+      "profile": [
+        "Custom",
+        "BlockAll"
+      ]
+    }
+  }
+]

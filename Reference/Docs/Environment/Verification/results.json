@@ -1,0 +1,194 @@
+{
+	"passed": true,
+	"checks": 47,
+	"results": [
+		{
+			"label": "30 FPS 두 바퀴 이상 순환과 날짜",
+			"passed": true
+		},
+		{
+			"label": "시간 정지",
+			"passed": true
+		},
+		{
+			"label": "정지 중 배율 변경 연속성",
+			"passed": true
+		},
+		{
+			"label": "정지 해제 후 배율 적용",
+			"passed": true
+		},
+		{
+			"label": "시각 입력 24시 순환",
+			"passed": true
+		},
+		{
+			"label": "60 FPS 두 바퀴 이상 순환과 날짜",
+			"passed": true
+		},
+		{
+			"label": "시간 정지",
+			"passed": true
+		},
+		{
+			"label": "정지 중 배율 변경 연속성",
+			"passed": true
+		},
+		{
+			"label": "정지 해제 후 배율 적용",
+			"passed": true
+		},
+		{
+			"label": "시각 입력 24시 순환",
+			"passed": true
+		},
+		{
+			"label": "120 FPS 두 바퀴 이상 순환과 날짜",
+			"passed": true
+		},
+		{
+			"label": "시간 정지",
+			"passed": true
+		},
+		{
+			"label": "정지 중 배율 변경 연속성",
+			"passed": true
+		},
+		{
+			"label": "정지 해제 후 배율 적용",
+			"passed": true
+		},
+		{
+			"label": "시각 입력 24시 순환",
+			"passed": true
+		},
+		{
+			"label": "야간 진입 이벤트 한 번",
+			"passed": true
+		},
+		{
+			"label": "미리보기 시각 이동은 규칙 이벤트 억제",
+			"passed": true
+		},
+		{
+			"label": "주간 진입 이벤트 한 번",
+			"passed": true
+		},
+		{
+			"label": "자정 커브 양 끝 연속",
+			"passed": true
+		},
+		{
+			"label": "낮과 밤 밝기 커브",
+			"passed": true
+		},
+		{
+			"label": "하루 전체 커브 유효 범위",
+			"passed": true
+		},
+		{
+			"label": "일출 전후에 새벽 색 구간 유지",
+			"passed": true
+		},
+		{
+			"label": "일몰 전후에 붉은 노을 구간 유지",
+			"passed": true
+		},
+		{
+			"label": "한낮과 밤의 기존 표현 유지",
+			"passed": true
+		},
+		{
+			"label": "일출 6·일몰 18의 하루 전체 전환 연속성·정규화",
+			"passed": true
+		},
+		{
+			"label": "자정을 지나는 새벽·노을 구간 연결",
+			"passed": true
+		},
+		{
+			"label": "일출 1·일몰 23의 하루 전체 전환 연속성·정규화",
+			"passed": true
+		},
+		{
+			"label": "자정을 지나는 새벽·노을 구간 연결",
+			"passed": true
+		},
+		{
+			"label": "일출 10·일몰 14의 하루 전체 전환 연속성·정규화",
+			"passed": true
+		},
+		{
+			"label": "자정을 지나는 새벽·노을 구간 연결",
+			"passed": true
+		},
+		{
+			"label": "패키지 시작 후 TOD 재생: 정지=0 고정=0 현재=14.081204 시작=14.000000 틱=1",
+			"passed": true
+		},
+		{
+			"label": "범위 오류는 전체 원상 유지",
+			"passed": true
+		},
+		{
+			"label": "A 선택 기본값 적용",
+			"passed": true
+		},
+		{
+			"label": "B 조정값 보관·재적용",
+			"passed": true
+		},
+		{
+			"label": "A에서 편집하면 A 기준 B 자동 전환",
+			"passed": true
+		},
+		{
+			"label": "한글 경로 JSON 내보내기",
+			"passed": true
+		},
+		{
+			"label": "초기화는 B만 기본값으로 변경",
+			"passed": true
+		},
+		{
+			"label": "초기화 되돌리기",
+			"passed": true
+		},
+		{
+			"label": "A에서 불러오면 B로 적용",
+			"passed": true
+		},
+		{
+			"label": "불러오기 이전 선택 복구",
+			"passed": true
+		},
+		{
+			"label": "손상 파일은 선택·설정 유지",
+			"passed": true
+		},
+		{
+			"label": "없는 파일 거부",
+			"passed": true
+		},
+		{
+			"label": "기본 A/B 전환은 TOD 재생 유지",
+			"passed": true
+		},
+		{
+			"label": "A/B 같은 시각 고정",
+			"passed": true
+		},
+		{
+			"label": "밤 빠른 보기와 생활 조명",
+			"passed": true
+		},
+		{
+			"label": "낮 빠른 보기와 생활 조명",
+			"passed": true
+		},
+		{
+			"label": "시간 재생 시 시각 고정 해제",
+			"passed": true
+		}
+	]
+}

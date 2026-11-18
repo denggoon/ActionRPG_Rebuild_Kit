@@ -1,0 +1,43 @@
+{
+  "initial": {
+    "nodes": 224,
+    "joystick_dragging": false,
+    "joystick_x": 0,
+    "joystick_y": 0,
+    "joystick_bounds": [
+      1360.94873046875,
+      1178.7564697265625,
+      1495.230712890625,
+      1313.03857421875
+    ],
+    "minimap_bounds": [
+      1314.0384521484375,
+      966.2435913085938,
+      1527.371826171875,
+      1159.0640869140625
+    ],
+    "chat_bounds": [
+      1314.0384521484375,
+      1332.73095703125,
+      1740.705078125,
+      1509.961669921875
+    ],
+    "buttons": 36,
+    "portrait": false,
+    "PopupLayer": false,
+    "QuestPanel/Rows": true,
+    "PartyPanel/Members": true,
+    "ItemBar/SetPopup": false,
+    "BossPreview": false,
+    "health": "3 / 3",
+    "set": "SET 1",
+    "chat": "<gold>[길드]</> 레이시스: 5분 뒤 집합!\n<gold>[전체]</> 황금서약에 오신 것을 환영합니다.\n<gold>[시스템]</> 채팅 미리보기입니다.",
+    "design_width": 2340,
+    "design_height": 978.6563720703125
+  },
+  "distance": 313.21614840867954,
+  "full_speed": 449.99792480468534,
+  "half_speed": 233.18180847167906,
+  "released_speed": 0.0,
+  "passed": true
+}

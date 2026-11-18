@@ -1,0 +1,6 @@
+{
+  "first_call": true,
+  "second_call": true,
+  "passed": true,
+  "method": "최종 포즈 입력을 검사하는 복구 함수를 두 번 호출하고 컴파일·저장 성공을 확인"
+}

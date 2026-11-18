@@ -1,0 +1,10 @@
+{
+  "map": "/Game/Levels/MainSet_MMO.MainSet_MMO",
+  "starts": [
+    {
+      "name": "PlayerStart_0",
+      "location": "<Struct 'Vector' (0x000002E45B3DF670) {x: -3959.276480, y: -7590.000000, z: 352.437108}>",
+      "rotation": "<Struct 'Rotator' (0x000002E45B3DF670) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>"
+    }
+  ]
+}

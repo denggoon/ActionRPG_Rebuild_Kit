@@ -1,0 +1,41 @@
+{
+  "combat": {
+    "combo_stages": [
+      1,
+      2,
+      3
+    ],
+    "combo_123": true,
+    "locked_speed": 307.53777703869486,
+    "attack_path_cm": 159.99999930096047,
+    "input_movement_blocked": true,
+    "turns_while_attacking": true,
+    "weapon_shown": true,
+    "weapon_hidden_after": true,
+    "movement_cancel": true,
+    "no_attack_popup": true,
+    "jump_blocked": true,
+    "air_attack_rejected": true,
+    "error": null,
+    "passed": true
+  },
+  "locomotion": {
+    "states": [
+      "Fall",
+      "GroundMovement",
+      "JumpStart",
+      "Landing"
+    ],
+    "animation_class": "ABP_SeoyoonLocomotion_C",
+    "idle_walk_run": true,
+    "jump_start_fall_landing": true,
+    "double_jump": true,
+    "fall_to_jump_start": true,
+    "landed": true,
+    "root_motion_disabled": true,
+    "method": "PIE에서 조이스틱 입력과 RequestJump를 호출하고 실제 AnimInstance 상태를 매 프레임 기록",
+    "error": null,
+    "passed": true
+  },
+  "passed": true
+}

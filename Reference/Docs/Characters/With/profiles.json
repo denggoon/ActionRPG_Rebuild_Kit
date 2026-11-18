@@ -1,0 +1,27 @@
+[
+  {
+    "id": "Seoyoon",
+    "profile": "/Game/Characters/With/Profiles/DA_Player_Seoyoon.DA_Player_Seoyoon",
+    "mesh": "/Game/Characters/Seoyoon/SecondaryMotion/Seoyoon_SecondaryMotion/SkeletalMeshes/Seoyoon_SecondaryMotion.Seoyoon_SecondaryMotion"
+  },
+  {
+    "id": "With_3_5",
+    "profile": "/Game/Characters/With/Profiles/DA_Player_With_3_5.DA_Player_With_3_5",
+    "mesh": "/Game/Characters/With/Variants/V_3_5_Final/SK_With_3_5.SK_With_3_5"
+  },
+  {
+    "id": "With_4_0",
+    "profile": "/Game/Characters/With/Profiles/DA_Player_With_4_0.DA_Player_With_4_0",
+    "mesh": "/Game/Characters/With/Variants/V_4_0/SK_With_4_0.SK_With_4_0"
+  },
+  {
+    "id": "With_4_3",
+    "profile": "/Game/Characters/With/Profiles/DA_Player_With_4_3.DA_Player_With_4_3",
+    "mesh": "/Game/Characters/With/Variants/V_4_3/SK_With_4_3.SK_With_4_3"
+  },
+  {
+    "id": "With_4_5",
+    "profile": "/Game/Characters/With/Profiles/DA_Player_With_4_5.DA_Player_With_4_5",
+    "mesh": "/Game/Characters/With/Variants/V_4_5/SK_With_4_5.SK_With_4_5"
+  }
+]

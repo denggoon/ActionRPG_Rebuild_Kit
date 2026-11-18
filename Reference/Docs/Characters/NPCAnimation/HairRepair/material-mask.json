@@ -1,0 +1,13 @@
+{
+  "vertices": 132416,
+  "polygons": 197402,
+  "positions_sha256": "d13046f27be698d88dbc215867225d6dc344f73ce68665075d2ef59fbf7c6a2b",
+  "uv_sha256": [
+    "ed09d7f047d568c4bee2e35fc32c490e8e8be1cc2719133b407a36f43f11bb00",
+    "03cdf12bc1f3c58fb2f5da6f17dc88d9bcbd219fd7ff180f2ff2947598500c72"
+  ],
+  "weights_sha256": "65d91d99b0153b593225eaa1889cc738fc9e33ce643c02f78aab769bc369ce74",
+  "hair_vertices": 8135,
+  "skin_vertices": 1097,
+  "geometry_modified": false
+}

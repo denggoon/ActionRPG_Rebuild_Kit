@@ -1,0 +1,2580 @@
+{
+  "dependencies": {
+    "/Game/Backgrounds/MainSet31/Main_set31": [
+      "/Script/NavigationSystem",
+      "/Script/CinematicCamera",
+      "/Script/Foliage",
+      "/Script/Landscape",
+      "/Script/Niagara",
+      "/Engine/EngineMaterials/DefaultPhysicalMaterial",
+      "/Engine/EngineMaterials/WorldGridMaterial",
+      "/Game/StylizedProvencal/Blueprints/BP_Ground_Bricks",
+      "/Game/StylizedProvencal/Blueprints/BP_RiverSpline",
+      "/Game/StylizedProvencal/Materials/MI_Flora_3",
+      "/Game/StylizedProvencal/Materials/MI_Flora_02",
+      "/Game/StylizedProvencal/Materials/MI_Flora_02_TwoSided_2_Field",
+      "/Game/StylizedProvencal/Materials/MI_Grass_a",
+      "/Game/StylizedProvencal/Materials/MI_House_Decals",
+      "/Game/StylizedProvencal/Materials/MI_PP_ToonShading",
+      "/Game/StylizedProvencal/Materials/MI_Rocks_",
+      "/Game/StylizedProvencal/Materials/MI_Rocks_Bricks",
+      "/Game/StylizedProvencal/Materials/MI_Rocks_Bricks_2",
+      "/Game/StylizedProvencal/Materials/MI_Rock_Walls",
+      "/Game/StylizedProvencal/Materials/MI_Rock_Walls_2",
+      "/Game/StylizedProvencal/Materials/MI_Tree_Flora_02",
+      "/Game/StylizedProvencal/Materials/MI_Tree_Flora_03",
+      "/Game/StylizedProvencal/Materials/MI_Tree_Flora_04",
+      "/Game/StylizedProvencal/Materials/MM_PP_Sharpen",
+      "/Game/StylizedProvencal/Meshes/SMF_Forest_Bush_2",
+      "/Game/StylizedProvencal/Meshes/SMF_Forest_Bush_3",
+      "/Game/StylizedProvencal/Meshes/SMF_Forest_Bush_4",
+      "/Game/StylizedProvencal/Meshes/SMF_Forest_Rock_1",
+      "/Game/StylizedProvencal/Meshes/SMF_Forest_Rock_2",
+      "/Game/StylizedProvencal/Meshes/SMF_Forest_Rock_3",
+      "/Game/StylizedProvencal/Meshes/SMF_Forest_Rock_4",
+      "/Game/StylizedProvencal/Meshes/SMF_GrassField_01_a",
+      "/Game/StylizedProvencal/Meshes/SMF_GrassField_01_b",
+      "/Game/StylizedProvencal/Meshes/SMF_GrassField_02_a",
+      "/Game/StylizedProvencal/Meshes/SMF_GrassField_02_b",
+      "/Game/StylizedProvencal/Meshes/SMF_Grass_Small_01_a",
+      "/Game/StylizedProvencal/Meshes/SMF_Grass_Small_01_b",
+      "/Game/StylizedProvencal/Meshes/SMF_Grass_Small_02_a",
+      "/Game/StylizedProvencal/Meshes/SMF_Grass_Small_02_b",
+      "/Game/StylizedProvencal/Meshes/SM_Bush_01",
+      "/Game/StylizedProvencal/Meshes/SM_Bush_02",
+      "/Game/StylizedProvencal/Meshes/SM_Bush_03",
+      "/Game/StylizedProvencal/Meshes/SM_Bush_04",
+      "/Game/StylizedProvencal/Meshes/SM_Clouds",
+      "/Game/StylizedProvencal/Meshes/SM_Flower_01_c",
+      "/Game/StylizedProvencal/Meshes/SM_Flower_02_c",
+      "/Game/StylizedProvencal/Meshes/SM_Flower_03_a",
+      "/Game/StylizedProvencal/Meshes/SM_GrassField_01_a",
+      "/Game/StylizedProvencal/Meshes/SM_GrassField_01_b",
+      "/Game/StylizedProvencal/Meshes/SM_GrassField_02_a",
+      "/Game/StylizedProvencal/Meshes/SM_GrassField_02_b",
+      "/Game/StylizedProvencal/Meshes/SM_Grass_Small_01_a",
+      "/Game/StylizedProvencal/Meshes/SM_Grass_Small_01_b",
+      "/Game/StylizedProvencal/Meshes/SM_Grass_Small_02_a",
+      "/Game/StylizedProvencal/Meshes/SM_Grass_Small_02_b",
+      "/Game/StylizedProvencal/Meshes/SM_RockBrick_Medium_01",
+      "/Game/StylizedProvencal/Meshes/SM_RockBrick_Medium_02",
+      "/Game/StylizedProvencal/Meshes/SM_RockBrick_Small_01",
+      "/Game/StylizedProvencal/Meshes/SM_RockBrick_Small_02",
+      "/Game/StylizedProvencal/Meshes/SM_RockBrick_Small_03",
+      "/Game/StylizedProvencal/Meshes/SM_Rock_Cliff_01",
+      "/Game/StylizedProvencal/Meshes/SM_Rock_Cliff_02",
+      "/Game/StylizedProvencal/Meshes/SM_Rock_Cliff_03",
+      "/Game/StylizedProvencal/Meshes/SM_Rock_Cliff_04",
+      "/Game/StylizedProvencal/Meshes/SM_Rock_Large_01",
+      "/Game/StylizedProvencal/Meshes/SM_Rock_Large_02",
+      "/Game/StylizedProvencal/Meshes/SM_Rock_Small_01",
+      "/Game/StylizedProvencal/Meshes/SM_Rock_Small_02",
+      "/Game/StylizedProvencal/Meshes/SM_Rock_Small_03",
+      "/Game/StylizedProvencal/Meshes/SM_Rock_Wall_01",
+      "/Game/StylizedProvencal/Meshes/SM_Rock_Wall_02",
+      "/Game/StylizedProvencal/Meshes/SM_Vines_Group_01",
+      "/Game/StylizedProvencal/Meshes/SM_Vines_Group_01_b",
+      "/Game/StylizedProvencal/Meshes/SM_Vines_Group_02",
+      "/Game/StylizedProvencal/Meshes/SM_Vines_Group_02_b",
+      "/Game/StylizedProvencal/Meshes/SM_Vines_Group_03",
+      "/Game/StylizedProvencal/Meshes/SM_Vines_Group_03_b",
+      "/Game/StylizedProvencal/Meshes/SM_Vines_Group_04",
+      "/Game/StylizedProvencal/Meshes/SM_Vines_Group_04_b",
+      "/Game/StylizedProvencal/Meshes/SM_Vine_01",
+      "/Game/StylizedProvencal/Meshes/SM_Vine_01_b",
+      "/Game/StylizedProvencal/Meshes/SM_Vine_02",
+      "/Game/StylizedProvencal/Meshes/SM_Vine_03",
+      "/Game/StylizedProvencal/Meshes/SM_Vine_04",
+      "/Game/StylizedProvencal/Meshes/SM_Vine_05",
+      "/Game/StylizedProvencal/Meshes/SM_Vine_06",
+      "/Game/StylizedProvencal/Particles/P_Windtrail",
+      "/Game/StylizedProvencal/Maps/LayerInfo/Default_LayerInfo",
+      "/Game/StylizedProvencal/Maps/LayerInfo/Dirt_LayerInfo",
+      "/Game/StylizedProvencal/Maps/LayerInfo/Flowers_Full_LayerInfo",
+      "/Game/StylizedProvencal/Maps/LayerInfo/Flowers_Light_LayerInfo",
+      "/Game/StylizedProvencal/Maps/LayerInfo/Grass_02_LayerInfo",
+      "/Game/StylizedProvencal/Maps/LayerInfo/Grass_LayerInfo",
+      "/Game/StylizedProvencal/Materials/Landscape/ML_Flowers_Full",
+      "/Game/StylizedProvencal/Materials/Landscape/ML_Flowers_Light",
+      "/Game/StylizedProvencal/Materials/Landscape/ML_Grass",
+      "/Game/StylizedProvencal/Materials/Landscape/RVT_Landscape_Color",
+      "/Game/StylizedProvencal/Materials/Landscape/RVT_Landscape_Height",
+      "/Engine/EngineSky/BP_Sky_Sphere",
+      "/Engine/EngineSky/M_Sky_Panning_Clouds2",
+      "/Engine/EditorResources/LightIcons/S_LightError",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Blueprints/BP_PRE_Flower_Pot_01",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Blueprints/BP_PRE_Flower_Pot_02",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Blueprints/BP_PRE_Flower_Pot_3",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Blueprints/BP_PRE_Flower_Pot_4",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Blueprints/BP_Walls",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Blueprints/BP_WaterMill_Wheel",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Blueprints/BP_Windmill",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/FTS_ForestSpawner",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Atlas",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Ground_VertexPaint",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_House_Walls_VertexPaint",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Rocks_Bricks_02",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_RoofTile_VertexPaint",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_TunnelProps",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_WoodenMeshes",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SMF_Forest_Tree01",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SMF_Forest_Tree02",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SMF_Forest_Tree03",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SMF_Forest_Tree04",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SMF_Forest_Tree05",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SMF_Forest_Tree06",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Barrel",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Barrel_Open",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Barrel_Top",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Bench",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Bridge",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Cart",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Crate_01",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Crate_02",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Crate_03",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Door",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Fence_01",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Fence_02",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_House_01",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_House_02",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_House_Barn",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_House_Passage",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_House_Tower",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Jar_01",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Jar_02",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_RoofTile_02",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Shrine",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Shrine_Candle",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Stool",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Tree_01",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Tree_02",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Tree_03",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Tree_Cypress",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Tunnel",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_WaterMill_House",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_WoodenBeam_01",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_WoodenBeam_02",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_WoodenBeam_03",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_WoodenBeam_04",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_WoodenBeam_05",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_WoodenPlank_01",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_WoodenPlank_02",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_WoodenPlank_03",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Wooden_Arch_Tunnel",
+      "/Game/Backgrounds/MainSet31/TripoModels/anime_head_3d_model/anime_head_3d_model",
+      "/Game/Backgrounds/MainSet31/TripoModels/anime_head_3d_model_1/anime_head_3d_model_1",
+      "/Game/Backgrounds/MainSet31/TripoModels/armored_knight_3d_model/armored_knight_3d_model",
+      "/Game/Backgrounds/MainSet31/TripoModels/chr_S_01/armored_female_3d_model_0",
+      "/Game/Backgrounds/MainSet31/TripoModels/chr_S_01/armored_female_3d_model_1",
+      "/Game/Backgrounds/MainSet31/TripoModels/chr_S_01/armored_female_3d_model_3",
+      "/Game/Backgrounds/MainSet31/TripoModels/fantasy_armor_character_3d_model/fantasy_armor_character_3d_model",
+      "/Game/Backgrounds/MainSet31/TripoModels/fantasy_armor_character_3d_model_1/fantasy_armor_character_3d_model_1",
+      "/Game/Backgrounds/MainSet31/_GENERATED/zepmoro/Combined_C5FE886D",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_140026/Stone_Well_10k_Import0001",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_tower02/corner-watchtower-3d_Import0005",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_tower01/fortress-tower-3d_Import0002",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_140525/Cloaked_Statue_Stylized_30k_Import0002",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_142612/Rocky-Mountain-8K-Texture_Import0005",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Round_Cobblestone/Round_Cobblestone_Plaza_Import0003",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_wooden_barrel/wooden_barrel_remesh_20k_Import0004",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_wood/stacked_logs_remesh_30k_Import0011",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_tent02/market_props_remesh_60k_Import0008",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_streetlamp/medieval_wooden_street_lamp_quad_5k_Import0002",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_signpost/medieval_wooden_signpost_remesh_quad_Import0001",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_Pocket/burlap_sack_remesh_20k_Import0005",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_notice/medieval_wooden_notice_board_quad_5k_Import0003",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_flowerbox/flowerbox_remesh_35k_Import0002",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_bridge2/volcano_wide_stone_bridge_remesh_40k_Import0009",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_bridge/volcano_stone_arch_bridge_remesh_45k_Import0007",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b9/lava_flow_decor_02_remesh_10k_Import0013",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b9/lava_flow_decor_02_remesh_10k_Import0013_Mat",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b8/lava_flow_decor_01_remesh_15k_Import0012",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b8/lava_flow_decor_01_remesh_15k_Import0012_Mat",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b7/lava_flow_decor_03_remesh_15k_Import0011",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b7/lava_flow_decor_03_remesh_15k_Import0011_Mat",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b6/ground_slab_03_small_remesh_6k_Import0003",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b5/ground_slab_01_large_remesh_15k_Import0002",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b4/ground_slab_02_medium_remesh_10k_Import0001",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b3/flat_stone_03_remesh_8k_Import0003",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b2/flat_stone_02_remesh_8k_Import0002",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b1/flat_stone_01_remesh_8k_Import0001",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano9/caldera_rim_rock_02_remesh_18k_Import0001",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano8/caldera_rim_rock_03_remesh_18k_Import0002",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano7/caldera_rim_rock_01_remesh_18k_Import0001",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano6/volcano_tile_lava_straight_remesh_30k_Import0001",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano5/crater_mod_lava_straight_remesh_30k_Import0008",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano4/lava_steep_waterfall_remesh_30k_Import0006",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano3/crater_mod_lava_fork_remesh_30k_Import0005",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano2/lava_canyon_waterfall_remesh_35k_Import0004",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano14/rubble_cluster_lava_remesh_18k_Import0007",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano13/lava_pillar_02_remesh_20k_Import0006",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano12/lava_pillar_01_remesh_20k_Import0005",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano11/volcano_rock_large_spire_remesh_20k_Import0003",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano10/volcano_rock_medium_cluster_remesh_15k_Import0002",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano/volcano_crater_remesh_35k_Import0003",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_rock03/rock_piece_03_remesh_15k_Import0002",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine_cart/trestle_part_05_remesh_15k_Import0008",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine07/miner_cabin_house_remesh_45k_Import0010",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine06_1/foreman_canopy_remesh_30k_Import0009",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine06/foreman_lodge_main_remesh_60k_Import0008",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine05/volcano_mining_crane_remesh_35k_Import0010",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine04/long_timber_beam_2x_remesh_3k_Import0007_Mat",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine02/modular_rail_symmetric_remesh_10k_Import0006_Mat",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine01/trestle_part_03_remesh_15k_Import0001",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_firewood/firewood_rack_remesh_30k_Import0003",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_Fireplace/brazier_remesh_25k_Import0008",
+      "/Game/Backgrounds/MainSet31/MeshyImports/prop_chain_fence/chain_fence_remesh_6k_Import0007",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_cart01/medieval_cart_remesh_30k_Import0009",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_bench_single/bench_single_remesh_15k_Import0011",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_bench_double/bench_double_remesh_20k_Import0010",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_banner_stand/standing_banner_remesh_20k_Import0009",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_banner/medieval_banner_remesh_20k_Import0001",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_axewood/chopping_axe_remesh_25k_Import0010",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261019_171214/anime_gothic_knight_character_Import0003",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261019_114415/Meshy_Model_Import0001",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261015_131219/GirlCharacter_NeatHair_Import0005",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261012_175628/blue-roof-townhouse-8k_Import0004",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_171933/castle-wall-panel-quad_Import0001",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_164136/서윤_Import0001",
+      "/Game/Backgrounds/MainSet31/MeshyImports/castle-gateA/Meshy_Model_Import0004",
+      "/Game/Backgrounds/MainSet31/MeshyImports/castle-gate_new/Castle_Wall_4K_30k_Quad_Import0007",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Castle_midle/castle-corner-turret-tri_Import0002",
+      "/Game/Backgrounds/MainSet31/MeshyImports/chr_blacksmith/blacksmith_60k_Import0001",
+      "/Game/Backgrounds/MainSet31/MeshyImports/chr_guard/Medieval_Knight_Remesh_60k_Import0002",
+      "/Game/Backgrounds/MainSet31/MeshyImports/chr_innkeeper/innkeeper_quad_100k_Import0001",
+      "/Game/Backgrounds/MainSet31/MeshyImports/chr_market/village_girl_remesh_60k_Import0004",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_00/Azure_Dome_Manor_50k_Import0003",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_01/blue-roof-house-3d_Import0001",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_02/Wooden_Market_Stall_10k_Import0002",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_03/cottage_vibrant_50k_Import0005",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_04/blacksmith_4k_70k_Import0006",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_05/market_stall_remesh_70k_Import0001",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_06/weapon_market_stall_remesh_70k_Import0002",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_07/medieval_tavern_remesh_70k_Import0003",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_fire_entrance/volcano_mine_entrance_remesh_45k_Import0001",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_fire_smelter/volcano_mine_smelter_remesh_70k_Import0009",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_guard_post/guard_post_remesh_35k_Import0006",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_tent01/tent-canopy-frame-lowpoly_Import0003",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_tent02/pavilion_tent_remesh_30k_Import0006",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/Landscape/MI_Landscape",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Maps/LayerInfo/Dirt_02_LayerInfo",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Maps/LayerInfo/Dirt_dust_LayerInfo"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Castle_midle/castle-corner-turret-tri_Import0002": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Castle_midle/castle-corner-turret-tri_Import0002_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Castle_midle/castle-corner-turret-tri_Import0002_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Castle_midle/castle-corner-turret-tri_Import0002_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Castle_midle/castle-corner-turret-tri_Import0002_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Castle_midle/castle-corner-turret-tri_Import0002_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Castle_midle/castle-corner-turret-tri_Import0002_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Castle_midle/castle-corner-turret-tri_Import0002_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Castle_midle/castle-corner-turret-tri_Import0002_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_140026/Stone_Well_10k_Import0001": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_140026/Stone_Well_10k_Import0001_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_140026/Stone_Well_10k_Import0001_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_140026/Stone_Well_10k_Import0001_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/MeshyImports/Import_20261001_140026/Stone_Well_10k_Import0001_Metallic",
+      "/Game/MeshyImports/Import_20261001_140026/Stone_Well_10k_Import0001_Roughness",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_140026/Stone_Well_10k_Import0001_BaseColor"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_140525/Cloaked_Statue_Stylized_30k_Import0002": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_140525/Cloaked_Statue_Stylized_30k_Import0002_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_140525/Cloaked_Statue_Stylized_30k_Import0002_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/MeshyImports/Import_20261001_140525/Cloaked_Statue_Stylized_30k_Import0002_BaseColor",
+      "/Game/MeshyImports/Import_20261001_140525/Cloaked_Statue_Stylized_30k_Import0002_Metallic",
+      "/Game/MeshyImports/Import_20261001_140525/Cloaked_Statue_Stylized_30k_Import0002_Roughness",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_142612/Rocky-Mountain-8K-Texture_Import0005": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_142612/Rocky-Mountain-8K-Texture_Import0005_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_142612/Rocky-Mountain-8K-Texture_Import0005_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_142612/Rocky-Mountain-8K-Texture_Import0005_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Game/MeshyImports/Import_20261001_142612/Rocky-Mountain-8K-Texture_Import0005_Metallic",
+      "/Game/MeshyImports/Import_20261001_142612/Rocky-Mountain-8K-Texture_Import0005_Normal",
+      "/Game/MeshyImports/Import_20261001_142612/Rocky-Mountain-8K-Texture_Import0005_Roughness",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_142612/Rocky-Mountain-8K-Texture_Import0005_BaseColor"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_164136/서윤_Import0001": [
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_164136/서윤_Import0001_Mat",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_164136/서윤_Import0001_Skeleton"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_164136/서윤_Import0001_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_164136/서윤_Import0001_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_164136/서윤_Import0001_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_164136/서윤_Import0001_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_164136/서윤_Import0001_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_164136/서윤_Import0001_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_164136/서윤_Import0001_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_164136/서윤_Import0001_Skeleton": [
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_164136/서윤_Import0001"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_171933/castle-wall-panel-quad_Import0001": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_171933/castle-wall-panel-quad_Import0001_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_171933/castle-wall-panel-quad_Import0001_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_171933/castle-wall-panel-quad_Import0001_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_171933/castle-wall-panel-quad_Import0001_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_171933/castle-wall-panel-quad_Import0001_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_171933/castle-wall-panel-quad_Import0001_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_171933/castle-wall-panel-quad_Import0001_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_171933/castle-wall-panel-quad_Import0001_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261012_175628/blue-roof-townhouse-8k_Import0004": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261012_175628/blue-roof-townhouse-8k_Import0004_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261012_175628/blue-roof-townhouse-8k_Import0004_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261012_175628/blue-roof-townhouse-8k_Import0004_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261012_175628/blue-roof-townhouse-8k_Import0004_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261012_175628/blue-roof-townhouse-8k_Import0004_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261012_175628/blue-roof-townhouse-8k_Import0004_Normal",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261012_175628/blue-roof-townhouse-8k_Import0004_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261012_175628/blue-roof-townhouse-8k_Import0004_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261012_175628/blue-roof-townhouse-8k_Import0004_Normal": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261012_175628/blue-roof-townhouse-8k_Import0004_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261015_131219/GirlCharacter_NeatHair_Import0005": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261015_131219/GirlCharacter_NeatHair_Import0005_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261015_131219/GirlCharacter_NeatHair_Import0005_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261015_131219/GirlCharacter_NeatHair_Import0005_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261015_131219/GirlCharacter_NeatHair_Import0005_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261015_131219/GirlCharacter_NeatHair_Import0005_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261015_131219/GirlCharacter_NeatHair_Import0005_Normal",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261015_131219/GirlCharacter_NeatHair_Import0005_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261015_131219/GirlCharacter_NeatHair_Import0005_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261015_131219/GirlCharacter_NeatHair_Import0005_Normal": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261015_131219/GirlCharacter_NeatHair_Import0005_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261019_114415/Meshy_Model_Import0001": [
+      "/Script/NavigationSystem",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261019_114415/Meshy_Model_Import0001_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261019_114415/Meshy_Model_Import0001_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261019_114415/Meshy_Model_Import0001_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261019_114415/Meshy_Model_Import0001_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261019_114415/Meshy_Model_Import0001_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261019_114415/Meshy_Model_Import0001_Normal",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261019_114415/Meshy_Model_Import0001_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261019_114415/Meshy_Model_Import0001_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261019_114415/Meshy_Model_Import0001_Normal": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261019_114415/Meshy_Model_Import0001_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261019_171214/anime_gothic_knight_character_Import0003": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261019_171214/anime_gothic_knight_character_Import0003_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261019_171214/anime_gothic_knight_character_Import0003_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261019_171214/anime_gothic_knight_character_Import0003_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261019_171214/anime_gothic_knight_character_Import0003_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261019_171214/anime_gothic_knight_character_Import0003_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261019_171214/anime_gothic_knight_character_Import0003_Normal",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261019_171214/anime_gothic_knight_character_Import0003_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261019_171214/anime_gothic_knight_character_Import0003_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261019_171214/anime_gothic_knight_character_Import0003_Normal": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261019_171214/anime_gothic_knight_character_Import0003_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_Fireplace/brazier_remesh_25k_Import0008": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_Fireplace/brazier_remesh_25k_Import0008_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_Fireplace/brazier_remesh_25k_Import0008_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_Fireplace/brazier_remesh_25k_Import0008_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_Fireplace/brazier_remesh_25k_Import0008_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_Fireplace/brazier_remesh_25k_Import0008_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_Fireplace/brazier_remesh_25k_Import0008_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_Fireplace/brazier_remesh_25k_Import0008_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_Fireplace/brazier_remesh_25k_Import0008_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_Pocket/burlap_sack_remesh_20k_Import0005": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_Pocket/burlap_sack_remesh_20k_Import0005_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_Pocket/burlap_sack_remesh_20k_Import0005_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_Pocket/burlap_sack_remesh_20k_Import0005_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_Pocket/burlap_sack_remesh_20k_Import0005_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_Pocket/burlap_sack_remesh_20k_Import0005_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_Pocket/burlap_sack_remesh_20k_Import0005_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_Pocket/burlap_sack_remesh_20k_Import0005_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_Pocket/burlap_sack_remesh_20k_Import0005_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_axewood/chopping_axe_remesh_25k_Import0010": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_axewood/chopping_axe_remesh_25k_Import0010_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_axewood/chopping_axe_remesh_25k_Import0010_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_axewood/chopping_axe_remesh_25k_Import0010_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_axewood/chopping_axe_remesh_25k_Import0010_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_axewood/chopping_axe_remesh_25k_Import0010_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_axewood/chopping_axe_remesh_25k_Import0010_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_axewood/chopping_axe_remesh_25k_Import0010_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_axewood/chopping_axe_remesh_25k_Import0010_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_banner/medieval_banner_remesh_20k_Import0001": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_banner/medieval_banner_remesh_20k_Import0001_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_banner/medieval_banner_remesh_20k_Import0001_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_banner/medieval_banner_remesh_20k_Import0001_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_banner/medieval_banner_remesh_20k_Import0001_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_banner/medieval_banner_remesh_20k_Import0001_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_banner/medieval_banner_remesh_20k_Import0001_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_banner/medieval_banner_remesh_20k_Import0001_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_banner/medieval_banner_remesh_20k_Import0001_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_banner_stand/standing_banner_remesh_20k_Import0009": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_banner_stand/standing_banner_remesh_20k_Import0009_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_banner_stand/standing_banner_remesh_20k_Import0009_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_banner_stand/standing_banner_remesh_20k_Import0009_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_banner_stand/standing_banner_remesh_20k_Import0009_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_banner_stand/standing_banner_remesh_20k_Import0009_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_banner_stand/standing_banner_remesh_20k_Import0009_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_banner_stand/standing_banner_remesh_20k_Import0009_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_banner_stand/standing_banner_remesh_20k_Import0009_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_bench_double/bench_double_remesh_20k_Import0010": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_bench_double/bench_double_remesh_20k_Import0010_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_bench_double/bench_double_remesh_20k_Import0010_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_bench_double/bench_double_remesh_20k_Import0010_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_bench_double/bench_double_remesh_20k_Import0010_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_bench_double/bench_double_remesh_20k_Import0010_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_bench_double/bench_double_remesh_20k_Import0010_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_bench_double/bench_double_remesh_20k_Import0010_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_bench_double/bench_double_remesh_20k_Import0010_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_bench_single/bench_single_remesh_15k_Import0011": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_bench_single/bench_single_remesh_15k_Import0011_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_bench_single/bench_single_remesh_15k_Import0011_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_bench_single/bench_single_remesh_15k_Import0011_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_bench_single/bench_single_remesh_15k_Import0011_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_bench_single/bench_single_remesh_15k_Import0011_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_bench_single/bench_single_remesh_15k_Import0011_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_bench_single/bench_single_remesh_15k_Import0011_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_bench_single/bench_single_remesh_15k_Import0011_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_cart01/medieval_cart_remesh_30k_Import0009": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_cart01/medieval_cart_remesh_30k_Import0009_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_cart01/medieval_cart_remesh_30k_Import0009_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_cart01/medieval_cart_remesh_30k_Import0009_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_cart01/medieval_cart_remesh_30k_Import0009_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_cart01/medieval_cart_remesh_30k_Import0009_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_cart01/medieval_cart_remesh_30k_Import0009_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_cart01/medieval_cart_remesh_30k_Import0009_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_cart01/medieval_cart_remesh_30k_Import0009_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine01/trestle_part_03_remesh_15k_Import0001": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine01/trestle_part_03_remesh_15k_Import0001_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine01/trestle_part_03_remesh_15k_Import0001_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine01/trestle_part_03_remesh_15k_Import0001_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine01/trestle_part_03_remesh_15k_Import0001_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine01/trestle_part_03_remesh_15k_Import0001_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine01/trestle_part_03_remesh_15k_Import0001_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine01/trestle_part_03_remesh_15k_Import0001_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine01/trestle_part_03_remesh_15k_Import0001_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine02/modular_rail_symmetric_remesh_10k_Import0006_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine02/modular_rail_symmetric_remesh_10k_Import0006_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine02/modular_rail_symmetric_remesh_10k_Import0006_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine02/modular_rail_symmetric_remesh_10k_Import0006_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine02/modular_rail_symmetric_remesh_10k_Import0006_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine02/modular_rail_symmetric_remesh_10k_Import0006_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine02/modular_rail_symmetric_remesh_10k_Import0006_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine04/long_timber_beam_2x_remesh_3k_Import0007_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine04/long_timber_beam_2x_remesh_3k_Import0007_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine04/long_timber_beam_2x_remesh_3k_Import0007_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine04/long_timber_beam_2x_remesh_3k_Import0007_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine04/long_timber_beam_2x_remesh_3k_Import0007_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine04/long_timber_beam_2x_remesh_3k_Import0007_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine04/long_timber_beam_2x_remesh_3k_Import0007_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine05/volcano_mining_crane_remesh_35k_Import0010": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine05/volcano_mining_crane_remesh_35k_Import0010_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine05/volcano_mining_crane_remesh_35k_Import0010_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine05/volcano_mining_crane_remesh_35k_Import0010_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine05/volcano_mining_crane_remesh_35k_Import0010_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine05/volcano_mining_crane_remesh_35k_Import0010_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine05/volcano_mining_crane_remesh_35k_Import0010_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine05/volcano_mining_crane_remesh_35k_Import0010_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine05/volcano_mining_crane_remesh_35k_Import0010_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine06/foreman_lodge_main_remesh_60k_Import0008": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine06/foreman_lodge_main_remesh_60k_Import0008_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine06/foreman_lodge_main_remesh_60k_Import0008_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine06/foreman_lodge_main_remesh_60k_Import0008_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine06/foreman_lodge_main_remesh_60k_Import0008_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine06/foreman_lodge_main_remesh_60k_Import0008_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine06/foreman_lodge_main_remesh_60k_Import0008_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine06/foreman_lodge_main_remesh_60k_Import0008_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine06/foreman_lodge_main_remesh_60k_Import0008_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine06_1/foreman_canopy_remesh_30k_Import0009": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine06_1/foreman_canopy_remesh_30k_Import0009_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine06_1/foreman_canopy_remesh_30k_Import0009_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine06_1/foreman_canopy_remesh_30k_Import0009_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine06_1/foreman_canopy_remesh_30k_Import0009_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine06_1/foreman_canopy_remesh_30k_Import0009_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine06_1/foreman_canopy_remesh_30k_Import0009_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine06_1/foreman_canopy_remesh_30k_Import0009_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine06_1/foreman_canopy_remesh_30k_Import0009_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine07/miner_cabin_house_remesh_45k_Import0010": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine07/miner_cabin_house_remesh_45k_Import0010_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine07/miner_cabin_house_remesh_45k_Import0010_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine07/miner_cabin_house_remesh_45k_Import0010_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine07/miner_cabin_house_remesh_45k_Import0010_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine07/miner_cabin_house_remesh_45k_Import0010_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine07/miner_cabin_house_remesh_45k_Import0010_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine07/miner_cabin_house_remesh_45k_Import0010_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine07/miner_cabin_house_remesh_45k_Import0010_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine_cart/trestle_part_05_remesh_15k_Import0008": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine_cart/trestle_part_05_remesh_15k_Import0008_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine_cart/trestle_part_05_remesh_15k_Import0008_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine_cart/trestle_part_05_remesh_15k_Import0008_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine_cart/trestle_part_05_remesh_15k_Import0008_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine_cart/trestle_part_05_remesh_15k_Import0008_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine_cart/trestle_part_05_remesh_15k_Import0008_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine_cart/trestle_part_05_remesh_15k_Import0008_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine_cart/trestle_part_05_remesh_15k_Import0008_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_rock03/rock_piece_03_remesh_15k_Import0002": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_rock03/rock_piece_03_remesh_15k_Import0002_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_rock03/rock_piece_03_remesh_15k_Import0002_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_rock03/rock_piece_03_remesh_15k_Import0002_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_rock03/rock_piece_03_remesh_15k_Import0002_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_rock03/rock_piece_03_remesh_15k_Import0002_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_rock03/rock_piece_03_remesh_15k_Import0002_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_rock03/rock_piece_03_remesh_15k_Import0002_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_rock03/rock_piece_03_remesh_15k_Import0002_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano/volcano_crater_remesh_35k_Import0003": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano/volcano_crater_remesh_35k_Import0003_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano/volcano_crater_remesh_35k_Import0003_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano/volcano_crater_remesh_35k_Import0003_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano/volcano_crater_remesh_35k_Import0003_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano/volcano_crater_remesh_35k_Import0003_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano/volcano_crater_remesh_35k_Import0003_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano/volcano_crater_remesh_35k_Import0003_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano/volcano_crater_remesh_35k_Import0003_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano10/volcano_rock_medium_cluster_remesh_15k_Import0002": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano10/volcano_rock_medium_cluster_remesh_15k_Import0002_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano10/volcano_rock_medium_cluster_remesh_15k_Import0002_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano10/volcano_rock_medium_cluster_remesh_15k_Import0002_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano10/volcano_rock_medium_cluster_remesh_15k_Import0002_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano10/volcano_rock_medium_cluster_remesh_15k_Import0002_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano10/volcano_rock_medium_cluster_remesh_15k_Import0002_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano10/volcano_rock_medium_cluster_remesh_15k_Import0002_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano10/volcano_rock_medium_cluster_remesh_15k_Import0002_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano11/volcano_rock_large_spire_remesh_20k_Import0003": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano11/volcano_rock_large_spire_remesh_20k_Import0003_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano11/volcano_rock_large_spire_remesh_20k_Import0003_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano11/volcano_rock_large_spire_remesh_20k_Import0003_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano11/volcano_rock_large_spire_remesh_20k_Import0003_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano11/volcano_rock_large_spire_remesh_20k_Import0003_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano11/volcano_rock_large_spire_remesh_20k_Import0003_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano11/volcano_rock_large_spire_remesh_20k_Import0003_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano11/volcano_rock_large_spire_remesh_20k_Import0003_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano12/lava_pillar_01_remesh_20k_Import0005": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano12/lava_pillar_01_remesh_20k_Import0005_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano12/lava_pillar_01_remesh_20k_Import0005_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano12/lava_pillar_01_remesh_20k_Import0005_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano12/lava_pillar_01_remesh_20k_Import0005_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano12/lava_pillar_01_remesh_20k_Import0005_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano12/lava_pillar_01_remesh_20k_Import0005_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano12/lava_pillar_01_remesh_20k_Import0005_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano12/lava_pillar_01_remesh_20k_Import0005_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano13/lava_pillar_02_remesh_20k_Import0006": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano13/lava_pillar_02_remesh_20k_Import0006_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano13/lava_pillar_02_remesh_20k_Import0006_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano13/lava_pillar_02_remesh_20k_Import0006_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano13/lava_pillar_02_remesh_20k_Import0006_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano13/lava_pillar_02_remesh_20k_Import0006_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano13/lava_pillar_02_remesh_20k_Import0006_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano13/lava_pillar_02_remesh_20k_Import0006_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano13/lava_pillar_02_remesh_20k_Import0006_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano14/rubble_cluster_lava_remesh_18k_Import0007": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano14/rubble_cluster_lava_remesh_18k_Import0007_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano14/rubble_cluster_lava_remesh_18k_Import0007_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano14/rubble_cluster_lava_remesh_18k_Import0007_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano14/rubble_cluster_lava_remesh_18k_Import0007_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano14/rubble_cluster_lava_remesh_18k_Import0007_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano14/rubble_cluster_lava_remesh_18k_Import0007_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano14/rubble_cluster_lava_remesh_18k_Import0007_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano14/rubble_cluster_lava_remesh_18k_Import0007_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano2/lava_canyon_waterfall_remesh_35k_Import0004": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano2/lava_canyon_waterfall_remesh_35k_Import0004_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano2/lava_canyon_waterfall_remesh_35k_Import0004_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano2/lava_canyon_waterfall_remesh_35k_Import0004_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano2/lava_canyon_waterfall_remesh_35k_Import0004_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano2/lava_canyon_waterfall_remesh_35k_Import0004_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano2/lava_canyon_waterfall_remesh_35k_Import0004_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano2/lava_canyon_waterfall_remesh_35k_Import0004_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano2/lava_canyon_waterfall_remesh_35k_Import0004_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano3/crater_mod_lava_fork_remesh_30k_Import0005": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano3/crater_mod_lava_fork_remesh_30k_Import0005_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano3/crater_mod_lava_fork_remesh_30k_Import0005_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano3/crater_mod_lava_fork_remesh_30k_Import0005_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano3/crater_mod_lava_fork_remesh_30k_Import0005_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano3/crater_mod_lava_fork_remesh_30k_Import0005_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano3/crater_mod_lava_fork_remesh_30k_Import0005_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano3/crater_mod_lava_fork_remesh_30k_Import0005_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano3/crater_mod_lava_fork_remesh_30k_Import0005_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano4/lava_steep_waterfall_remesh_30k_Import0006": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano4/lava_steep_waterfall_remesh_30k_Import0006_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano4/lava_steep_waterfall_remesh_30k_Import0006_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano4/lava_steep_waterfall_remesh_30k_Import0006_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano4/lava_steep_waterfall_remesh_30k_Import0006_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano4/lava_steep_waterfall_remesh_30k_Import0006_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano4/lava_steep_waterfall_remesh_30k_Import0006_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano4/lava_steep_waterfall_remesh_30k_Import0006_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano4/lava_steep_waterfall_remesh_30k_Import0006_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano5/crater_mod_lava_straight_remesh_30k_Import0008": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano5/crater_mod_lava_straight_remesh_30k_Import0008_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano5/crater_mod_lava_straight_remesh_30k_Import0008_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano5/crater_mod_lava_straight_remesh_30k_Import0008_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano5/crater_mod_lava_straight_remesh_30k_Import0008_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano5/crater_mod_lava_straight_remesh_30k_Import0008_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano5/crater_mod_lava_straight_remesh_30k_Import0008_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano5/crater_mod_lava_straight_remesh_30k_Import0008_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano5/crater_mod_lava_straight_remesh_30k_Import0008_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano6/volcano_tile_lava_straight_remesh_30k_Import0001": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano6/volcano_tile_lava_straight_remesh_30k_Import0001_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano6/volcano_tile_lava_straight_remesh_30k_Import0001_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano6/volcano_tile_lava_straight_remesh_30k_Import0001_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano6/volcano_tile_lava_straight_remesh_30k_Import0001_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano6/volcano_tile_lava_straight_remesh_30k_Import0001_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano6/volcano_tile_lava_straight_remesh_30k_Import0001_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano6/volcano_tile_lava_straight_remesh_30k_Import0001_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano6/volcano_tile_lava_straight_remesh_30k_Import0001_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano7/caldera_rim_rock_01_remesh_18k_Import0001": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano7/caldera_rim_rock_01_remesh_18k_Import0001_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano7/caldera_rim_rock_01_remesh_18k_Import0001_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano7/caldera_rim_rock_01_remesh_18k_Import0001_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano7/caldera_rim_rock_01_remesh_18k_Import0001_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano7/caldera_rim_rock_01_remesh_18k_Import0001_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano7/caldera_rim_rock_01_remesh_18k_Import0001_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano7/caldera_rim_rock_01_remesh_18k_Import0001_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano7/caldera_rim_rock_01_remesh_18k_Import0001_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano8/caldera_rim_rock_03_remesh_18k_Import0002": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano8/caldera_rim_rock_03_remesh_18k_Import0002_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano8/caldera_rim_rock_03_remesh_18k_Import0002_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano8/caldera_rim_rock_03_remesh_18k_Import0002_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano8/caldera_rim_rock_03_remesh_18k_Import0002_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano8/caldera_rim_rock_03_remesh_18k_Import0002_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano8/caldera_rim_rock_03_remesh_18k_Import0002_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano8/caldera_rim_rock_03_remesh_18k_Import0002_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano8/caldera_rim_rock_03_remesh_18k_Import0002_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano9/caldera_rim_rock_02_remesh_18k_Import0001": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano9/caldera_rim_rock_02_remesh_18k_Import0001_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano9/caldera_rim_rock_02_remesh_18k_Import0001_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano9/caldera_rim_rock_02_remesh_18k_Import0001_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano9/caldera_rim_rock_02_remesh_18k_Import0001_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano9/caldera_rim_rock_02_remesh_18k_Import0001_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano9/caldera_rim_rock_02_remesh_18k_Import0001_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano9/caldera_rim_rock_02_remesh_18k_Import0001_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano9/caldera_rim_rock_02_remesh_18k_Import0001_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b1/flat_stone_01_remesh_8k_Import0001": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b1/flat_stone_01_remesh_8k_Import0001_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b1/flat_stone_01_remesh_8k_Import0001_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b1/flat_stone_01_remesh_8k_Import0001_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b1/flat_stone_01_remesh_8k_Import0001_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b1/flat_stone_01_remesh_8k_Import0001_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b1/flat_stone_01_remesh_8k_Import0001_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b1/flat_stone_01_remesh_8k_Import0001_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b1/flat_stone_01_remesh_8k_Import0001_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b2/flat_stone_02_remesh_8k_Import0002": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b2/flat_stone_02_remesh_8k_Import0002_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b2/flat_stone_02_remesh_8k_Import0002_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b2/flat_stone_02_remesh_8k_Import0002_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b2/flat_stone_02_remesh_8k_Import0002_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b2/flat_stone_02_remesh_8k_Import0002_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b2/flat_stone_02_remesh_8k_Import0002_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b2/flat_stone_02_remesh_8k_Import0002_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b2/flat_stone_02_remesh_8k_Import0002_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b3/flat_stone_03_remesh_8k_Import0003": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b3/flat_stone_03_remesh_8k_Import0003_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b3/flat_stone_03_remesh_8k_Import0003_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b3/flat_stone_03_remesh_8k_Import0003_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b3/flat_stone_03_remesh_8k_Import0003_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b3/flat_stone_03_remesh_8k_Import0003_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b3/flat_stone_03_remesh_8k_Import0003_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b3/flat_stone_03_remesh_8k_Import0003_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b3/flat_stone_03_remesh_8k_Import0003_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b4/ground_slab_02_medium_remesh_10k_Import0001": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b4/ground_slab_02_medium_remesh_10k_Import0001_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b4/ground_slab_02_medium_remesh_10k_Import0001_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b4/ground_slab_02_medium_remesh_10k_Import0001_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b4/ground_slab_02_medium_remesh_10k_Import0001_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b4/ground_slab_02_medium_remesh_10k_Import0001_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b4/ground_slab_02_medium_remesh_10k_Import0001_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b4/ground_slab_02_medium_remesh_10k_Import0001_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b4/ground_slab_02_medium_remesh_10k_Import0001_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b5/ground_slab_01_large_remesh_15k_Import0002": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b5/ground_slab_01_large_remesh_15k_Import0002_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b5/ground_slab_01_large_remesh_15k_Import0002_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b5/ground_slab_01_large_remesh_15k_Import0002_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b5/ground_slab_01_large_remesh_15k_Import0002_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b5/ground_slab_01_large_remesh_15k_Import0002_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b5/ground_slab_01_large_remesh_15k_Import0002_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b5/ground_slab_01_large_remesh_15k_Import0002_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b5/ground_slab_01_large_remesh_15k_Import0002_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b6/ground_slab_03_small_remesh_6k_Import0003": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b6/ground_slab_03_small_remesh_6k_Import0003_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b6/ground_slab_03_small_remesh_6k_Import0003_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b6/ground_slab_03_small_remesh_6k_Import0003_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b6/ground_slab_03_small_remesh_6k_Import0003_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b6/ground_slab_03_small_remesh_6k_Import0003_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b6/ground_slab_03_small_remesh_6k_Import0003_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b6/ground_slab_03_small_remesh_6k_Import0003_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b6/ground_slab_03_small_remesh_6k_Import0003_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b7/lava_flow_decor_03_remesh_15k_Import0011": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b7/lava_flow_decor_03_remesh_15k_Import0011_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b7/lava_flow_decor_03_remesh_15k_Import0011_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b7/lava_flow_decor_03_remesh_15k_Import0011_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b7/lava_flow_decor_03_remesh_15k_Import0011_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b7/lava_flow_decor_03_remesh_15k_Import0011_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b7/lava_flow_decor_03_remesh_15k_Import0011_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b7/lava_flow_decor_03_remesh_15k_Import0011_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b7/lava_flow_decor_03_remesh_15k_Import0011_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b8/lava_flow_decor_01_remesh_15k_Import0012": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b8/lava_flow_decor_01_remesh_15k_Import0012_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b8/lava_flow_decor_01_remesh_15k_Import0012_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b8/lava_flow_decor_01_remesh_15k_Import0012_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b8/lava_flow_decor_01_remesh_15k_Import0012_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b8/lava_flow_decor_01_remesh_15k_Import0012_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b8/lava_flow_decor_01_remesh_15k_Import0012_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b8/lava_flow_decor_01_remesh_15k_Import0012_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b8/lava_flow_decor_01_remesh_15k_Import0012_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b9/lava_flow_decor_02_remesh_10k_Import0013": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b9/lava_flow_decor_02_remesh_10k_Import0013_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b9/lava_flow_decor_02_remesh_10k_Import0013_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b9/lava_flow_decor_02_remesh_10k_Import0013_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b9/lava_flow_decor_02_remesh_10k_Import0013_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b9/lava_flow_decor_02_remesh_10k_Import0013_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b9/lava_flow_decor_02_remesh_10k_Import0013_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b9/lava_flow_decor_02_remesh_10k_Import0013_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_b9/lava_flow_decor_02_remesh_10k_Import0013_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_bridge/volcano_stone_arch_bridge_remesh_45k_Import0007": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_bridge/volcano_stone_arch_bridge_remesh_45k_Import0007_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_bridge/volcano_stone_arch_bridge_remesh_45k_Import0007_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_bridge/volcano_stone_arch_bridge_remesh_45k_Import0007_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_bridge/volcano_stone_arch_bridge_remesh_45k_Import0007_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_bridge/volcano_stone_arch_bridge_remesh_45k_Import0007_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_bridge/volcano_stone_arch_bridge_remesh_45k_Import0007_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_bridge/volcano_stone_arch_bridge_remesh_45k_Import0007_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_bridge/volcano_stone_arch_bridge_remesh_45k_Import0007_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_bridge2/volcano_wide_stone_bridge_remesh_40k_Import0009": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_bridge2/volcano_wide_stone_bridge_remesh_40k_Import0009_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_bridge2/volcano_wide_stone_bridge_remesh_40k_Import0009_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_bridge2/volcano_wide_stone_bridge_remesh_40k_Import0009_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_bridge2/volcano_wide_stone_bridge_remesh_40k_Import0009_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_bridge2/volcano_wide_stone_bridge_remesh_40k_Import0009_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_bridge2/volcano_wide_stone_bridge_remesh_40k_Import0009_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_bridge2/volcano_wide_stone_bridge_remesh_40k_Import0009_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_volcano_bridge2/volcano_wide_stone_bridge_remesh_40k_Import0009_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_firewood/firewood_rack_remesh_30k_Import0003": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_firewood/firewood_rack_remesh_30k_Import0003_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_firewood/firewood_rack_remesh_30k_Import0003_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_firewood/firewood_rack_remesh_30k_Import0003_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_firewood/firewood_rack_remesh_30k_Import0003_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_firewood/firewood_rack_remesh_30k_Import0003_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_firewood/firewood_rack_remesh_30k_Import0003_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_firewood/firewood_rack_remesh_30k_Import0003_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_firewood/firewood_rack_remesh_30k_Import0003_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_flowerbox/flowerbox_remesh_35k_Import0002": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_flowerbox/flowerbox_remesh_35k_Import0002_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_flowerbox/flowerbox_remesh_35k_Import0002_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_flowerbox/flowerbox_remesh_35k_Import0002_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_flowerbox/flowerbox_remesh_35k_Import0002_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_flowerbox/flowerbox_remesh_35k_Import0002_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_flowerbox/flowerbox_remesh_35k_Import0002_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_flowerbox/flowerbox_remesh_35k_Import0002_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_flowerbox/flowerbox_remesh_35k_Import0002_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_notice/medieval_wooden_notice_board_quad_5k_Import0003": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_notice/medieval_wooden_notice_board_quad_5k_Import0003_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_notice/medieval_wooden_notice_board_quad_5k_Import0003_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_notice/medieval_wooden_notice_board_quad_5k_Import0003_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_notice/medieval_wooden_notice_board_quad_5k_Import0003_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_notice/medieval_wooden_notice_board_quad_5k_Import0003_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_notice/medieval_wooden_notice_board_quad_5k_Import0003_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_notice/medieval_wooden_notice_board_quad_5k_Import0003_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_notice/medieval_wooden_notice_board_quad_5k_Import0003_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_signpost/medieval_wooden_signpost_remesh_quad_Import0001": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_signpost/medieval_wooden_signpost_remesh_quad_Import0001_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_signpost/medieval_wooden_signpost_remesh_quad_Import0001_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_signpost/medieval_wooden_signpost_remesh_quad_Import0001_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_signpost/medieval_wooden_signpost_remesh_quad_Import0001_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_signpost/medieval_wooden_signpost_remesh_quad_Import0001_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_signpost/medieval_wooden_signpost_remesh_quad_Import0001_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_signpost/medieval_wooden_signpost_remesh_quad_Import0001_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_signpost/medieval_wooden_signpost_remesh_quad_Import0001_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_streetlamp/medieval_wooden_street_lamp_quad_5k_Import0002": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_streetlamp/medieval_wooden_street_lamp_quad_5k_Import0002_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_streetlamp/medieval_wooden_street_lamp_quad_5k_Import0002_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_streetlamp/medieval_wooden_street_lamp_quad_5k_Import0002_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_streetlamp/medieval_wooden_street_lamp_quad_5k_Import0002_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_streetlamp/medieval_wooden_street_lamp_quad_5k_Import0002_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_streetlamp/medieval_wooden_street_lamp_quad_5k_Import0002_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_streetlamp/medieval_wooden_street_lamp_quad_5k_Import0002_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_streetlamp/medieval_wooden_street_lamp_quad_5k_Import0002_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_tent02/market_props_remesh_60k_Import0008": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_tent02/market_props_remesh_60k_Import0008_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_tent02/market_props_remesh_60k_Import0008_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_tent02/market_props_remesh_60k_Import0008_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_tent02/market_props_remesh_60k_Import0008_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_tent02/market_props_remesh_60k_Import0008_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_tent02/market_props_remesh_60k_Import0008_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_tent02/market_props_remesh_60k_Import0008_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_tent02/market_props_remesh_60k_Import0008_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_wood/stacked_logs_remesh_30k_Import0011": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_wood/stacked_logs_remesh_30k_Import0011_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_wood/stacked_logs_remesh_30k_Import0011_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_wood/stacked_logs_remesh_30k_Import0011_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_wood/stacked_logs_remesh_30k_Import0011_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_wood/stacked_logs_remesh_30k_Import0011_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_wood/stacked_logs_remesh_30k_Import0011_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_wood/stacked_logs_remesh_30k_Import0011_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_wood/stacked_logs_remesh_30k_Import0011_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_wooden_barrel/wooden_barrel_remesh_20k_Import0004": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_wooden_barrel/wooden_barrel_remesh_20k_Import0004_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_wooden_barrel/wooden_barrel_remesh_20k_Import0004_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_wooden_barrel/wooden_barrel_remesh_20k_Import0004_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_wooden_barrel/wooden_barrel_remesh_20k_Import0004_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_wooden_barrel/wooden_barrel_remesh_20k_Import0004_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_wooden_barrel/wooden_barrel_remesh_20k_Import0004_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_wooden_barrel/wooden_barrel_remesh_20k_Import0004_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Prop_wooden_barrel/wooden_barrel_remesh_20k_Import0004_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Round_Cobblestone/Round_Cobblestone_Plaza_Import0003": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Round_Cobblestone/Round_Cobblestone_Plaza_Import0003_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/Round_Cobblestone/Round_Cobblestone_Plaza_Import0003_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Game/MeshyImports/Round_Cobblestone/Round_Cobblestone_Plaza_Import0003_BaseColor",
+      "/Game/MeshyImports/Round_Cobblestone/Round_Cobblestone_Plaza_Import0003_Metallic",
+      "/Game/MeshyImports/Round_Cobblestone/Round_Cobblestone_Plaza_Import0003_Normal",
+      "/Game/MeshyImports/Round_Cobblestone/Round_Cobblestone_Plaza_Import0003_Roughness",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/castle-gateA/Meshy_Model_Import0004": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/castle-gateA/Meshy_Model_Import0004_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/castle-gateA/Meshy_Model_Import0004_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/castle-gateA/Meshy_Model_Import0004_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/castle-gateA/Meshy_Model_Import0004_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/castle-gateA/Meshy_Model_Import0004_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/castle-gateA/Meshy_Model_Import0004_Normal",
+      "/Game/Backgrounds/MainSet31/MeshyImports/castle-gateA/Meshy_Model_Import0004_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/castle-gateA/Meshy_Model_Import0004_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/castle-gateA/Meshy_Model_Import0004_Normal": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/castle-gateA/Meshy_Model_Import0004_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/castle-gate_new/Castle_Wall_4K_30k_Quad_Import0007": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/castle-gate_new/Castle_Wall_4K_30k_Quad_Import0007_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/castle-gate_new/Castle_Wall_4K_30k_Quad_Import0007_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/castle-gate_new/Castle_Wall_4K_30k_Quad_Import0007_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/castle-gate_new/Castle_Wall_4K_30k_Quad_Import0007_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/castle-gate_new/Castle_Wall_4K_30k_Quad_Import0007_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/castle-gate_new/Castle_Wall_4K_30k_Quad_Import0007_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/castle-gate_new/Castle_Wall_4K_30k_Quad_Import0007_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/castle-gate_new/Castle_Wall_4K_30k_Quad_Import0007_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/chr_blacksmith/blacksmith_60k_Import0001": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/chr_blacksmith/blacksmith_60k_Import0001_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/chr_blacksmith/blacksmith_60k_Import0001_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/chr_blacksmith/blacksmith_60k_Import0001_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/chr_blacksmith/blacksmith_60k_Import0001_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/chr_blacksmith/blacksmith_60k_Import0001_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/chr_blacksmith/blacksmith_60k_Import0001_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/chr_blacksmith/blacksmith_60k_Import0001_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/chr_blacksmith/blacksmith_60k_Import0001_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/chr_guard/Medieval_Knight_Remesh_60k_Import0002": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/chr_guard/Medieval_Knight_Remesh_60k_Import0002_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/chr_guard/Medieval_Knight_Remesh_60k_Import0002_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/chr_guard/Medieval_Knight_Remesh_60k_Import0002_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/chr_guard/Medieval_Knight_Remesh_60k_Import0002_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/chr_guard/Medieval_Knight_Remesh_60k_Import0002_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/chr_guard/Medieval_Knight_Remesh_60k_Import0002_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/chr_guard/Medieval_Knight_Remesh_60k_Import0002_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/chr_guard/Medieval_Knight_Remesh_60k_Import0002_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/chr_innkeeper/innkeeper_quad_100k_Import0001": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/chr_innkeeper/innkeeper_quad_100k_Import0001_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/chr_innkeeper/innkeeper_quad_100k_Import0001_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/chr_innkeeper/innkeeper_quad_100k_Import0001_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/chr_innkeeper/innkeeper_quad_100k_Import0001_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/chr_innkeeper/innkeeper_quad_100k_Import0001_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/chr_innkeeper/innkeeper_quad_100k_Import0001_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/chr_innkeeper/innkeeper_quad_100k_Import0001_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/chr_innkeeper/innkeeper_quad_100k_Import0001_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/chr_market/village_girl_remesh_60k_Import0004": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/chr_market/village_girl_remesh_60k_Import0004_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/chr_market/village_girl_remesh_60k_Import0004_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/chr_market/village_girl_remesh_60k_Import0004_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/chr_market/village_girl_remesh_60k_Import0004_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/chr_market/village_girl_remesh_60k_Import0004_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/chr_market/village_girl_remesh_60k_Import0004_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/chr_market/village_girl_remesh_60k_Import0004_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/chr_market/village_girl_remesh_60k_Import0004_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_00/Azure_Dome_Manor_50k_Import0003": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_00/Azure_Dome_Manor_50k_Import0003_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_00/Azure_Dome_Manor_50k_Import0003_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_00/Azure_Dome_Manor_50k_Import0003_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_00/Azure_Dome_Manor_50k_Import0003_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_00/Azure_Dome_Manor_50k_Import0003_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_00/Azure_Dome_Manor_50k_Import0003_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_00/Azure_Dome_Manor_50k_Import0003_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_00/Azure_Dome_Manor_50k_Import0003_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_01/blue-roof-house-3d_Import0001": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_01/blue-roof-house-3d_Import0001_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_01/blue-roof-house-3d_Import0001_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_01/blue-roof-house-3d_Import0001_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_01/blue-roof-house-3d_Import0001_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_01/blue-roof-house-3d_Import0001_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_01/blue-roof-house-3d_Import0001_Normal",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_01/blue-roof-house-3d_Import0001_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_01/blue-roof-house-3d_Import0001_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_01/blue-roof-house-3d_Import0001_Normal": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_01/blue-roof-house-3d_Import0001_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_02/Wooden_Market_Stall_10k_Import0002": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_02/Wooden_Market_Stall_10k_Import0002_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_02/Wooden_Market_Stall_10k_Import0002_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_02/Wooden_Market_Stall_10k_Import0002_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_02/Wooden_Market_Stall_10k_Import0002_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_02/Wooden_Market_Stall_10k_Import0002_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_02/Wooden_Market_Stall_10k_Import0002_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_02/Wooden_Market_Stall_10k_Import0002_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_02/Wooden_Market_Stall_10k_Import0002_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_03/cottage_vibrant_50k_Import0005": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_03/cottage_vibrant_50k_Import0005_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_03/cottage_vibrant_50k_Import0005_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_03/cottage_vibrant_50k_Import0005_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_03/cottage_vibrant_50k_Import0005_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_03/cottage_vibrant_50k_Import0005_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_03/cottage_vibrant_50k_Import0005_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_03/cottage_vibrant_50k_Import0005_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_03/cottage_vibrant_50k_Import0005_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_04/blacksmith_4k_70k_Import0006": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_04/blacksmith_4k_70k_Import0006_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_04/blacksmith_4k_70k_Import0006_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_04/blacksmith_4k_70k_Import0006_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_04/blacksmith_4k_70k_Import0006_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_04/blacksmith_4k_70k_Import0006_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_04/blacksmith_4k_70k_Import0006_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_04/blacksmith_4k_70k_Import0006_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_04/blacksmith_4k_70k_Import0006_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_05/market_stall_remesh_70k_Import0001": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_05/market_stall_remesh_70k_Import0001_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_05/market_stall_remesh_70k_Import0001_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_05/market_stall_remesh_70k_Import0001_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_05/market_stall_remesh_70k_Import0001_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_05/market_stall_remesh_70k_Import0001_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_05/market_stall_remesh_70k_Import0001_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_05/market_stall_remesh_70k_Import0001_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_05/market_stall_remesh_70k_Import0001_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_06/weapon_market_stall_remesh_70k_Import0002": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_06/weapon_market_stall_remesh_70k_Import0002_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_06/weapon_market_stall_remesh_70k_Import0002_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_06/weapon_market_stall_remesh_70k_Import0002_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_06/weapon_market_stall_remesh_70k_Import0002_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_06/weapon_market_stall_remesh_70k_Import0002_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_06/weapon_market_stall_remesh_70k_Import0002_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_06/weapon_market_stall_remesh_70k_Import0002_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_06/weapon_market_stall_remesh_70k_Import0002_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_07/medieval_tavern_remesh_70k_Import0003": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_07/medieval_tavern_remesh_70k_Import0003_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_07/medieval_tavern_remesh_70k_Import0003_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_07/medieval_tavern_remesh_70k_Import0003_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_07/medieval_tavern_remesh_70k_Import0003_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_07/medieval_tavern_remesh_70k_Import0003_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_07/medieval_tavern_remesh_70k_Import0003_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_07/medieval_tavern_remesh_70k_Import0003_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_07/medieval_tavern_remesh_70k_Import0003_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_fire_entrance/volcano_mine_entrance_remesh_45k_Import0001": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_fire_entrance/volcano_mine_entrance_remesh_45k_Import0001_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_fire_entrance/volcano_mine_entrance_remesh_45k_Import0001_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_fire_entrance/volcano_mine_entrance_remesh_45k_Import0001_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_fire_entrance/volcano_mine_entrance_remesh_45k_Import0001_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_fire_entrance/volcano_mine_entrance_remesh_45k_Import0001_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_fire_entrance/volcano_mine_entrance_remesh_45k_Import0001_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_fire_entrance/volcano_mine_entrance_remesh_45k_Import0001_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_fire_entrance/volcano_mine_entrance_remesh_45k_Import0001_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_fire_smelter/volcano_mine_smelter_remesh_70k_Import0009": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_fire_smelter/volcano_mine_smelter_remesh_70k_Import0009_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_fire_smelter/volcano_mine_smelter_remesh_70k_Import0009_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_fire_smelter/volcano_mine_smelter_remesh_70k_Import0009_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_fire_smelter/volcano_mine_smelter_remesh_70k_Import0009_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_fire_smelter/volcano_mine_smelter_remesh_70k_Import0009_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_fire_smelter/volcano_mine_smelter_remesh_70k_Import0009_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_fire_smelter/volcano_mine_smelter_remesh_70k_Import0009_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_fire_smelter/volcano_mine_smelter_remesh_70k_Import0009_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_guard_post/guard_post_remesh_35k_Import0006": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_guard_post/guard_post_remesh_35k_Import0006_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_guard_post/guard_post_remesh_35k_Import0006_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_guard_post/guard_post_remesh_35k_Import0006_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_guard_post/guard_post_remesh_35k_Import0006_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_guard_post/guard_post_remesh_35k_Import0006_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_guard_post/guard_post_remesh_35k_Import0006_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_guard_post/guard_post_remesh_35k_Import0006_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_guard_post/guard_post_remesh_35k_Import0006_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_tent01/tent-canopy-frame-lowpoly_Import0003": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_tent01/tent-canopy-frame-lowpoly_Import0003_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_tent01/tent-canopy-frame-lowpoly_Import0003_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_tent01/tent-canopy-frame-lowpoly_Import0003_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_tent01/tent-canopy-frame-lowpoly_Import0003_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_tent01/tent-canopy-frame-lowpoly_Import0003_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_tent01/tent-canopy-frame-lowpoly_Import0003_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_tent01/tent-canopy-frame-lowpoly_Import0003_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_tent01/tent-canopy-frame-lowpoly_Import0003_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_tent02/pavilion_tent_remesh_30k_Import0006": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_tent02/pavilion_tent_remesh_30k_Import0006_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_tent02/pavilion_tent_remesh_30k_Import0006_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_tent02/pavilion_tent_remesh_30k_Import0006_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_tent02/pavilion_tent_remesh_30k_Import0006_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_tent02/pavilion_tent_remesh_30k_Import0006_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_tent02/pavilion_tent_remesh_30k_Import0006_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_tent02/pavilion_tent_remesh_30k_Import0006_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_tent02/pavilion_tent_remesh_30k_Import0006_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_tower01/fortress-tower-3d_Import0002": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_tower01/fortress-tower-3d_Import0002_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_tower01/fortress-tower-3d_Import0002_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_tower01/fortress-tower-3d_Import0002_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_tower01/fortress-tower-3d_Import0002_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_tower01/fortress-tower-3d_Import0002_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_tower01/fortress-tower-3d_Import0002_Normal",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_tower01/fortress-tower-3d_Import0002_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_tower01/fortress-tower-3d_Import0002_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_tower01/fortress-tower-3d_Import0002_Normal": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_tower01/fortress-tower-3d_Import0002_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_tower02/corner-watchtower-3d_Import0005": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_tower02/corner-watchtower-3d_Import0005_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_tower02/corner-watchtower-3d_Import0005_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_tower02/corner-watchtower-3d_Import0005_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_tower02/corner-watchtower-3d_Import0005_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_tower02/corner-watchtower-3d_Import0005_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_tower02/corner-watchtower-3d_Import0005_Normal",
+      "/Game/Backgrounds/MainSet31/MeshyImports/house_tower02/corner-watchtower-3d_Import0005_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_tower02/corner-watchtower-3d_Import0005_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_tower02/corner-watchtower-3d_Import0005_Normal": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/house_tower02/corner-watchtower-3d_Import0005_Roughness": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/prop_chain_fence/chain_fence_remesh_6k_Import0007": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Script/InterchangePipelines",
+      "/Script/InterchangeImport",
+      "/Game/Backgrounds/MainSet31/MeshyImports/prop_chain_fence/chain_fence_remesh_6k_Import0007_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/prop_chain_fence/chain_fence_remesh_6k_Import0007_BaseColor": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/prop_chain_fence/chain_fence_remesh_6k_Import0007_Mat": [
+      "/Engine/EngineResources/WhiteSquareTexture",
+      "/Engine/EngineResources/Black",
+      "/Engine/EngineMaterials/DefaultNormal",
+      "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR",
+      "/Game/Backgrounds/MainSet31/MeshyImports/prop_chain_fence/chain_fence_remesh_6k_Import0007_BaseColor",
+      "/Game/Backgrounds/MainSet31/MeshyImports/prop_chain_fence/chain_fence_remesh_6k_Import0007_Metallic",
+      "/Game/Backgrounds/MainSet31/MeshyImports/prop_chain_fence/chain_fence_remesh_6k_Import0007_Roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyImports/prop_chain_fence/chain_fence_remesh_6k_Import0007_Metallic": [],
+    "/Game/Backgrounds/MainSet31/MeshyImports/prop_chain_fence/chain_fence_remesh_6k_Import0007_Roughness": [],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Blueprints/BP_PRE_Flower_Pot_01": [
+      "/Game/StylizedProvencal/Materials/MI_Flora_02",
+      "/Game/StylizedProvencal/Meshes/SM_Bush_02",
+      "/Game/StylizedProvencal/Meshes/SM_Bush_03",
+      "/Game/StylizedProvencal/Meshes/SM_Bush_04",
+      "/Game/StylizedProvencal/Meshes/SM_Flower_01_c",
+      "/Game/StylizedProvencal/Materials/MI_Flora_02_TwoSided",
+      "/Game/StylizedProvencal/Materials/MI_Flora_Flowers_02",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Flower_Pot"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Blueprints/BP_PRE_Flower_Pot_02": [
+      "/Game/StylizedProvencal/Materials/MI_Flora_3",
+      "/Game/StylizedProvencal/Materials/MI_Flora_02",
+      "/Game/StylizedProvencal/Meshes/SM_Bush_02",
+      "/Game/StylizedProvencal/Meshes/SM_Bush_04",
+      "/Game/StylizedProvencal/Materials/MI_Flora_02_TwoSided",
+      "/Game/StylizedProvencal/Materials/MI_Flora_Flowers_02",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Flower_Pot"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Blueprints/BP_PRE_Flower_Pot_3": [
+      "/Game/StylizedProvencal/Materials/MI_Flora_3",
+      "/Game/StylizedProvencal/Materials/MI_Flora_02",
+      "/Game/StylizedProvencal/Meshes/SM_Bush_01",
+      "/Game/StylizedProvencal/Meshes/SM_Bush_04",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Flower_Pot"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Blueprints/BP_PRE_Flower_Pot_4": [
+      "/Game/StylizedProvencal/Materials/MI_Flora_3",
+      "/Game/StylizedProvencal/Meshes/SM_Bush_01",
+      "/Game/StylizedProvencal/Meshes/SM_Bush_02",
+      "/Game/StylizedProvencal/Meshes/SM_Bush_03",
+      "/Game/StylizedProvencal/Materials/MI_Flora_02_TwoSided",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Blueprints/BP_PRE_Flower_Pot_01",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Flower_Pot"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Blueprints/BP_Walls": [
+      "/Engine/EditorBlueprintResources/StandardMacros",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Castle_Wall"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Blueprints/BP_WaterMill_Wheel": [
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_WaterMill_Wheel"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Blueprints/BP_Windmill": [
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_WindMill_Palms",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_WindMill_SM_WindMill"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Maps/LayerInfo/Dirt_02_LayerInfo": [
+      "/Script/Landscape"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Maps/LayerInfo/Dirt_dust_LayerInfo": [
+      "/Script/Landscape"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/FTS_ForestSpawner": [
+      "/Script/Foliage",
+      "/Game/StylizedProvencal/Meshes/SMF_Forest_Bush_2",
+      "/Game/StylizedProvencal/Meshes/SMF_Forest_Bush_3",
+      "/Game/StylizedProvencal/Meshes/SMF_Forest_Bush_4",
+      "/Game/StylizedProvencal/Meshes/SMF_Forest_Rock_1",
+      "/Game/StylizedProvencal/Meshes/SMF_Forest_Rock_2",
+      "/Game/StylizedProvencal/Meshes/SMF_Forest_Rock_3",
+      "/Game/StylizedProvencal/Meshes/SMF_Forest_Rock_4",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SMF_Forest_Tree01",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SMF_Forest_Tree02",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SMF_Forest_Tree03",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SMF_Forest_Tree04",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SMF_Forest_Tree05",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SMF_Forest_Tree06"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/Landscape/MF_Layer_Dirt": [
+      "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal",
+      "/Game/StylizedProvencal/Textures/T_Dirt_A0RM",
+      "/Game/StylizedProvencal/Textures/T_Dirt_M",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Textures/T_Dirt_B"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/Landscape/MF_Layer_Grass": [
+      "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal",
+      "/Game/StylizedProvencal/Textures/T_Default_AORM",
+      "/Game/StylizedProvencal/Textures/T_Grid02",
+      "/Engine/EngineMaterials/FlatNormal",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Textures/T_Dirt_B"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/Landscape/MI_Landscape": [
+      "/Game/StylizedProvencal/Textures/T_Default_AORM",
+      "/Game/StylizedProvencal/Textures/T_Grid02",
+      "/Game/StylizedProvencal/Textures/T_Dirt_A0RM",
+      "/Game/StylizedProvencal/Textures/T_Dirt_M",
+      "/Game/StylizedProvencal/Textures/T_Default_N",
+      "/Game/StylizedProvencal/Textures/T_Grass_B",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Textures/T_Dirt_B",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/Landscape/mM_Landscape"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/Landscape/mM_Landscape": [
+      "/Script/Landscape",
+      "/Engine/EngineMaterials/WeightMapPlaceholderTexture",
+      "/Engine/EngineMaterials/WeightMapArrayPlaceholderTexture",
+      "/Engine/EngineMaterials/T_Default_Material_Grid_N",
+      "/Engine/Functions/Engine_MaterialFunctions01/Opacity/CameraDepthFade",
+      "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength",
+      "/Game/StylizedProvencal/Materials/Landscape/ML_Flowers_Full",
+      "/Game/StylizedProvencal/Materials/Landscape/ML_Flowers_Light",
+      "/Game/StylizedProvencal/Materials/Landscape/ML_Grass",
+      "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal",
+      "/Game/StylizedProvencal/Materials/Landscape/MF_Layer_Blank",
+      "/Game/StylizedProvencal/Textures/T_Default_AORM",
+      "/Game/StylizedProvencal/Textures/T_Grid02",
+      "/Game/StylizedProvencal/Textures/T_Dirt_A0RM",
+      "/Game/StylizedProvencal/Textures/T_Dirt_M",
+      "/Engine/EngineMaterials/FlatNormal",
+      "/Engine/Functions/Engine_MaterialFunctions01/AlphaBlend/WorldAlignedBlend",
+      "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Textures/T_Dirt_B",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/Landscape/MF_Layer_Dirt",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/Landscape/MF_Layer_Grass"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Atlas": [
+      "/Game/StylizedProvencal/Textures/T_Atlas_House_AORM",
+      "/Game/StylizedProvencal/Textures/T_Atlas_House_B",
+      "/Game/StylizedProvencal/Textures/T_Atlas_House_N",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MM_Master_Default"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Barrel_Jars": [
+      "/Game/StylizedProvencal/Textures/T_Wood_B",
+      "/Game/StylizedProvencal/Textures/T_Barrel_Jar_AORM",
+      "/Game/StylizedProvencal/Textures/T_Barrel_Jar_B",
+      "/Game/StylizedProvencal/Textures/T_Barrel_Jar_N",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MM_Master_Default"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Cart": [
+      "/Game/StylizedProvencal/Textures/T_Wood_B",
+      "/Game/StylizedProvencal/Textures/T_Cart_AORM",
+      "/Game/StylizedProvencal/Textures/T_Cart_B",
+      "/Game/StylizedProvencal/Textures/T_Cart_N",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MM_Master_Default"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Crates": [
+      "/Game/StylizedProvencal/Textures/T_Wood_B",
+      "/Game/StylizedProvencal/Textures/T_Crates_AORM",
+      "/Game/StylizedProvencal/Textures/T_Crates_B",
+      "/Game/StylizedProvencal/Textures/T_Crates_N",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MM_Master_Default"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Flower_Pot": [
+      "/Game/StylizedProvencal/Textures/T_Flower_Pot_AORM",
+      "/Game/StylizedProvencal/Textures/T_Flower_Pot_B",
+      "/Game/StylizedProvencal/Textures/T_Flower_Pot_N",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MM_Master_Default"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Ground_VertexPaint": [
+      "/Game/StylizedProvencal/Textures/T_Default_AORM",
+      "/Game/StylizedProvencal/Textures/T_Dirt_A0RM",
+      "/Game/StylizedProvencal/Textures/T_Dirt_M",
+      "/Game/StylizedProvencal/Textures/T_Default_N",
+      "/Game/StylizedProvencal/Textures/T_Grass_B",
+      "/Game/StylizedProvencal/Textures/T_Noise_02_M",
+      "/Game/StylizedProvencal/Textures/T_Plaster_02_B",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MM_Master_VertexPaint_Wall",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Textures/T_Dirt_B"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_House_Walls_VertexPaint": [
+      "/Game/StylizedProvencal/Textures/T_Noise_02_M",
+      "/Game/StylizedProvencal/Textures/T_Plaster_AORM",
+      "/Game/StylizedProvencal/Textures/T_Plaster_B",
+      "/Game/StylizedProvencal/Textures/T_Plaster_N",
+      "/Game/StylizedProvencal/Textures/T_StoneWall03_A0RM",
+      "/Game/StylizedProvencal/Textures/T_StoneWall03_B",
+      "/Game/StylizedProvencal/Textures/T_StoneWall03_H",
+      "/Game/StylizedProvencal/Textures/T_StoneWall03_N",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MM_Master_VertexPaint_Wall"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Rocks_Bricks_02": [
+      "/Game/StylizedProvencal/Textures/T_Rocks_Bricks_B",
+      "/Game/StylizedProvencal/Textures/T_Rocks_Bricks_AORM",
+      "/Game/StylizedProvencal/Textures/T_Rocks_Bricks_N",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MM_Master_Default"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_RoofTile_Meshes_VertexPaint": [
+      "/Engine/EngineVolumetrics/Fogsheet/Materials/T_EV_BlankWhite_01",
+      "/Game/StylizedProvencal/Textures/T_RoofTileMeshes_01_B",
+      "/Game/StylizedProvencal/Textures/T_RoofTileMeshes_02_B",
+      "/Game/StylizedProvencal/Textures/T_RoofTileMeshes_03_B",
+      "/Game/StylizedProvencal/Textures/T_RoofTileMeshes_AORM",
+      "/Game/StylizedProvencal/Textures/T_RoofTileMeshes_N",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MM_Master_VertexPaint_Rooftiles"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_RoofTile_VertexPaint": [
+      "/Game/StylizedProvencal/Textures/T_RoofTiles_01_B",
+      "/Game/StylizedProvencal/Textures/T_RoofTiles_02_B",
+      "/Game/StylizedProvencal/Textures/T_RoofTiles_03_B",
+      "/Game/StylizedProvencal/Textures/T_RoofTiles_AORM",
+      "/Game/StylizedProvencal/Textures/T_RoofTiles_H",
+      "/Game/StylizedProvencal/Textures/T_RoofTiles_Normal",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MM_Master_VertexPaint_Rooftiles"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Shrine_Candle": [
+      "/Game/StylizedProvencal/Textures/T_Default_White",
+      "/Game/StylizedProvencal/Textures/T_Shrine_Candle_AORM",
+      "/Game/StylizedProvencal/Textures/T_Shrine_Candle_B",
+      "/Game/StylizedProvencal/Textures/T_Shrine_Candle_N",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MM_Master_Default"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_TunnelProps": [
+      "/Game/StylizedProvencal/Textures/T_TunnelProps_AORM",
+      "/Game/StylizedProvencal/Textures/T_TunnelProps_B",
+      "/Game/StylizedProvencal/Textures/T_TunnelProps_N",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MM_Master_Default"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_WaterMill_Wheel": [
+      "/Game/StylizedProvencal/Textures/T_Wood_B",
+      "/Game/StylizedProvencal/Textures/T_WaterMill_Wheel_AORM",
+      "/Game/StylizedProvencal/Textures/T_WaterMill_Wheel_B",
+      "/Game/StylizedProvencal/Textures/T_WaterMill_Wheel_N",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MM_Master_Default"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_WindMill_Palms": [
+      "/Game/StylizedProvencal/Textures/T_WindMill_AORM",
+      "/Game/StylizedProvencal/Textures/T_WindMill_B",
+      "/Game/StylizedProvencal/Textures/T_WindMill_N",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MM_Master_Default"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Windows": [
+      "/Game/StylizedProvencal/Textures/T_Windows_AORM",
+      "/Game/StylizedProvencal/Textures/T_Windows_B",
+      "/Game/StylizedProvencal/Textures/T_Windows_E",
+      "/Game/StylizedProvencal/Textures/T_Windows_N",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MM_Master_Default"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_WoodTrunk": [
+      "/Game/StylizedProvencal/Textures/T_WoodTrunk_AORM",
+      "/Game/StylizedProvencal/Textures/T_WoodTrunk_B",
+      "/Game/StylizedProvencal/Textures/T_WoodTrunk_N",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MM_Master_Default"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_WoodenMeshes": [
+      "/Game/StylizedProvencal/Textures/T_WoodenMeshes_AORM",
+      "/Game/StylizedProvencal/Textures/T_WoodenMeshes_B",
+      "/Game/StylizedProvencal/Textures/T_WoodenMeshes_N",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MM_Master_Default"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MM_Master_Default": [
+      "/Game/StylizedProvencal/Textures/T_Wood_B",
+      "/Game/StylizedProvencal/Textures/T_Wood_A0RM",
+      "/Game/StylizedProvencal/Textures/T_Wood_N",
+      "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal",
+      "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator",
+      "/Game/StylizedProvencal/Textures/T_Default_White"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MM_Master_VertexPaint_Rooftiles": [
+      "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components",
+      "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient",
+      "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast",
+      "/Game/StylizedProvencal/Materials/MF_Master",
+      "/Game/StylizedProvencal/Textures/T_Wood_B",
+      "/Game/StylizedProvencal/Materials/MF_Plaster",
+      "/Game/StylizedProvencal/Textures/T_Wood_A0RM",
+      "/Game/StylizedProvencal/Textures/T_Wood_N",
+      "/Engine/EngineVolumetrics/Fogsheet/Materials/T_EV_BlankWhite_01",
+      "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal",
+      "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator",
+      "/Game/StylizedProvencal/Materials/MF_StoneBricks",
+      "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MM_Master_VertexPaint_Wall": [
+      "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components",
+      "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient",
+      "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast",
+      "/Game/StylizedProvencal/Textures/T_Wood_B",
+      "/Game/StylizedProvencal/Materials/MF_Plaster",
+      "/Game/StylizedProvencal/Textures/T_Wood_A0RM",
+      "/Game/StylizedProvencal/Textures/T_Wood_N",
+      "/Engine/EngineVolumetrics/Fogsheet/Materials/T_EV_BlankWhite_01",
+      "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal",
+      "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator",
+      "/Game/StylizedProvencal/Materials/MF_StoneBricks",
+      "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals",
+      "/Game/StylizedProvencal/Textures/T_Noise_02_M",
+      "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp",
+      "/Engine/Functions/Engine_MaterialFunctions03/Procedurals/PerturbNormalHQ",
+      "/Engine/Functions/Engine_MaterialFunctions03/Procedurals/PreparePerturbNormalHQ"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SMF_Forest_Tree01": [
+      "/Script/Foliage",
+      "/Game/StylizedProvencal/Materials/MI_Tree_Flora_03",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Tree_02"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SMF_Forest_Tree02": [
+      "/Script/Foliage",
+      "/Game/StylizedProvencal/Materials/MI_Flora_02",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Tree_02"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SMF_Forest_Tree03": [
+      "/Script/Foliage",
+      "/Game/StylizedProvencal/Materials/MI_Tree_Flora_04",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Tree_02"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SMF_Forest_Tree04": [
+      "/Script/Foliage",
+      "/Game/StylizedProvencal/Materials/MI_Tree_Flora_04",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Tree_03"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SMF_Forest_Tree05": [
+      "/Script/Foliage",
+      "/Game/StylizedProvencal/Materials/MI_Tree_Flora_03",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Tree_03"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SMF_Forest_Tree06": [
+      "/Script/Foliage",
+      "/Game/StylizedProvencal/Materials/MI_Tree_Flora_02",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Tree_03"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Barrel": [
+      "/Script/NavigationSystem",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Barrel_Jars"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Barrel_Open": [
+      "/Script/NavigationSystem",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Barrel_Jars"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Barrel_Top": [
+      "/Script/NavigationSystem",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Barrel_Jars"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Bench": [
+      "/Script/NavigationSystem",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Cart"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Bridge": [
+      "/Script/NavigationSystem",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Atlas",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_WoodenMeshes"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Cart": [
+      "/Script/NavigationSystem",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Cart"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Castle_Wall": [
+      "/Script/NavigationSystem",
+      "/Game/StylizedProvencal/Materials/MI_Rocks_Bricks_2",
+      "/Game/StylizedProvencal/Materials/MI_House_Decals_Normal",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Atlas",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_House_Walls_VertexPaint",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_WoodenMeshes"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Crate_01": [
+      "/Script/NavigationSystem",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Crates"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Crate_02": [
+      "/Script/NavigationSystem",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Crates"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Crate_03": [
+      "/Script/NavigationSystem",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Crates"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Door": [
+      "/Script/NavigationSystem",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Atlas"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Fence_01": [
+      "/Script/NavigationSystem",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Atlas",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_WoodenMeshes"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Fence_02": [
+      "/Script/NavigationSystem",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Atlas",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_WoodenMeshes"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Flower_Pot": [
+      "/Script/NavigationSystem",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Flower_Pot"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_House_01": [
+      "/Script/NavigationSystem",
+      "/Game/StylizedProvencal/Materials/MI_Flora",
+      "/Game/StylizedProvencal/Materials/MI_House_Decals",
+      "/Game/StylizedProvencal/Materials/MI_Rocks_Bricks",
+      "/Game/StylizedProvencal/Materials/MI_House_Decals_Normal",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Atlas",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_House_Walls_VertexPaint",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Rocks_Bricks_02",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_RoofTile_Meshes_VertexPaint",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_RoofTile_VertexPaint",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Windows",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_WoodenMeshes"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_House_02": [
+      "/Script/NavigationSystem",
+      "/Game/StylizedProvencal/Materials/MI_Rocks_Bricks",
+      "/Game/StylizedProvencal/Materials/MI_House_Decals_Normal",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Atlas",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_House_Walls_VertexPaint",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Rocks_Bricks_02",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_RoofTile_Meshes_VertexPaint",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_RoofTile_VertexPaint",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Windows",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_WoodenMeshes"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_House_Barn": [
+      "/Script/NavigationSystem",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_RoofTile_Meshes_VertexPaint",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_RoofTile_VertexPaint",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_WoodenMeshes"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_House_Passage": [
+      "/Script/NavigationSystem",
+      "/Game/StylizedProvencal/Materials/MI_Rocks_Bricks",
+      "/Game/StylizedProvencal/Materials/MI_House_Decals_Normal",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Atlas",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_House_Walls_VertexPaint",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Rocks_Bricks_02",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_RoofTile_Meshes_VertexPaint",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_RoofTile_VertexPaint",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_TunnelProps",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Windows",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_WoodenMeshes"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_House_Tower": [
+      "/Script/NavigationSystem",
+      "/Game/StylizedProvencal/Materials/MI_Rocks_Bricks_2",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Atlas",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_House_Walls_VertexPaint",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_RoofTile_Meshes_VertexPaint",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_RoofTile_VertexPaint",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Windows",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_WoodenMeshes"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Jar_01": [
+      "/Script/NavigationSystem",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Barrel_Jars"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Jar_02": [
+      "/Script/NavigationSystem",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Barrel_Jars"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_RoofTile_02": [
+      "/Script/NavigationSystem",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_RoofTile_Meshes_VertexPaint"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Shrine": [
+      "/Script/NavigationSystem",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_House_Walls_VertexPaint",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Rocks_Bricks_02",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_RoofTile_Meshes_VertexPaint",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_RoofTile_VertexPaint",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_WoodenMeshes"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Shrine_Candle": [
+      "/Script/NavigationSystem",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Shrine_Candle"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Stool": [
+      "/Script/NavigationSystem",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Cart"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Tree_01": [
+      "/Script/NavigationSystem",
+      "/Game/StylizedProvencal/Materials/MI_Flora_3",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_WoodTrunk"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Tree_02": [
+      "/Script/NavigationSystem",
+      "/Game/StylizedProvencal/Materials/MI_Flora_02",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_WoodTrunk"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Tree_03": [
+      "/Script/NavigationSystem",
+      "/Game/StylizedProvencal/Materials/MI_Flora_04",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_WoodTrunk"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Tree_Cypress": [
+      "/Script/NavigationSystem",
+      "/Game/StylizedProvencal/Materials/MI_Flora_04",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_WoodTrunk"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Tunnel": [
+      "/Script/NavigationSystem",
+      "/Game/StylizedProvencal/Materials/MI_Rocks_Bricks_2",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Ground_VertexPaint",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_House_Walls_VertexPaint",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_WoodenMeshes"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_WaterMill_House": [
+      "/Script/NavigationSystem",
+      "/Game/StylizedProvencal/Materials/MI_Rocks_Bricks",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Atlas",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_House_Walls_VertexPaint",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_RoofTile_Meshes_VertexPaint",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_RoofTile_VertexPaint",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Windows",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_WoodenMeshes"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_WaterMill_Wheel": [
+      "/Script/NavigationSystem",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_WaterMill_Wheel"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_WindMill_Palms": [
+      "/Script/NavigationSystem",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_WindMill_Palms"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_WindMill_SM_WindMill": [
+      "/Script/NavigationSystem",
+      "/Game/StylizedProvencal/Materials/MI_Rocks_Bricks",
+      "/Game/StylizedProvencal/Materials/MM_Decals_Basecolor",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Atlas",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_House_Walls_VertexPaint",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Rocks_Bricks_02",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_RoofTile_Meshes_VertexPaint",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_RoofTile_VertexPaint",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_Windows",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_WoodenMeshes"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_WoodenBeam_01": [
+      "/Script/NavigationSystem",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_WoodenMeshes"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_WoodenBeam_02": [
+      "/Script/NavigationSystem",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_WoodenMeshes"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_WoodenBeam_03": [
+      "/Script/NavigationSystem",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_WoodenMeshes"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_WoodenBeam_04": [
+      "/Script/NavigationSystem",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_WoodenMeshes"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_WoodenBeam_05": [
+      "/Script/NavigationSystem",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_WoodenMeshes"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_WoodenPlank_01": [
+      "/Script/NavigationSystem",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_WoodenMeshes"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_WoodenPlank_02": [
+      "/Script/NavigationSystem",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_WoodenMeshes"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_WoodenPlank_03": [
+      "/Script/NavigationSystem",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_WoodenMeshes"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Meshes/SM_Wooden_Arch_Tunnel": [
+      "/Script/NavigationSystem",
+      "/Game/Backgrounds/MainSet31/StylizedProvencal/Materials/MI_TunnelProps"
+    ],
+    "/Game/Backgrounds/MainSet31/StylizedProvencal/Textures/T_Dirt_B": [],
+    "/Game/Backgrounds/MainSet31/TripoModels/Materials/M_Tripo_PBR_Master": [
+      "/Game/Backgrounds/MainSet31/TripoModels/Materials/T_Tripo_Default_Black_Linear",
+      "/Game/Backgrounds/MainSet31/TripoModels/Materials/T_Tripo_Default_Normal",
+      "/Game/Backgrounds/MainSet31/TripoModels/Materials/T_Tripo_Default_White",
+      "/Game/Backgrounds/MainSet31/TripoModels/Materials/T_Tripo_Default_White_Linear"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/Materials/T_Tripo_Default_Black_Linear": [],
+    "/Game/Backgrounds/MainSet31/TripoModels/Materials/T_Tripo_Default_Normal": [],
+    "/Game/Backgrounds/MainSet31/TripoModels/Materials/T_Tripo_Default_White": [],
+    "/Game/Backgrounds/MainSet31/TripoModels/Materials/T_Tripo_Default_White_Linear": [],
+    "/Game/Backgrounds/MainSet31/TripoModels/anime_head_3d_model/Textures/anime_head_3d_model_Tex": [
+      "/Script/InterchangeEngine"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/anime_head_3d_model/Textures/anime_head_3d_model_Tex_1": [
+      "/Script/InterchangeEngine"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/anime_head_3d_model/Textures/anime_head_3d_model_metallic": [
+      "/Script/InterchangeEngine"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/anime_head_3d_model/Textures/anime_head_3d_model_roughness": [
+      "/Script/InterchangeEngine"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/anime_head_3d_model/anime_head_3d_model": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Game/Backgrounds/MainSet31/TripoModels/anime_head_3d_model/anime_head_3d_model_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/anime_head_3d_model/anime_head_3d_model_Mat": [
+      "/Game/Backgrounds/MainSet31/TripoModels/Materials/M_Tripo_PBR_Master",
+      "/Game/Backgrounds/MainSet31/TripoModels/anime_head_3d_model/Textures/anime_head_3d_model_metallic",
+      "/Game/Backgrounds/MainSet31/TripoModels/anime_head_3d_model/Textures/anime_head_3d_model_roughness",
+      "/Game/Backgrounds/MainSet31/TripoModels/anime_head_3d_model/Textures/anime_head_3d_model_Tex",
+      "/Game/Backgrounds/MainSet31/TripoModels/anime_head_3d_model/Textures/anime_head_3d_model_Tex_1"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/anime_head_3d_model_1/Textures/anime_head_3d_model_1_Tex": [
+      "/Script/InterchangeEngine"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/anime_head_3d_model_1/Textures/anime_head_3d_model_1_Tex_1": [
+      "/Script/InterchangeEngine"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/anime_head_3d_model_1/Textures/anime_head_3d_model_1_anime_head_3d_model_metallic": [
+      "/Script/InterchangeEngine"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/anime_head_3d_model_1/Textures/anime_head_3d_model_1_anime_head_3d_model_roughness": [
+      "/Script/InterchangeEngine"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/anime_head_3d_model_1/anime_head_3d_model_1": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Game/Backgrounds/MainSet31/TripoModels/anime_head_3d_model_1/anime_head_3d_model_1_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/anime_head_3d_model_1/anime_head_3d_model_1_Mat": [
+      "/Game/Backgrounds/MainSet31/TripoModels/Materials/M_Tripo_PBR_Master",
+      "/Game/Backgrounds/MainSet31/TripoModels/anime_head_3d_model_1/Textures/anime_head_3d_model_1_anime_head_3d_model_metallic",
+      "/Game/Backgrounds/MainSet31/TripoModels/anime_head_3d_model_1/Textures/anime_head_3d_model_1_anime_head_3d_model_roughness",
+      "/Game/Backgrounds/MainSet31/TripoModels/anime_head_3d_model_1/Textures/anime_head_3d_model_1_Tex",
+      "/Game/Backgrounds/MainSet31/TripoModels/anime_head_3d_model_1/Textures/anime_head_3d_model_1_Tex_1"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/armored_knight_3d_model/Textures/armored_knight_3d_model_Tex": [
+      "/Script/InterchangeEngine"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/armored_knight_3d_model/Textures/armored_knight_3d_model_Tex_1": [
+      "/Script/InterchangeEngine"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/armored_knight_3d_model/Textures/armored_knight_3d_model_metallic": [
+      "/Script/InterchangeEngine"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/armored_knight_3d_model/Textures/armored_knight_3d_model_roughness": [
+      "/Script/InterchangeEngine"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/armored_knight_3d_model/armored_knight_3d_model": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Game/Backgrounds/MainSet31/TripoModels/armored_knight_3d_model/armored_knight_3d_model_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/armored_knight_3d_model/armored_knight_3d_model_Mat": [
+      "/Game/Backgrounds/MainSet31/TripoModels/Materials/M_Tripo_PBR_Master",
+      "/Game/Backgrounds/MainSet31/TripoModels/armored_knight_3d_model/Textures/armored_knight_3d_model_metallic",
+      "/Game/Backgrounds/MainSet31/TripoModels/armored_knight_3d_model/Textures/armored_knight_3d_model_roughness",
+      "/Game/Backgrounds/MainSet31/TripoModels/armored_knight_3d_model/Textures/armored_knight_3d_model_Tex",
+      "/Game/Backgrounds/MainSet31/TripoModels/armored_knight_3d_model/Textures/armored_knight_3d_model_Tex_1"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/chr_S_01/Textures/armored_female_3d_model_face_basecolor": [
+      "/Script/InterchangeEngine"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/chr_S_01/Textures/armored_female_3d_model_face_metallic": [
+      "/Script/InterchangeEngine"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/chr_S_01/Textures/armored_female_3d_model_face_normal": [
+      "/Script/InterchangeEngine"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/chr_S_01/Textures/armored_female_3d_model_face_roughness": [
+      "/Script/InterchangeEngine"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/chr_S_01/Textures/armored_female_3d_model_hair_basecolor": [
+      "/Script/InterchangeEngine"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/chr_S_01/Textures/armored_female_3d_model_hair_metallic": [
+      "/Script/InterchangeEngine"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/chr_S_01/Textures/armored_female_3d_model_hair_normal": [
+      "/Script/InterchangeEngine"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/chr_S_01/Textures/armored_female_3d_model_hair_roughness": [
+      "/Script/InterchangeEngine"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/chr_S_01/Textures/armored_female_3d_model_tripo_part_92_basecolor": [
+      "/Script/InterchangeEngine"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/chr_S_01/Textures/armored_female_3d_model_tripo_part_92_metallic": [
+      "/Script/InterchangeEngine"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/chr_S_01/Textures/armored_female_3d_model_tripo_part_92_normal": [
+      "/Script/InterchangeEngine"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/chr_S_01/Textures/armored_female_3d_model_tripo_part_92_roughness": [
+      "/Script/InterchangeEngine"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/chr_S_01/armored_female_3d_model_0": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Game/Backgrounds/MainSet31/TripoModels/chr_S_01/armored_female_3d_model_0_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/chr_S_01/armored_female_3d_model_0_Mat": [
+      "/Game/Backgrounds/MainSet31/TripoModels/Materials/M_Tripo_PBR_Master",
+      "/Game/Backgrounds/MainSet31/TripoModels/chr_S_01/Textures/armored_female_3d_model_face_basecolor",
+      "/Game/Backgrounds/MainSet31/TripoModels/chr_S_01/Textures/armored_female_3d_model_face_metallic",
+      "/Game/Backgrounds/MainSet31/TripoModels/chr_S_01/Textures/armored_female_3d_model_face_normal",
+      "/Game/Backgrounds/MainSet31/TripoModels/chr_S_01/Textures/armored_female_3d_model_face_roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/chr_S_01/armored_female_3d_model_1": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Game/Backgrounds/MainSet31/TripoModels/chr_S_01/armored_female_3d_model_1_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/chr_S_01/armored_female_3d_model_1_Mat": [
+      "/Game/Backgrounds/MainSet31/TripoModels/Materials/M_Tripo_PBR_Master",
+      "/Game/Backgrounds/MainSet31/TripoModels/chr_S_01/Textures/armored_female_3d_model_hair_basecolor",
+      "/Game/Backgrounds/MainSet31/TripoModels/chr_S_01/Textures/armored_female_3d_model_hair_metallic",
+      "/Game/Backgrounds/MainSet31/TripoModels/chr_S_01/Textures/armored_female_3d_model_hair_normal",
+      "/Game/Backgrounds/MainSet31/TripoModels/chr_S_01/Textures/armored_female_3d_model_hair_roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/chr_S_01/armored_female_3d_model_3": [
+      "/Script/NavigationSystem",
+      "/Script/InterchangeEngine",
+      "/Game/Backgrounds/MainSet31/TripoModels/chr_S_01/armored_female_3d_model_3_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/chr_S_01/armored_female_3d_model_3_Mat": [
+      "/Game/Backgrounds/MainSet31/TripoModels/Materials/M_Tripo_PBR_Master",
+      "/Game/Backgrounds/MainSet31/TripoModels/chr_S_01/Textures/armored_female_3d_model_tripo_part_92_basecolor",
+      "/Game/Backgrounds/MainSet31/TripoModels/chr_S_01/Textures/armored_female_3d_model_tripo_part_92_metallic",
+      "/Game/Backgrounds/MainSet31/TripoModels/chr_S_01/Textures/armored_female_3d_model_tripo_part_92_normal",
+      "/Game/Backgrounds/MainSet31/TripoModels/chr_S_01/Textures/armored_female_3d_model_tripo_part_92_roughness"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/fantasy_armor_character_3d_model/Textures/fantasy_armor_character_3d_model_Tex": [
+      "/Script/InterchangeEngine"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/fantasy_armor_character_3d_model/fantasy_armor_character_3d_model": [
+      "/Script/InterchangeEngine",
+      "/Game/Backgrounds/MainSet31/TripoModels/fantasy_armor_character_3d_model/fantasy_armor_character_3d_model_Mat",
+      "/Game/Backgrounds/MainSet31/TripoModels/fantasy_armor_character_3d_model/fantasy_armor_character_3d_model_PhysicsAsset",
+      "/Game/Backgrounds/MainSet31/TripoModels/fantasy_armor_character_3d_model/fantasy_armor_character_3d_model_Skeleton"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/fantasy_armor_character_3d_model/fantasy_armor_character_3d_model_Mat": [
+      "/Game/Backgrounds/MainSet31/TripoModels/Materials/M_Tripo_PBR_Master",
+      "/Game/Backgrounds/MainSet31/TripoModels/Materials/T_Tripo_Default_Black_Linear",
+      "/Game/Backgrounds/MainSet31/TripoModels/Materials/T_Tripo_Default_Normal",
+      "/Game/Backgrounds/MainSet31/TripoModels/Materials/T_Tripo_Default_White_Linear",
+      "/Game/Backgrounds/MainSet31/TripoModels/fantasy_armor_character_3d_model/Textures/fantasy_armor_character_3d_model_Tex"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/fantasy_armor_character_3d_model/fantasy_armor_character_3d_model_PhysicsAsset": [
+      "/Game/Backgrounds/MainSet31/TripoModels/fantasy_armor_character_3d_model/fantasy_armor_character_3d_model"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/fantasy_armor_character_3d_model/fantasy_armor_character_3d_model_Skeleton": [
+      "/Game/Backgrounds/MainSet31/TripoModels/fantasy_armor_character_3d_model/fantasy_armor_character_3d_model"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/fantasy_armor_character_3d_model_1/Textures/fantasy_armor_character_3d_model_1_Tex": [
+      "/Script/InterchangeEngine"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/fantasy_armor_character_3d_model_1/fantasy_armor_character_3d_model_1": [
+      "/Script/InterchangeEngine",
+      "/Game/Backgrounds/MainSet31/TripoModels/fantasy_armor_character_3d_model_1/fantasy_armor_character_3d_model_1_Mat",
+      "/Game/Backgrounds/MainSet31/TripoModels/fantasy_armor_character_3d_model_1/fantasy_armor_character_3d_model_1_PhysicsAsset",
+      "/Game/Backgrounds/MainSet31/TripoModels/fantasy_armor_character_3d_model_1/fantasy_armor_character_3d_model_1_Skeleton"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/fantasy_armor_character_3d_model_1/fantasy_armor_character_3d_model_1_Mat": [
+      "/Game/Backgrounds/MainSet31/TripoModels/Materials/M_Tripo_PBR_Master",
+      "/Game/Backgrounds/MainSet31/TripoModels/fantasy_armor_character_3d_model_1/Textures/fantasy_armor_character_3d_model_1_Tex"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/fantasy_armor_character_3d_model_1/fantasy_armor_character_3d_model_1_PhysicsAsset": [
+      "/Game/Backgrounds/MainSet31/TripoModels/fantasy_armor_character_3d_model_1/fantasy_armor_character_3d_model_1"
+    ],
+    "/Game/Backgrounds/MainSet31/TripoModels/fantasy_armor_character_3d_model_1/fantasy_armor_character_3d_model_1_Skeleton": [
+      "/Game/Backgrounds/MainSet31/TripoModels/fantasy_armor_character_3d_model_1/fantasy_armor_character_3d_model_1"
+    ],
+    "/Game/Backgrounds/MainSet31/_GENERATED/zepmoro/Combined_C5FE886D": [
+      "/Script/NavigationSystem",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine04/long_timber_beam_2x_remesh_3k_Import0007_Mat",
+      "/Game/Backgrounds/MainSet31/MeshyImports/Prop_fire_Mine02/modular_rail_symmetric_remesh_10k_Import0006_Mat"
+    ],
+    "/Game/Backgrounds/MainSet31/MeshyPlugin/Materials/M_MeshyPBR": [
+      "/Engine/EngineResources/DefaultTexture",
+      "/Engine/EngineMaterials/BaseFlattenGrayscaleMap",
+      "/Engine/EngineMaterials/DefaultNormal"
+    ]
+  },
+  "invalid": []
+}

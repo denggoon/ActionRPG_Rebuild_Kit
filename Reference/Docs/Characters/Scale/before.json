@@ -1,0 +1,1258 @@
+{
+  "player": {
+    "class": "/Game/Ported/TestLevel/BP_Seoyoon.BP_Seoyoon_C",
+    "actor_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "mesh_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "mesh_location": [
+      0.0,
+      0.0,
+      -50.0
+    ],
+    "mesh": "/Game/Characters/Seoyoon/SecondaryMotion/Seoyoon_SecondaryMotion/SkeletalMeshes/Seoyoon_SecondaryMotion.Seoyoon_SecondaryMotion",
+    "capsule_radius": 30.0,
+    "capsule_half_height": 50.0,
+    "mesh_bounds": {
+      "origin": [
+        -3.814697265625e-06,
+        -1.621246337890625e-05,
+        85.99999717934406
+      ],
+      "extent": [
+        42.937164306640625,
+        25.71737003326416,
+        86.00004859702312
+      ]
+    }
+  },
+  "characters": [
+    {
+      "name": "StaticMeshActor_50",
+      "label": "Meshy_StaticMesh_Wooden_Market_Stall_10k_Import0002",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_origin": [
+        0.0,
+        0.0,
+        56.39484786987305
+      ],
+      "bounds_extent": [
+        77.76215362548828,
+        51.10850524902344,
+        56.39484786987305
+      ],
+      "height": 112.7896957397461,
+      "meshes": [
+        {
+          "component": "StaticMeshComponent0",
+          "asset": "/Game/Backgrounds/MainSet14/MeshyImports/house_02/Wooden_Market_Stall_10k_Import0002.Wooden_Market_Stall_10k_Import0002",
+          "world_scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_55",
+      "label": "Wooden_Market_Stall_10k_Import0002",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -14983.681761654232,
+        -8524.917861879225,
+        435.05955442294004
+      ],
+      "scale": [
+        5.150247911224142,
+        5.150247911224142,
+        5.150247911224142
+      ],
+      "bounds_origin": [
+        -14983.681761654232,
+        -8524.917861879225,
+        725.5070018685569
+      ],
+      "bounds_extent": [
+        457.20405777427914,
+        476.6910475561549,
+        290.44744744561694
+      ],
+      "height": 580.8948948912339,
+      "meshes": [
+        {
+          "component": "StaticMeshComponent0",
+          "asset": "/Game/Backgrounds/MainSet14/MeshyImports/house_02/Wooden_Market_Stall_10k_Import0002.Wooden_Market_Stall_10k_Import0002",
+          "world_scale": [
+            5.150247911224142,
+            5.150247911224142,
+            5.150247911224142
+          ]
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_32",
+      "label": "Meshy_StaticMesh_blacksmith_60k_Import0001",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_origin": [
+        0.0,
+        0.0,
+        90.62400817871095
+      ],
+      "bounds_extent": [
+        95.04145050048828,
+        21.101652145385742,
+        90.62400817871094
+      ],
+      "height": 181.24801635742188,
+      "meshes": [
+        {
+          "component": "StaticMeshComponent0",
+          "asset": "/Game/Backgrounds/MainSet14/MeshyImports/chr_blacksmith/blacksmith_60k_Import0001.blacksmith_60k_Import0001",
+          "world_scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_59",
+      "label": "blacksmith_60k_Import0001",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -12977.388065800445,
+        -5910.584676924358,
+        133.34867620247854
+      ],
+      "scale": [
+        1.6920198778389022,
+        1.6920198778389022,
+        1.6920198778389022
+      ],
+      "bounds_origin": [
+        -12977.388065800445,
+        -5910.584676924358,
+        286.6862994502927
+      ],
+      "bounds_extent": [
+        162.94413010324388,
+        90.86162177217648,
+        153.33762324781412
+      ],
+      "height": 306.67524649562824,
+      "meshes": [
+        {
+          "component": "StaticMeshComponent0",
+          "asset": "/Game/Backgrounds/MainSet14/MeshyImports/chr_blacksmith/blacksmith_60k_Import0001.blacksmith_60k_Import0001",
+          "world_scale": [
+            1.6920198778389022,
+            1.6920198778389022,
+            1.6920198778389022
+          ]
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_62",
+      "label": "Meshy_StaticMesh_Medieval_Knight_Remesh_60k_Import0002",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_origin": [
+        0.0,
+        -9.5367431640625e-07,
+        95.08856201171875
+      ],
+      "bounds_extent": [
+        70.41805267333984,
+        19.18909740447998,
+        95.08856201171875
+      ],
+      "height": 190.1771240234375,
+      "meshes": [
+        {
+          "component": "StaticMeshComponent0",
+          "asset": "/Game/Backgrounds/MainSet14/MeshyImports/chr_guard/Medieval_Knight_Remesh_60k_Import0002.Medieval_Knight_Remesh_60k_Import0002",
+          "world_scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_66",
+      "label": "Medieval_Knight_Remesh_60k_Import0002",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -12821.920631511166,
+        -5725.677606308691,
+        134.8840049596149
+      ],
+      "scale": [
+        1.61316644307226,
+        1.61316644307226,
+        1.61316644307226
+      ],
+      "bounds_origin": [
+        -12821.920632960671,
+        -5725.677605793212,
+        288.2776823169153
+      ],
+      "bounds_extent": [
+        67.2281270957501,
+        117.40160800232206,
+        153.39367735730036
+      ],
+      "height": 306.7873547146007,
+      "meshes": [
+        {
+          "component": "StaticMeshComponent0",
+          "asset": "/Game/Backgrounds/MainSet14/MeshyImports/chr_guard/Medieval_Knight_Remesh_60k_Import0002.Medieval_Knight_Remesh_60k_Import0002",
+          "world_scale": [
+            1.61316644307226,
+            1.61316644307226,
+            1.61316644307226
+          ]
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_54",
+      "label": "Meshy_StaticMesh_village_girl_remesh_60k_Import0004",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_origin": [
+        0.0,
+        0.0,
+        95.13919830322266
+      ],
+      "bounds_extent": [
+        74.49365234375,
+        28.267250061035156,
+        95.13919830322266
+      ],
+      "height": 190.2783966064453,
+      "meshes": [
+        {
+          "component": "StaticMeshComponent0",
+          "asset": "/Game/Backgrounds/MainSet14/MeshyImports/chr_market/village_girl_remesh_60k_Import0004.village_girl_remesh_60k_Import0004",
+          "world_scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_65",
+      "label": "Meshy_StaticMesh_blacksmith_4k_70k_Import0006",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_origin": [
+        0.0,
+        0.0,
+        65.86329650878906
+      ],
+      "bounds_extent": [
+        94.96615600585938,
+        80.75059509277344,
+        65.86329650878906
+      ],
+      "height": 131.72659301757812,
+      "meshes": [
+        {
+          "component": "StaticMeshComponent0",
+          "asset": "/Game/Backgrounds/MainSet14/MeshyImports/house_04/blacksmith_4k_70k_Import0006.blacksmith_4k_70k_Import0006",
+          "world_scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_75",
+      "label": "blacksmith_4k_70k_Import0006",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -6435.3514162561905,
+        -6693.961137808511,
+        35.06705467580451
+      ],
+      "scale": [
+        7.707450695335888,
+        7.707450695335888,
+        7.707450695335888
+      ],
+      "bounds_origin": [
+        -6435.3514162561905,
+        -6693.961137808511,
+        542.7051651495847
+      ],
+      "bounds_extent": [
+        945.080611734299,
+        904.9813808358631,
+        507.6381104737801
+      ],
+      "height": 1015.2762209475602,
+      "meshes": [
+        {
+          "component": "StaticMeshComponent0",
+          "asset": "/Game/Backgrounds/MainSet14/MeshyImports/house_04/blacksmith_4k_70k_Import0006.blacksmith_4k_70k_Import0006",
+          "world_scale": [
+            7.707450695335888,
+            7.707450695335888,
+            7.707450695335888
+          ]
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_76",
+      "label": "blacksmith_60k_Import2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -6910.418306380677,
+        -7057.687750770706,
+        61.47467456473868
+      ],
+      "scale": [
+        1.69202,
+        1.69202,
+        1.69202
+      ],
+      "bounds_origin": [
+        -6910.418306380677,
+        -7057.687750770706,
+        214.8123088832812
+      ],
+      "bounds_extent": [
+        110.22738686679168,
+        157.55942903316645,
+        153.33763431854248
+      ],
+      "height": 306.67526863708497,
+      "meshes": [
+        {
+          "component": "StaticMeshComponent0",
+          "asset": "/Game/Backgrounds/MainSet14/MeshyImports/chr_blacksmith/blacksmith_60k_Import0001.blacksmith_60k_Import0001",
+          "world_scale": [
+            1.69202,
+            1.69202,
+            1.69202
+          ]
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_73",
+      "label": "Meshy_StaticMesh_market_stall_remesh_70k_Import0001",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_origin": [
+        0.0,
+        0.0,
+        64.54420471191406
+      ],
+      "bounds_extent": [
+        94.55465698242188,
+        60.733909606933594,
+        64.54420471191406
+      ],
+      "height": 129.08840942382812,
+      "meshes": [
+        {
+          "component": "StaticMeshComponent0",
+          "asset": "/Game/Backgrounds/MainSet14/MeshyImports/house_05/market_stall_remesh_70k_Import0001.market_stall_remesh_70k_Import0001",
+          "world_scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_78",
+      "label": "market_stall_remesh_70k_Import0001",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -11379.72740306477,
+        -2695.4735336971025,
+        3.3035446408030396
+      ],
+      "scale": [
+        4.00947573996382,
+        4.00947573996382,
+        4.00947573996382
+      ],
+      "bounds_origin": [
+        -11379.72740306477,
+        -2695.4735336971025,
+        262.09196758848105
+      ],
+      "bounds_extent": [
+        423.7930601600947,
+        321.7612288350665,
+        258.788422947678
+      ],
+      "height": 517.576845895356,
+      "meshes": [
+        {
+          "component": "StaticMeshComponent0",
+          "asset": "/Game/Backgrounds/MainSet14/MeshyImports/house_05/market_stall_remesh_70k_Import0001.market_stall_remesh_70k_Import0001",
+          "world_scale": [
+            4.00947573996382,
+            4.00947573996382,
+            4.00947573996382
+          ]
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_79",
+      "label": "village_girl_remesh_60k_Import5",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -11389.917999993617,
+        -2622.403063803785,
+        17.877686933592145
+      ],
+      "scale": [
+        1.457441,
+        1.457441,
+        1.457441
+      ],
+      "bounds_origin": [
+        -11389.917999993617,
+        -2622.403063803785,
+        156.53745524783926
+      ],
+      "bounds_extent": [
+        114.11016944681796,
+        59.588929809803176,
+        138.65976831424712
+      ],
+      "height": 277.31953662849423,
+      "meshes": [
+        {
+          "component": "StaticMeshComponent0",
+          "asset": "/Game/Backgrounds/MainSet14/MeshyImports/chr_market/village_girl_remesh_60k_Import0004.village_girl_remesh_60k_Import0004",
+          "world_scale": [
+            1.457441,
+            1.457441,
+            1.457441
+          ]
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_82",
+      "label": "Meshy_StaticMesh_weapon_market_stall_remesh_70k_Import0002",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_origin": [
+        0.0,
+        0.0,
+        67.7396011352539
+      ],
+      "bounds_extent": [
+        94.74339294433594,
+        59.07005310058594,
+        67.7396011352539
+      ],
+      "height": 135.4792022705078,
+      "meshes": [
+        {
+          "component": "StaticMeshComponent0",
+          "asset": "/Game/Backgrounds/MainSet14/MeshyImports/house_06/weapon_market_stall_remesh_70k_Import0002.weapon_market_stall_remesh_70k_Import0002",
+          "world_scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_84",
+      "label": "weapon_market_stall_remesh_70k_Import0002",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -12241.364541397068,
+        -2456.2184201337227,
+        0.7162046740951382
+      ],
+      "scale": [
+        3.8213819724624045,
+        3.8213819724624045,
+        3.8213819724624045
+      ],
+      "bounds_origin": [
+        -12241.364541397068,
+        -2456.2184201337227,
+        259.5750952741482
+      ],
+      "bounds_extent": [
+        424.7878644792072,
+        363.8720529365696,
+        258.8588906000531
+      ],
+      "height": 517.7177812001062,
+      "meshes": [
+        {
+          "component": "StaticMeshComponent0",
+          "asset": "/Game/Backgrounds/MainSet14/MeshyImports/house_06/weapon_market_stall_remesh_70k_Import0002.weapon_market_stall_remesh_70k_Import0002",
+          "world_scale": [
+            3.8213819724624045,
+            3.8213819724624045,
+            3.8213819724624045
+          ]
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_77",
+      "label": "village_girl_remesh_60k_Import6",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -13176.997156995096,
+        -5953.903948198791,
+        130.2089497317122
+      ],
+      "scale": [
+        1.457441,
+        1.457441,
+        1.457441
+      ],
+      "bounds_origin": [
+        -13176.997156995096,
+        -5953.903948198791,
+        268.8687180459593
+      ],
+      "bounds_extent": [
+        112.46224354150036,
+        52.95915355411853,
+        138.65976831424712
+      ],
+      "height": 277.31953662849423,
+      "meshes": [
+        {
+          "component": "StaticMeshComponent0",
+          "asset": "/Game/Backgrounds/MainSet14/MeshyImports/chr_market/village_girl_remesh_60k_Import0004.village_girl_remesh_60k_Import0004",
+          "world_scale": [
+            1.457441,
+            1.457441,
+            1.457441
+          ]
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_83",
+      "label": "Meshy_StaticMesh_innkeeper_quad_100k_Import0001",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_origin": [
+        0.0,
+        0.0,
+        95.09490203857422
+      ],
+      "bounds_extent": [
+        94.14125061035156,
+        24.918201446533203,
+        95.09490203857422
+      ],
+      "height": 190.18980407714844,
+      "meshes": [
+        {
+          "component": "StaticMeshComponent0",
+          "asset": "/Game/Backgrounds/MainSet14/MeshyImports/chr_innkeeper/innkeeper_quad_100k_Import0001.innkeeper_quad_100k_Import0001",
+          "world_scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_88",
+      "label": "innkeeper_quad_100k_Import0001",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -13437.82467648102,
+        -5852.925448549104,
+        129.42626967550635
+      ],
+      "scale": [
+        1.4600843357620745,
+        1.4600843357620745,
+        1.4600843357620745
+      ],
+      "bounds_origin": [
+        -13437.82467648102,
+        -5852.925448549104,
+        268.2728465528576
+      ],
+      "bounds_extent": [
+        109.91960375839699,
+        132.76300418340725,
+        138.8465768773512
+      ],
+      "height": 277.6931537547024,
+      "meshes": [
+        {
+          "component": "StaticMeshComponent0",
+          "asset": "/Game/Backgrounds/MainSet14/MeshyImports/chr_innkeeper/innkeeper_quad_100k_Import0001.innkeeper_quad_100k_Import0001",
+          "world_scale": [
+            1.4600843357620745,
+            1.4600843357620745,
+            1.4600843357620745
+          ]
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_89",
+      "label": "innkeeper_quad_100k_Import2",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -13802.628764502604,
+        -8705.015528747394,
+        378.7738512363357
+      ],
+      "scale": [
+        1.460084,
+        1.460084,
+        1.460084
+      ],
+      "bounds_origin": [
+        -13802.628764502604,
+        -8705.015528747394,
+        517.6203961844253
+      ],
+      "bounds_extent": [
+        140.97894337482103,
+        85.82299522167523,
+        138.84654494808956
+      ],
+      "height": 277.6930898961791,
+      "meshes": [
+        {
+          "component": "StaticMeshComponent0",
+          "asset": "/Game/Backgrounds/MainSet14/MeshyImports/chr_innkeeper/innkeeper_quad_100k_Import0001.innkeeper_quad_100k_Import0001",
+          "world_scale": [
+            1.460084,
+            1.460084,
+            1.460084
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SkeletalMeshActor_0",
+      "label": "Meshy_SkeletalMesh_innkeeper_rigged_Import0002",
+      "class": "/Script/Engine.SkeletalMeshActor",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_origin": [
+        4.869093887734628,
+        3.6760230995855494,
+        84.42768687754668
+      ],
+      "bounds_extent": [
+        55.31576100220518,
+        32.1718445542561,
+        90.49758258375647
+      ],
+      "height": 180.99516516751294,
+      "meshes": [
+        {
+          "component": "SkeletalMeshComponent0",
+          "asset": "/Game/Backgrounds/MainSet14/MeshyImports/Import_20261015_110600/innkeeper_rigged_Import0002.innkeeper_rigged_Import0002",
+          "world_scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SkeletalMeshActor_7",
+      "label": "Meshy_SkeletalMesh_village_girl_remesh_60k_Import0003",
+      "class": "/Script/Engine.SkeletalMeshActor",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_origin": [
+        7.62939453125e-06,
+        -1.239776611328125e-05,
+        85.00002208177915
+      ],
+      "bounds_extent": [
+        66.55469512939453,
+        25.254746437072754,
+        85.00002369458804
+      ],
+      "height": 170.00004738917607,
+      "meshes": [
+        {
+          "component": "SkeletalMeshComponent0",
+          "asset": "/Game/Backgrounds/MainSet14/MeshyImports/Import_20261015_111707/village_girl_remesh_60k_Import0003.village_girl_remesh_60k_Import0003",
+          "world_scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_92",
+      "label": "Medieval_Knight_Remesh_60k_Import3",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -9024.050321275005,
+        -3777.406080846999,
+        17.43195198953606
+      ],
+      "scale": [
+        1.613166,
+        1.613166,
+        1.613166
+      ],
+      "bounds_origin": [
+        -9024.050322361503,
+        -3777.406079757823,
+        170.82558721573236
+      ],
+      "bounds_extent": [
+        102.28498099044555,
+        102.14114280277408,
+        153.3936352261963
+      ],
+      "height": 306.7872704523926,
+      "meshes": [
+        {
+          "component": "StaticMeshComponent0",
+          "asset": "/Game/Backgrounds/MainSet14/MeshyImports/chr_guard/Medieval_Knight_Remesh_60k_Import0002.Medieval_Knight_Remesh_60k_Import0002",
+          "world_scale": [
+            1.613166,
+            1.613166,
+            1.613166
+          ]
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_93",
+      "label": "Meshy_StaticMesh_GirlCharacter_70k_Quad_Import0004",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_origin": [
+        -0.0062999725341796875,
+        0.17354774475097656,
+        -0.081298828125
+      ],
+      "bounds_extent": [
+        34.09530067443848,
+        28.416454315185547,
+        95.11740112304688
+      ],
+      "height": 190.23480224609375,
+      "meshes": [
+        {
+          "component": "StaticMeshComponent0",
+          "asset": "/Game/Backgrounds/MainSet14/MeshyImports/chr_child/GirlCharacter_70k_Quad_Import0004.GirlCharacter_70k_Quad_Import0004",
+          "world_scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_98",
+      "label": "Meshy_StaticMesh_GirlCharacter_NeatHair_Import0005",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_origin": [
+        0.0,
+        0.0,
+        95.12324523925781
+      ],
+      "bounds_extent": [
+        50.01460266113281,
+        29.09735107421875,
+        95.12324523925781
+      ],
+      "height": 190.24649047851562,
+      "meshes": [
+        {
+          "component": "StaticMeshComponent0",
+          "asset": "/Game/Backgrounds/MainSet14/MeshyImports/Import_20261015_131219/GirlCharacter_NeatHair_Import0005.GirlCharacter_NeatHair_Import0005",
+          "world_scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_100",
+      "label": "GirlCharacter_NeatHair_Import0005",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -13937.118501628622,
+        -6609.628822126397,
+        132.01358236384226
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_origin": [
+        -13937.118501628622,
+        -6609.628822126397,
+        227.13682760310007
+      ],
+      "bounds_extent": [
+        57.0168251885716,
+        54.43863099385908,
+        95.12324523925781
+      ],
+      "height": 190.24649047851562,
+      "meshes": [
+        {
+          "component": "StaticMeshComponent0",
+          "asset": "/Game/Backgrounds/MainSet14/MeshyImports/Import_20261015_131219/GirlCharacter_NeatHair_Import0005.GirlCharacter_NeatHair_Import0005",
+          "world_scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_107",
+      "label": "Meshy_StaticMesh_market_props_remesh_60k_Import0008",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_origin": [
+        0.0,
+        3.814697265625e-06,
+        22.388198852539066
+      ],
+      "bounds_extent": [
+        95.18049621582031,
+        85.37379837036133,
+        22.388198852539062
+      ],
+      "height": 44.776397705078125,
+      "meshes": [
+        {
+          "component": "StaticMeshComponent0",
+          "asset": "/Game/Backgrounds/MainSet14/MeshyImports/Prop_tent02/market_props_remesh_60k_Import0008.market_props_remesh_60k_Import0008",
+          "world_scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_109",
+      "label": "market_props_remesh_60k_Import0008",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -13006.181824796437,
+        -3534.9054577838797,
+        126.0173228491449
+      ],
+      "scale": [
+        2.370204206672497,
+        2.370204206672497,
+        2.370204206672497
+      ],
+      "bounds_origin": [
+        -13006.181824796437,
+        -3534.905448742268,
+        179.08192594925336
+      ],
+      "bounds_extent": [
+        225.59721252391319,
+        202.3533360370402,
+        53.06460310010846
+      ],
+      "height": 106.12920620021691,
+      "meshes": [
+        {
+          "component": "StaticMeshComponent0",
+          "asset": "/Game/Backgrounds/MainSet14/MeshyImports/Prop_tent02/market_props_remesh_60k_Import0008.market_props_remesh_60k_Import0008",
+          "world_scale": [
+            2.370204206672497,
+            2.370204206672497,
+            2.370204206672497
+          ]
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_96",
+      "label": "Medieval_Knight_Remesh_60k_Import4",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -11394.889420467009,
+        -5822.150872168883,
+        144.79344200549735
+      ],
+      "scale": [
+        1.613166,
+        1.613166,
+        1.613166
+      ],
+      "bounds_origin": [
+        -11394.88941971068,
+        -5822.150873508565,
+        298.18707723169365
+      ],
+      "bounds_extent": [
+        114.13863100355775,
+        82.80241085574744,
+        153.3936352261963
+      ],
+      "height": 306.7872704523926,
+      "meshes": [
+        {
+          "component": "StaticMeshComponent0",
+          "asset": "/Game/Backgrounds/MainSet14/MeshyImports/chr_guard/Medieval_Knight_Remesh_60k_Import0002.Medieval_Knight_Remesh_60k_Import0002",
+          "world_scale": [
+            1.613166,
+            1.613166,
+            1.613166
+          ]
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_144",
+      "label": "blacksmith_60k_Import3",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -12577.42172656508,
+        -3787.0452492046597,
+        123.35642415477173
+      ],
+      "scale": [
+        1.69202,
+        1.69202,
+        1.69202
+      ],
+      "bounds_origin": [
+        -12577.42172656508,
+        -3787.0452492046597,
+        276.69405847331427
+      ],
+      "bounds_extent": [
+        160.90643104694573,
+        100.05604151030866,
+        153.33763431854248
+      ],
+      "height": 306.67526863708497,
+      "meshes": [
+        {
+          "component": "StaticMeshComponent0",
+          "asset": "/Game/Backgrounds/MainSet14/MeshyImports/chr_blacksmith/blacksmith_60k_Import0001.blacksmith_60k_Import0001",
+          "world_scale": [
+            1.69202,
+            1.69202,
+            1.69202
+          ]
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_149",
+      "label": "Meshy_StaticMesh_guard_post_remesh_35k_Import0006",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_origin": [
+        0.0,
+        0.0,
+        95.12910461425781
+      ],
+      "bounds_extent": [
+        67.01505279541016,
+        75.33865356445312,
+        95.12910461425781
+      ],
+      "height": 190.25820922851562,
+      "meshes": [
+        {
+          "component": "StaticMeshComponent0",
+          "asset": "/Game/Backgrounds/MainSet14/MeshyImports/house_guard_post/guard_post_remesh_35k_Import0006.guard_post_remesh_35k_Import0006",
+          "world_scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_151",
+      "label": "guard_post_remesh_35k_Import0006",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -9223.344334073001,
+        -3599.1818915760077,
+        10.787004254252906
+      ],
+      "scale": [
+        3.477084664278662,
+        3.477084664278662,
+        3.477084664278662
+      ],
+      "bounds_origin": [
+        -9223.344334073001,
+        -3599.1818915760077,
+        341.5589550350492
+      ],
+      "bounds_extent": [
+        350.1145023613408,
+        349.87514346050693,
+        330.7719507807963
+      ],
+      "height": 661.5439015615926,
+      "meshes": [
+        {
+          "component": "StaticMeshComponent0",
+          "asset": "/Game/Backgrounds/MainSet14/MeshyImports/house_guard_post/guard_post_remesh_35k_Import0006.guard_post_remesh_35k_Import0006",
+          "world_scale": [
+            3.477084664278662,
+            3.477084664278662,
+            3.477084664278662
+          ]
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_152",
+      "label": "guard_post_remesh_35k_Import7",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -6181.703968418601,
+        -9952.673936788513,
+        73.17724685342611
+      ],
+      "scale": [
+        3.477085,
+        3.477085,
+        3.477085
+      ],
+      "bounds_origin": [
+        -6181.703968418601,
+        -9952.673936788513,
+        403.94922957109264
+      ],
+      "bounds_extent": [
+        319.3798330561831,
+        334.05842556507196,
+        330.77198271766656
+      ],
+      "height": 661.5439654353331,
+      "meshes": [
+        {
+          "component": "StaticMeshComponent0",
+          "asset": "/Game/Backgrounds/MainSet14/MeshyImports/house_guard_post/guard_post_remesh_35k_Import0006.guard_post_remesh_35k_Import0006",
+          "world_scale": [
+            3.477085,
+            3.477085,
+            3.477085
+          ]
+        }
+      ]
+    },
+    {
+      "name": "StaticMeshActor_153",
+      "label": "Medieval_Knight_Remesh_60k_Import5",
+      "class": "/Script/Engine.StaticMeshActor",
+      "location": [
+        -5839.007431944407,
+        -9854.395086445342,
+        75.40559854462916
+      ],
+      "scale": [
+        1.613166,
+        1.613166,
+        1.613166
+      ],
+      "bounds_origin": [
+        -5839.0074323857825,
+        -9854.395087919102,
+        228.79923377082545
+      ],
+      "bounds_extent": [
+        117.70154262369579,
+        62.24446094223822,
+        153.3936352261963
+      ],
+      "height": 306.7872704523926,
+      "meshes": [
+        {
+          "component": "StaticMeshComponent0",
+          "asset": "/Game/Backgrounds/MainSet14/MeshyImports/chr_guard/Medieval_Knight_Remesh_60k_Import0002.Medieval_Knight_Remesh_60k_Import0002",
+          "world_scale": [
+            1.613166,
+            1.613166,
+            1.613166
+          ]
+        }
+      ]
+    }
+  ]
+}

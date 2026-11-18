@@ -1,0 +1,42 @@
+{
+  "AM_Blacksmith_Waving": {
+    "length": 0.5333333611488342,
+    "blend_in": 0.09600000500679015,
+    "blend_out": 0.13333334028720856
+  },
+  "AM_Blacksmith_Acknowledging": {
+    "length": 1.9333332777023315,
+    "blend_in": 0.3,
+    "blend_out": 0.4
+  },
+  "AM_Guard_Waving": {
+    "length": 0.5333333611488342,
+    "blend_in": 0.09600000500679015,
+    "blend_out": 0.13333334028720856
+  },
+  "AM_Guard_Acknowledging": {
+    "length": 1.9333332777023315,
+    "blend_in": 0.3,
+    "blend_out": 0.4
+  },
+  "AM_Market_Waving": {
+    "length": 0.5333333611488342,
+    "blend_in": 0.09600000500679015,
+    "blend_out": 0.13333334028720856
+  },
+  "AM_Market_Acknowledging": {
+    "length": 1.9333332777023315,
+    "blend_in": 0.3,
+    "blend_out": 0.4
+  },
+  "AM_Innkeeper_Waving": {
+    "length": 0.5333333611488342,
+    "blend_in": 0.09600000500679015,
+    "blend_out": 0.13333334028720856
+  },
+  "AM_Innkeeper_Acknowledging": {
+    "length": 1.9333332777023315,
+    "blend_in": 0.3,
+    "blend_out": 0.4
+  }
+}

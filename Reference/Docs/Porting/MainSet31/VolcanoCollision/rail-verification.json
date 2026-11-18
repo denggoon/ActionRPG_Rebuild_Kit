@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "bridge": "volcano_wide_stone_bridge",
+      "side": -1,
+      "passed": true,
+      "hit": "volcano_wide_stone_bridge_remesh_40k_Import0009",
+      "distance": 266.0177307128906,
+      "normal": [
+        -0.9304835581020643,
+        -0.3662628754743602,
+        -0.007193927019658252
+      ]
+    },
+    {
+      "bridge": "volcano_wide_stone_bridge",
+      "side": 1,
+      "passed": true,
+      "hit": "volcano_wide_stone_bridge_remesh_40k_Import0009",
+      "distance": 405.5810852050781,
+      "normal": [
+        0.8907680205764659,
+        0.4542027126417135,
+        -0.015235740891179836
+      ]
+    },
+    {
+      "bridge": "volcano_stone_arch_bridge",
+      "side": -1,
+      "passed": true,
+      "hit": "volcano_stone_arch_bridge_remesh_45k_Import0007",
+      "distance": 234.34446716308594,
+      "normal": [
+        0.060344288249474506,
+        -0.9955707458940043,
+        0.07209498534940804
+      ]
+    },
+    {
+      "bridge": "volcano_stone_arch_bridge",
+      "side": 1,
+      "passed": true,
+      "hit": "volcano_stone_arch_bridge_remesh_45k_Import0007",
+      "distance": 394.626220703125,
+      "normal": [
+        0.028780896562725686,
+        0.9970704504629287,
+        -0.0708689421683062
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "date": "2026-10-29T10:06:51",
+  "executable_sha256": "0D00CBEEA6F09A43B9EF83ED5AA617977C01598BA907CD476CA131BD8FEC1436",
+  "checks": 74,
+  "captures": 5,
+  "frame_rate_limit": 30
+}

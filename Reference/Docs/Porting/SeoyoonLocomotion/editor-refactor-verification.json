@@ -1,0 +1,41 @@
+{
+  "motions": {
+    "Idle": {
+      "position_error_cm": 0.0,
+      "rotation_error_deg": 1.4589290462454057e-05,
+      "scale_error": 0.0,
+      "passed": true
+    },
+    "Walk": {
+      "position_error_cm": 0.0,
+      "rotation_error_deg": 2.3905662095044672e-05,
+      "scale_error": 0.0,
+      "passed": true
+    },
+    "Run": {
+      "position_error_cm": 0.0,
+      "rotation_error_deg": 3.848616141051972e-05,
+      "scale_error": 0.0,
+      "passed": true
+    },
+    "JumpStart": {
+      "position_error_cm": 0.0,
+      "rotation_error_deg": 3.432127581367766e-05,
+      "scale_error": 0.0,
+      "passed": true
+    },
+    "Fall": {
+      "position_error_cm": 0.0,
+      "rotation_error_deg": 2.3225154141253203e-05,
+      "scale_error": 0.0,
+      "passed": true
+    },
+    "Landing": {
+      "position_error_cm": 0.0,
+      "rotation_error_deg": 2.2717439178655034e-05,
+      "scale_error": 0.0,
+      "passed": true
+    }
+  },
+  "passed": true
+}

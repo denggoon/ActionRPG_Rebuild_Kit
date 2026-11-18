@@ -1,0 +1,24 @@
+{
+  "glow": "/Game/Combat/Effects/Materials/M_CombatGlow.M_CombatGlow",
+  "dust": "/Game/Combat/Effects/Materials/M_CombatDust.M_CombatDust",
+  "impact": "/Game/Combat/Effects/Materials/M_CombatImpact.M_CombatImpact",
+  "ground_windows": [
+    [
+      0.22,
+      0.79
+    ],
+    [
+      0.27,
+      0.85
+    ],
+    [
+      0.26,
+      0.58
+    ]
+  ],
+  "trail_lifetime_seconds": 0.1,
+  "impact_lifetime_seconds": 0.65,
+  "air_impact_trigger": "실제 착지",
+  "maximum_trail_samples": 24,
+  "maximum_concurrent_impacts": 4
+}

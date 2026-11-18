@@ -1,0 +1,146 @@
+{
+  "completed": "원본 리소스 임포트만 완료",
+  "playable_integration": false,
+  "rigging": false,
+  "unit_policy": "FBX의 미터 단위를 언리얼 cm로 변환. 게임 내 목표 키 보정은 아직 미적용.",
+  "player_blueprint_unchanged": true,
+  "player_sha256": "c6e0a5fddc4454f376f358c7f777c26b805b8bb891fa4dd19db949f5bce09ccc",
+  "models": [
+    {
+      "name": "SM_With_3_5",
+      "asset": "/Game/Characters/With/Meshes/SM_With_3_5.SM_With_3_5",
+      "type": "StaticMesh",
+      "dimensions_cm": [
+        135.75409698486328,
+        98.60031127929688,
+        330.6627502441406
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "source_slot": "M_lo",
+          "material": "/Game/Characters/With/Materials/M_With_Lo.M_With_Lo"
+        },
+        {
+          "index": 1,
+          "source_slot": "M_up",
+          "material": "/Game/Characters/With/Materials/M_With_Up.M_With_Up"
+        },
+        {
+          "index": 2,
+          "source_slot": "M_hair",
+          "material": "/Game/Characters/With/Materials/M_With_Hair.M_With_Hair"
+        },
+        {
+          "index": 3,
+          "source_slot": "M_face",
+          "material": "/Game/Characters/With/Materials/M_With_Face.M_With_Face"
+        }
+      ]
+    },
+    {
+      "name": "SM_With_4_0",
+      "asset": "/Game/Characters/With/Meshes/SM_With_4_0.SM_With_4_0",
+      "type": "StaticMesh",
+      "dimensions_cm": [
+        133.28948974609375,
+        98.60032272338867,
+        370.5640563964844
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "source_slot": "M_lo",
+          "material": "/Game/Characters/With/Materials/M_With_Lo.M_With_Lo"
+        },
+        {
+          "index": 1,
+          "source_slot": "M_hair",
+          "material": "/Game/Characters/With/Materials/M_With_Hair.M_With_Hair"
+        },
+        {
+          "index": 2,
+          "source_slot": "M_face",
+          "material": "/Game/Characters/With/Materials/M_With_Face.M_With_Face"
+        },
+        {
+          "index": 3,
+          "source_slot": "M_up",
+          "material": "/Game/Characters/With/Materials/M_With_Up.M_With_Up"
+        }
+      ]
+    },
+    {
+      "name": "SM_With_4_3",
+      "asset": "/Game/Characters/With/Meshes/SM_With_4_3.SM_With_4_3",
+      "type": "StaticMesh",
+      "dimensions_cm": [
+        143.1528778076172,
+        98.6003189086914,
+        400.70684814453125
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "source_slot": "M_lo",
+          "material": "/Game/Characters/With/Materials/M_With_Lo.M_With_Lo"
+        },
+        {
+          "index": 1,
+          "source_slot": "M_up",
+          "material": "/Game/Characters/With/Materials/M_With_Up.M_With_Up"
+        },
+        {
+          "index": 2,
+          "source_slot": "M_face",
+          "material": "/Game/Characters/With/Materials/M_With_Face.M_With_Face"
+        },
+        {
+          "index": 3,
+          "source_slot": "M_hair",
+          "material": "/Game/Characters/With/Materials/M_With_Hair.M_With_Hair"
+        }
+      ]
+    },
+    {
+      "name": "SM_With_4_5",
+      "asset": "/Game/Characters/With/Meshes/SM_With_4_5.SM_With_4_5",
+      "type": "StaticMesh",
+      "dimensions_cm": [
+        143.1528778076172,
+        98.60032272338867,
+        414.9727783203125
+      ],
+      "slots": [
+        {
+          "index": 0,
+          "source_slot": "M_hair",
+          "material": "/Game/Characters/With/Materials/M_With_Hair.M_With_Hair"
+        },
+        {
+          "index": 1,
+          "source_slot": "M_face",
+          "material": "/Game/Characters/With/Materials/M_With_Face.M_With_Face"
+        },
+        {
+          "index": 2,
+          "source_slot": "M_lo",
+          "material": "/Game/Characters/With/Materials/M_With_Lo.M_With_Lo"
+        },
+        {
+          "index": 3,
+          "source_slot": "M_up",
+          "material": "/Game/Characters/With/Materials/M_With_Up.M_With_Up"
+        }
+      ]
+    }
+  ],
+  "texture_count": 16,
+  "material_count": 4,
+  "created": [
+    "/Game/Characters/With/Meshes/SM_With_3_5.SM_With_3_5",
+    "/Game/Characters/With/Meshes/SM_With_4_0.SM_With_4_0",
+    "/Game/Characters/With/Meshes/SM_With_4_3.SM_With_4_3",
+    "/Game/Characters/With/Meshes/SM_With_4_5.SM_With_4_5"
+  ]
+}

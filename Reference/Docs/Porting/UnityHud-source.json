@@ -1,0 +1,9968 @@
+[
+  {
+    "name": "GoldenOathHUD",
+    "path": "GoldenOathHUD",
+    "parent": -1,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "anchorMin": [
+      0.0,
+      0.0
+    ],
+    "anchorMax": [
+      1.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "name": "SafeArea",
+    "path": "GoldenOathHUD/SafeArea",
+    "parent": 0,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "anchorMin": [
+      0.0,
+      0.0
+    ],
+    "anchorMax": [
+      1.0,
+      1.0
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "name": "PlayerPanel",
+    "path": "GoldenOathHUD/SafeArea/PlayerPanel",
+    "parent": 1,
+    "position": [
+      36.0,
+      -36.0
+    ],
+    "size": [
+      360.0,
+      216.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "panel_rounded",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": true,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Portrait",
+    "path": "GoldenOathHUD/SafeArea/PlayerPanel/Portrait",
+    "parent": 2,
+    "position": [
+      12.0,
+      -14.0
+    ],
+    "size": [
+      80.0,
+      80.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "portrait_wizard",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "PortraitFrame",
+    "path": "GoldenOathHUD/SafeArea/PlayerPanel/PortraitFrame",
+    "parent": 2,
+    "position": [
+      12.0,
+      -14.0
+    ],
+    "size": [
+      80.0,
+      80.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "circle_frame",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Name",
+    "path": "GoldenOathHUD/SafeArea/PlayerPanel/Name",
+    "parent": 2,
+    "position": [
+      110.0,
+      -14.0
+    ],
+    "size": [
+      210.0,
+      26.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "카일라틴",
+      "color": [
+        0.90588236,
+        0.8745098,
+        0.8,
+        1.0
+      ],
+      "fontSize": 23,
+      "alignment": 3
+    }
+  },
+  {
+    "name": "TitleBackground",
+    "path": "GoldenOathHUD/SafeArea/PlayerPanel/TitleBackground",
+    "parent": 2,
+    "position": [
+      110.0,
+      -45.0
+    ],
+    "size": [
+      120.0,
+      21.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "rounded_white",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        0.8901961,
+        0.7411765,
+        0.3764706,
+        1.0
+      ],
+      "raycast": false,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Title",
+    "path": "GoldenOathHUD/SafeArea/PlayerPanel/TitleBackground/Title",
+    "parent": 6,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      120.0,
+      21.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "여명의 기사단",
+      "color": [
+        0.050980393,
+        0.09019608,
+        0.14901961,
+        1.0
+      ],
+      "fontSize": 14,
+      "alignment": 4
+    }
+  },
+  {
+    "name": "LevelBadge",
+    "path": "GoldenOathHUD/SafeArea/PlayerPanel/LevelBadge",
+    "parent": 2,
+    "position": [
+      65.0,
+      -82.0
+    ],
+    "size": [
+      40.0,
+      25.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "rounded_white",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        0.8901961,
+        0.7411765,
+        0.3764706,
+        1.0
+      ],
+      "raycast": false,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Level",
+    "path": "GoldenOathHUD/SafeArea/PlayerPanel/LevelBadge/Level",
+    "parent": 8,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      40.0,
+      25.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "87",
+      "color": [
+        0.050980393,
+        0.09019608,
+        0.14901961,
+        1.0
+      ],
+      "fontSize": 17,
+      "alignment": 4
+    }
+  },
+  {
+    "name": "HealthIcon",
+    "path": "GoldenOathHUD/SafeArea/PlayerPanel/HealthIcon",
+    "parent": 2,
+    "position": [
+      109.0,
+      -70.0
+    ],
+    "size": [
+      18.0,
+      18.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "heart",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.78431374,
+        0.2509804,
+        0.21960784,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Health",
+    "path": "GoldenOathHUD/SafeArea/PlayerPanel/Health",
+    "parent": 2,
+    "position": [
+      130.0,
+      -70.0
+    ],
+    "size": [
+      210.0,
+      15.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "slider": 0.82
+  },
+  {
+    "name": "Background",
+    "path": "GoldenOathHUD/SafeArea/PlayerPanel/Health/Background",
+    "parent": 11,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      210.0,
+      15.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "bar_white",
+      "border": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "color": [
+        0.011764706,
+        0.02745098,
+        0.047058824,
+        1.0
+      ],
+      "raycast": false,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "FillArea",
+    "path": "GoldenOathHUD/SafeArea/PlayerPanel/Health/FillArea",
+    "parent": 11,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "anchorMin": [
+      0.0,
+      0.0
+    ],
+    "anchorMax": [
+      1.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "name": "Fill",
+    "path": "GoldenOathHUD/SafeArea/PlayerPanel/Health/FillArea/Fill",
+    "parent": 13,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "anchorMin": [
+      0.0,
+      0.0
+    ],
+    "anchorMax": [
+      0.0,
+      0.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "bar_white",
+      "border": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "color": [
+        0.78431374,
+        0.2509804,
+        0.21960784,
+        1.0
+      ],
+      "raycast": false,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "HealthValue",
+    "path": "GoldenOathHUD/SafeArea/PlayerPanel/HealthValue",
+    "parent": 2,
+    "position": [
+      134.0,
+      -68.0
+    ],
+    "size": [
+      204.0,
+      20.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "18,240 / 22,000",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fontSize": 12,
+      "alignment": 3
+    }
+  },
+  {
+    "name": "ManaIcon",
+    "path": "GoldenOathHUD/SafeArea/PlayerPanel/ManaIcon",
+    "parent": 2,
+    "position": [
+      109.0,
+      -91.0
+    ],
+    "size": [
+      18.0,
+      18.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "drop",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.3254902,
+        0.78039217,
+        0.92156863,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "ManaPreview",
+    "path": "GoldenOathHUD/SafeArea/PlayerPanel/ManaPreview",
+    "parent": 2,
+    "position": [
+      130.0,
+      -92.0
+    ],
+    "size": [
+      210.0,
+      13.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "slider": 0.56
+  },
+  {
+    "name": "Background",
+    "path": "GoldenOathHUD/SafeArea/PlayerPanel/ManaPreview/Background",
+    "parent": 17,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      210.0,
+      13.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "bar_white",
+      "border": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "color": [
+        0.011764706,
+        0.02745098,
+        0.047058824,
+        1.0
+      ],
+      "raycast": false,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "FillArea",
+    "path": "GoldenOathHUD/SafeArea/PlayerPanel/ManaPreview/FillArea",
+    "parent": 17,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "anchorMin": [
+      0.0,
+      0.0
+    ],
+    "anchorMax": [
+      1.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "name": "Fill",
+    "path": "GoldenOathHUD/SafeArea/PlayerPanel/ManaPreview/FillArea/Fill",
+    "parent": 19,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "anchorMin": [
+      0.0,
+      0.0
+    ],
+    "anchorMax": [
+      0.0,
+      0.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "bar_white",
+      "border": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "color": [
+        0.3137255,
+        0.5529412,
+        0.78431374,
+        1.0
+      ],
+      "raycast": false,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "ManaValuePreview",
+    "path": "GoldenOathHUD/SafeArea/PlayerPanel/ManaValuePreview",
+    "parent": 2,
+    "position": [
+      134.0,
+      -89.0
+    ],
+    "size": [
+      200.0,
+      20.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "3,120 / 5,600",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fontSize": 12,
+      "alignment": 3
+    }
+  },
+  {
+    "name": "ExperiencePreview",
+    "path": "GoldenOathHUD/SafeArea/PlayerPanel/ExperiencePreview",
+    "parent": 2,
+    "position": [
+      14.0,
+      -124.0
+    ],
+    "size": [
+      326.0,
+      9.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "slider": 0.63
+  },
+  {
+    "name": "Background",
+    "path": "GoldenOathHUD/SafeArea/PlayerPanel/ExperiencePreview/Background",
+    "parent": 22,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      326.0,
+      9.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "bar_white",
+      "border": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "color": [
+        0.011764706,
+        0.02745098,
+        0.047058824,
+        1.0
+      ],
+      "raycast": false,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "FillArea",
+    "path": "GoldenOathHUD/SafeArea/PlayerPanel/ExperiencePreview/FillArea",
+    "parent": 22,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "anchorMin": [
+      0.0,
+      0.0
+    ],
+    "anchorMax": [
+      1.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "name": "Fill",
+    "path": "GoldenOathHUD/SafeArea/PlayerPanel/ExperiencePreview/FillArea/Fill",
+    "parent": 24,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "anchorMin": [
+      0.0,
+      0.0
+    ],
+    "anchorMax": [
+      0.0,
+      0.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "bar_white",
+      "border": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "color": [
+        0.8901961,
+        0.7411765,
+        0.3764706,
+        1.0
+      ],
+      "raycast": false,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "ExperienceValuePreview",
+    "path": "GoldenOathHUD/SafeArea/PlayerPanel/ExperienceValuePreview",
+    "parent": 2,
+    "position": [
+      259.0,
+      -107.0
+    ],
+    "size": [
+      80.0,
+      16.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "EXP 63%",
+      "color": [
+        0.654902,
+        0.6039216,
+        0.48235294,
+        1.0
+      ],
+      "fontSize": 11,
+      "alignment": 5
+    }
+  },
+  {
+    "name": "AttackStatIcon",
+    "path": "GoldenOathHUD/SafeArea/PlayerPanel/AttackStatIcon",
+    "parent": 2,
+    "position": [
+      14.0,
+      -143.0
+    ],
+    "size": [
+      20.0,
+      20.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "attack_swords",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "AttackStatPreview",
+    "path": "GoldenOathHUD/SafeArea/PlayerPanel/AttackStatPreview",
+    "parent": 2,
+    "position": [
+      37.0,
+      -141.0
+    ],
+    "size": [
+      68.0,
+      24.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "1,284",
+      "color": [
+        0.90588236,
+        0.8745098,
+        0.8,
+        1.0
+      ],
+      "fontSize": 14,
+      "alignment": 3
+    }
+  },
+  {
+    "name": "DefenseStatIcon",
+    "path": "GoldenOathHUD/SafeArea/PlayerPanel/DefenseStatIcon",
+    "parent": 2,
+    "position": [
+      116.0,
+      -143.0
+    ],
+    "size": [
+      20.0,
+      20.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "shield",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.60784316,
+        0.78039217,
+        0.827451,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "DefenseStatPreview",
+    "path": "GoldenOathHUD/SafeArea/PlayerPanel/DefenseStatPreview",
+    "parent": 2,
+    "position": [
+      140.0,
+      -141.0
+    ],
+    "size": [
+      64.0,
+      24.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "742",
+      "color": [
+        0.90588236,
+        0.8745098,
+        0.8,
+        1.0
+      ],
+      "fontSize": 14,
+      "alignment": 3
+    }
+  },
+  {
+    "name": "Buff0",
+    "path": "GoldenOathHUD/SafeArea/PlayerPanel/Buff0",
+    "parent": 2,
+    "position": [
+      14.0,
+      -171.0
+    ],
+    "size": [
+      23.0,
+      23.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "status_buff",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Buff1",
+    "path": "GoldenOathHUD/SafeArea/PlayerPanel/Buff1",
+    "parent": 2,
+    "position": [
+      41.0,
+      -171.0
+    ],
+    "size": [
+      23.0,
+      23.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "status_buff",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Buff2",
+    "path": "GoldenOathHUD/SafeArea/PlayerPanel/Buff2",
+    "parent": 2,
+    "position": [
+      68.0,
+      -171.0
+    ],
+    "size": [
+      23.0,
+      23.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "status_buff",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Buff3",
+    "path": "GoldenOathHUD/SafeArea/PlayerPanel/Buff3",
+    "parent": 2,
+    "position": [
+      95.0,
+      -171.0
+    ],
+    "size": [
+      23.0,
+      23.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "status_buff",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Buff4",
+    "path": "GoldenOathHUD/SafeArea/PlayerPanel/Buff4",
+    "parent": 2,
+    "position": [
+      122.0,
+      -171.0
+    ],
+    "size": [
+      23.0,
+      23.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "status_buff",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "SampleNote",
+    "path": "GoldenOathHUD/SafeArea/PlayerPanel/SampleNote",
+    "parent": 2,
+    "position": [
+      155.0,
+      -174.0
+    ],
+    "size": [
+      188.0,
+      22.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "HP·골드 실시간 / 그 외 예시",
+      "color": [
+        0.654902,
+        0.6039216,
+        0.48235294,
+        1.0
+      ],
+      "fontSize": 11,
+      "alignment": 5
+    }
+  },
+  {
+    "name": "CurrencyBar",
+    "path": "GoldenOathHUD/SafeArea/CurrencyBar",
+    "parent": 1,
+    "position": [
+      -280.0,
+      -36.0
+    ],
+    "size": [
+      560.0,
+      64.0
+    ],
+    "anchorMin": [
+      0.5,
+      1.0
+    ],
+    "anchorMax": [
+      0.5,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "panel_rounded",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": true,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Icon0",
+    "path": "GoldenOathHUD/SafeArea/CurrencyBar/Icon0",
+    "parent": 37,
+    "position": [
+      16.0,
+      -15.0
+    ],
+    "size": [
+      34.0,
+      34.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "currency_coin",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Value0",
+    "path": "GoldenOathHUD/SafeArea/CurrencyBar/Value0",
+    "parent": 37,
+    "position": [
+      58.0,
+      -15.0
+    ],
+    "size": [
+      110.0,
+      34.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "0",
+      "color": [
+        0.90588236,
+        0.8745098,
+        0.8,
+        1.0
+      ],
+      "fontSize": 23,
+      "alignment": 3
+    }
+  },
+  {
+    "name": "Icon1",
+    "path": "GoldenOathHUD/SafeArea/CurrencyBar/Icon1",
+    "parent": 37,
+    "position": [
+      200.0,
+      -15.0
+    ],
+    "size": [
+      34.0,
+      34.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "currency_butterfly",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Value1",
+    "path": "GoldenOathHUD/SafeArea/CurrencyBar/Value1",
+    "parent": 37,
+    "position": [
+      242.0,
+      -15.0
+    ],
+    "size": [
+      110.0,
+      34.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "1,204",
+      "color": [
+        0.90588236,
+        0.8745098,
+        0.8,
+        1.0
+      ],
+      "fontSize": 23,
+      "alignment": 3
+    }
+  },
+  {
+    "name": "Icon2",
+    "path": "GoldenOathHUD/SafeArea/CurrencyBar/Icon2",
+    "parent": 37,
+    "position": [
+      384.0,
+      -15.0
+    ],
+    "size": [
+      34.0,
+      34.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "currency_medal",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Value2",
+    "path": "GoldenOathHUD/SafeArea/CurrencyBar/Value2",
+    "parent": 37,
+    "position": [
+      426.0,
+      -15.0
+    ],
+    "size": [
+      110.0,
+      34.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "8,930",
+      "color": [
+        0.90588236,
+        0.8745098,
+        0.8,
+        1.0
+      ],
+      "fontSize": 23,
+      "alignment": 3
+    }
+  },
+  {
+    "name": "BossPreview",
+    "path": "GoldenOathHUD/SafeArea/BossPreview",
+    "parent": 1,
+    "position": [
+      -250.0,
+      -118.0
+    ],
+    "size": [
+      500.0,
+      80.0
+    ],
+    "anchorMin": [
+      0.5,
+      1.0
+    ],
+    "anchorMax": [
+      0.5,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": false,
+    "image": {
+      "name": "panel_rounded",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": true,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "BossIcon",
+    "path": "GoldenOathHUD/SafeArea/BossPreview/BossIcon",
+    "parent": 44,
+    "position": [
+      12.0,
+      -10.0
+    ],
+    "size": [
+      46.0,
+      46.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "boss_dragon",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "BossName",
+    "path": "GoldenOathHUD/SafeArea/BossPreview/BossName",
+    "parent": 44,
+    "position": [
+      70.0,
+      -9.0
+    ],
+    "size": [
+      390.0,
+      26.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "심연의 파수꾼",
+      "color": [
+        0.90588236,
+        0.8745098,
+        0.8,
+        1.0
+      ],
+      "fontSize": 24,
+      "alignment": 3
+    }
+  },
+  {
+    "name": "BossHealth",
+    "path": "GoldenOathHUD/SafeArea/BossPreview/BossHealth",
+    "parent": 44,
+    "position": [
+      70.0,
+      -47.0
+    ],
+    "size": [
+      406.0,
+      17.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "slider": 0.72
+  },
+  {
+    "name": "Background",
+    "path": "GoldenOathHUD/SafeArea/BossPreview/BossHealth/Background",
+    "parent": 47,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      406.0,
+      17.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "bar_white",
+      "border": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "color": [
+        0.011764706,
+        0.02745098,
+        0.047058824,
+        1.0
+      ],
+      "raycast": false,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "FillArea",
+    "path": "GoldenOathHUD/SafeArea/BossPreview/BossHealth/FillArea",
+    "parent": 47,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "anchorMin": [
+      0.0,
+      0.0
+    ],
+    "anchorMax": [
+      1.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "name": "Fill",
+    "path": "GoldenOathHUD/SafeArea/BossPreview/BossHealth/FillArea/Fill",
+    "parent": 49,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "anchorMin": [
+      0.0,
+      0.0
+    ],
+    "anchorMax": [
+      0.72,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "bar_white",
+      "border": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "color": [
+        0.78431374,
+        0.2509804,
+        0.21960784,
+        1.0
+      ],
+      "raycast": false,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "TopMenu",
+    "path": "GoldenOathHUD/SafeArea/TopMenu",
+    "parent": 1,
+    "position": [
+      -352.0,
+      -36.0
+    ],
+    "size": [
+      316.0,
+      68.0
+    ],
+    "anchorMin": [
+      1.0,
+      1.0
+    ],
+    "anchorMax": [
+      1.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "name": "Menu_0",
+    "path": "GoldenOathHUD/SafeArea/TopMenu/Menu_0",
+    "parent": 51,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      68.0,
+      68.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "panel_rounded",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": true,
+      "type": 1,
+      "fill": 1.0
+    },
+    "action": {
+      "method": "ShowPreview",
+      "string": "이벤트",
+      "integer": 0
+    }
+  },
+  {
+    "name": "Icon",
+    "path": "GoldenOathHUD/SafeArea/TopMenu/Menu_0/Icon",
+    "parent": 52,
+    "position": [
+      8.0,
+      -8.0
+    ],
+    "size": [
+      52.0,
+      52.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "menu_event",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "NotificationBadge",
+    "path": "GoldenOathHUD/SafeArea/TopMenu/Menu_0/NotificationBadge",
+    "parent": 52,
+    "position": [
+      48.0,
+      7.0
+    ],
+    "size": [
+      27.0,
+      27.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "circle_white",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.9411765,
+        0.26666668,
+        0.24313726,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Count",
+    "path": "GoldenOathHUD/SafeArea/TopMenu/Menu_0/NotificationBadge/Count",
+    "parent": 54,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      27.0,
+      27.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "3",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fontSize": 16,
+      "alignment": 4
+    }
+  },
+  {
+    "name": "Menu_1",
+    "path": "GoldenOathHUD/SafeArea/TopMenu/Menu_1",
+    "parent": 51,
+    "position": [
+      80.0,
+      -0.0
+    ],
+    "size": [
+      68.0,
+      68.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "panel_rounded",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": true,
+      "type": 1,
+      "fill": 1.0
+    },
+    "action": {
+      "method": "ShowPreview",
+      "string": "우편",
+      "integer": 0
+    }
+  },
+  {
+    "name": "Icon",
+    "path": "GoldenOathHUD/SafeArea/TopMenu/Menu_1/Icon",
+    "parent": 56,
+    "position": [
+      8.0,
+      -8.0
+    ],
+    "size": [
+      52.0,
+      52.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "menu_mail",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "NotificationBadge",
+    "path": "GoldenOathHUD/SafeArea/TopMenu/Menu_1/NotificationBadge",
+    "parent": 56,
+    "position": [
+      48.0,
+      7.0
+    ],
+    "size": [
+      27.0,
+      27.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "circle_white",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.9411765,
+        0.26666668,
+        0.24313726,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Count",
+    "path": "GoldenOathHUD/SafeArea/TopMenu/Menu_1/NotificationBadge/Count",
+    "parent": 58,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      27.0,
+      27.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "3",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fontSize": 16,
+      "alignment": 4
+    }
+  },
+  {
+    "name": "Menu_2",
+    "path": "GoldenOathHUD/SafeArea/TopMenu/Menu_2",
+    "parent": 51,
+    "position": [
+      160.0,
+      -0.0
+    ],
+    "size": [
+      68.0,
+      68.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "panel_rounded",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": true,
+      "type": 1,
+      "fill": 1.0
+    },
+    "action": {
+      "method": "ShowPreview",
+      "string": "상점",
+      "integer": 0
+    }
+  },
+  {
+    "name": "Icon",
+    "path": "GoldenOathHUD/SafeArea/TopMenu/Menu_2/Icon",
+    "parent": 60,
+    "position": [
+      8.0,
+      -8.0
+    ],
+    "size": [
+      52.0,
+      52.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "menu_shop",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Menu_3",
+    "path": "GoldenOathHUD/SafeArea/TopMenu/Menu_3",
+    "parent": 51,
+    "position": [
+      240.0,
+      -0.0
+    ],
+    "size": [
+      68.0,
+      68.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "panel_rounded",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": true,
+      "type": 1,
+      "fill": 1.0
+    },
+    "action": {
+      "method": "TogglePause",
+      "string": "",
+      "integer": 0
+    }
+  },
+  {
+    "name": "Icon",
+    "path": "GoldenOathHUD/SafeArea/TopMenu/Menu_3/Icon",
+    "parent": 62,
+    "position": [
+      8.0,
+      -8.0
+    ],
+    "size": [
+      52.0,
+      52.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "menu_hamburger",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "QuestPanel",
+    "path": "GoldenOathHUD/SafeArea/QuestPanel",
+    "parent": 1,
+    "position": [
+      -436.0,
+      -130.0
+    ],
+    "size": [
+      400.0,
+      236.0
+    ],
+    "anchorMin": [
+      1.0,
+      1.0
+    ],
+    "anchorMax": [
+      1.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "panel_rounded",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": true,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Header",
+    "path": "GoldenOathHUD/SafeArea/QuestPanel/Header",
+    "parent": 64,
+    "position": [
+      16.0,
+      -12.0
+    ],
+    "size": [
+      366.0,
+      35.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "rounded_white",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        0.02,
+        0.04,
+        0.07,
+        0.2
+      ],
+      "raycast": true,
+      "type": 1,
+      "fill": 1.0
+    },
+    "action": {
+      "method": "ToggleQuests",
+      "string": "",
+      "integer": 0
+    }
+  },
+  {
+    "name": "Label",
+    "path": "GoldenOathHUD/SafeArea/QuestPanel/Header/Label",
+    "parent": 65,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      366.0,
+      35.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "퀘스트   ▾",
+      "color": [
+        0.8901961,
+        0.7411765,
+        0.3764706,
+        1.0
+      ],
+      "fontSize": 20,
+      "alignment": 4
+    }
+  },
+  {
+    "name": "Rows",
+    "path": "GoldenOathHUD/SafeArea/QuestPanel/Rows",
+    "parent": 64,
+    "position": [
+      16.0,
+      -58.0
+    ],
+    "size": [
+      368.0,
+      162.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "name": "Quest_0",
+    "path": "GoldenOathHUD/SafeArea/QuestPanel/Rows/Quest_0",
+    "parent": 67,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      368.0,
+      34.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "panel_rounded",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": true,
+      "type": 1,
+      "fill": 1.0
+    },
+    "action": {
+      "method": "ShowPreview",
+      "string": "퀘스트 · 달빛 늑대 무리 처치 (4/8)",
+      "integer": 0
+    }
+  },
+  {
+    "name": "Icon",
+    "path": "GoldenOathHUD/SafeArea/QuestPanel/Rows/Quest_0/Icon",
+    "parent": 68,
+    "position": [
+      5.0,
+      -5.0
+    ],
+    "size": [
+      24.0,
+      24.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "quest_runner",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Description",
+    "path": "GoldenOathHUD/SafeArea/QuestPanel/Rows/Quest_0/Description",
+    "parent": 68,
+    "position": [
+      39.0,
+      -0.0
+    ],
+    "size": [
+      287.0,
+      34.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "달빛 늑대 무리 처치 (4/8)",
+      "color": [
+        0.90588236,
+        0.8745098,
+        0.8,
+        1.0
+      ],
+      "fontSize": 18,
+      "alignment": 3
+    }
+  },
+  {
+    "name": "Arrow",
+    "path": "GoldenOathHUD/SafeArea/QuestPanel/Rows/Quest_0/Arrow",
+    "parent": 68,
+    "position": [
+      335.0,
+      -5.0
+    ],
+    "size": [
+      24.0,
+      24.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "chevron_right",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Quest_1",
+    "path": "GoldenOathHUD/SafeArea/QuestPanel/Rows/Quest_1",
+    "parent": 67,
+    "position": [
+      0.0,
+      -44.0
+    ],
+    "size": [
+      368.0,
+      34.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "panel_rounded",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": true,
+      "type": 1,
+      "fill": 1.0
+    },
+    "action": {
+      "method": "ShowPreview",
+      "string": "퀘스트 · 고대 유적 열쇠 조각 수집",
+      "integer": 0
+    }
+  },
+  {
+    "name": "Icon",
+    "path": "GoldenOathHUD/SafeArea/QuestPanel/Rows/Quest_1/Icon",
+    "parent": 72,
+    "position": [
+      5.0,
+      -5.0
+    ],
+    "size": [
+      24.0,
+      24.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "quest_runner",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Description",
+    "path": "GoldenOathHUD/SafeArea/QuestPanel/Rows/Quest_1/Description",
+    "parent": 72,
+    "position": [
+      39.0,
+      -0.0
+    ],
+    "size": [
+      287.0,
+      34.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "고대 유적 열쇠 조각 수집",
+      "color": [
+        0.90588236,
+        0.8745098,
+        0.8,
+        1.0
+      ],
+      "fontSize": 18,
+      "alignment": 3
+    }
+  },
+  {
+    "name": "Arrow",
+    "path": "GoldenOathHUD/SafeArea/QuestPanel/Rows/Quest_1/Arrow",
+    "parent": 72,
+    "position": [
+      335.0,
+      -5.0
+    ],
+    "size": [
+      24.0,
+      24.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "chevron_right",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Quest_2",
+    "path": "GoldenOathHUD/SafeArea/QuestPanel/Rows/Quest_2",
+    "parent": 67,
+    "position": [
+      0.0,
+      -88.0
+    ],
+    "size": [
+      368.0,
+      34.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "panel_rounded",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": true,
+      "type": 1,
+      "fill": 1.0
+    },
+    "action": {
+      "method": "ShowPreview",
+      "string": "퀘스트 · 여관 주인에게 소식 전하기",
+      "integer": 0
+    }
+  },
+  {
+    "name": "Icon",
+    "path": "GoldenOathHUD/SafeArea/QuestPanel/Rows/Quest_2/Icon",
+    "parent": 76,
+    "position": [
+      5.0,
+      -5.0
+    ],
+    "size": [
+      24.0,
+      24.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "quest_runner",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Description",
+    "path": "GoldenOathHUD/SafeArea/QuestPanel/Rows/Quest_2/Description",
+    "parent": 76,
+    "position": [
+      39.0,
+      -0.0
+    ],
+    "size": [
+      287.0,
+      34.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "여관 주인에게 소식 전하기",
+      "color": [
+        0.90588236,
+        0.8745098,
+        0.8,
+        1.0
+      ],
+      "fontSize": 18,
+      "alignment": 3
+    }
+  },
+  {
+    "name": "Arrow",
+    "path": "GoldenOathHUD/SafeArea/QuestPanel/Rows/Quest_2/Arrow",
+    "parent": 76,
+    "position": [
+      335.0,
+      -5.0
+    ],
+    "size": [
+      24.0,
+      24.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "chevron_right",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "QuestHint",
+    "path": "GoldenOathHUD/SafeArea/QuestPanel/Rows/QuestHint",
+    "parent": 67,
+    "position": [
+      0.0,
+      -135.0
+    ],
+    "size": [
+      366.0,
+      24.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "탭하여 상세 보기 · 예시",
+      "color": [
+        0.654902,
+        0.6039216,
+        0.48235294,
+        1.0
+      ],
+      "fontSize": 14,
+      "alignment": 5
+    }
+  },
+  {
+    "name": "PartyPanel",
+    "path": "GoldenOathHUD/SafeArea/PartyPanel",
+    "parent": 1,
+    "position": [
+      -436.0,
+      -386.0
+    ],
+    "size": [
+      400.0,
+      206.0
+    ],
+    "anchorMin": [
+      1.0,
+      1.0
+    ],
+    "anchorMax": [
+      1.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "panel_rounded",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": true,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "PartyIcon",
+    "path": "GoldenOathHUD/SafeArea/PartyPanel/PartyIcon",
+    "parent": 81,
+    "position": [
+      14.0,
+      -12.0
+    ],
+    "size": [
+      33.0,
+      33.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "party_members",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Header",
+    "path": "GoldenOathHUD/SafeArea/PartyPanel/Header",
+    "parent": 81,
+    "position": [
+      52.0,
+      -10.0
+    ],
+    "size": [
+      330.0,
+      35.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "rounded_white",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        0.02,
+        0.04,
+        0.07,
+        0.2
+      ],
+      "raycast": true,
+      "type": 1,
+      "fill": 1.0
+    },
+    "action": {
+      "method": "ToggleParty",
+      "string": "",
+      "integer": 0
+    }
+  },
+  {
+    "name": "Label",
+    "path": "GoldenOathHUD/SafeArea/PartyPanel/Header/Label",
+    "parent": 83,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      330.0,
+      35.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "파티 (4/4)   ▾",
+      "color": [
+        0.8901961,
+        0.7411765,
+        0.3764706,
+        1.0
+      ],
+      "fontSize": 20,
+      "alignment": 4
+    }
+  },
+  {
+    "name": "Members",
+    "path": "GoldenOathHUD/SafeArea/PartyPanel/Members",
+    "parent": 81,
+    "position": [
+      16.0,
+      -58.0
+    ],
+    "size": [
+      368.0,
+      134.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "name": "Name0",
+    "path": "GoldenOathHUD/SafeArea/PartyPanel/Members/Name0",
+    "parent": 85,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      96.0,
+      30.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "레이시스",
+      "color": [
+        0.90588236,
+        0.8745098,
+        0.8,
+        1.0
+      ],
+      "fontSize": 19,
+      "alignment": 3
+    }
+  },
+  {
+    "name": "HP0",
+    "path": "GoldenOathHUD/SafeArea/PartyPanel/Members/HP0",
+    "parent": 85,
+    "position": [
+      104.0,
+      -2.0
+    ],
+    "size": [
+      259.0,
+      13.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "slider": 0.7
+  },
+  {
+    "name": "Background",
+    "path": "GoldenOathHUD/SafeArea/PartyPanel/Members/HP0/Background",
+    "parent": 87,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      259.0,
+      13.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "bar_white",
+      "border": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "color": [
+        0.011764706,
+        0.02745098,
+        0.047058824,
+        1.0
+      ],
+      "raycast": false,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "FillArea",
+    "path": "GoldenOathHUD/SafeArea/PartyPanel/Members/HP0/FillArea",
+    "parent": 87,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "anchorMin": [
+      0.0,
+      0.0
+    ],
+    "anchorMax": [
+      1.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "name": "Fill",
+    "path": "GoldenOathHUD/SafeArea/PartyPanel/Members/HP0/FillArea/Fill",
+    "parent": 89,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "anchorMin": [
+      0.0,
+      0.0
+    ],
+    "anchorMax": [
+      0.0,
+      0.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "bar_white",
+      "border": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "color": [
+        0.78431374,
+        0.2509804,
+        0.21960784,
+        1.0
+      ],
+      "raycast": false,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "MP0",
+    "path": "GoldenOathHUD/SafeArea/PartyPanel/Members/MP0",
+    "parent": 85,
+    "position": [
+      104.0,
+      -19.0
+    ],
+    "size": [
+      259.0,
+      11.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "slider": 0.4
+  },
+  {
+    "name": "Background",
+    "path": "GoldenOathHUD/SafeArea/PartyPanel/Members/MP0/Background",
+    "parent": 91,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      259.0,
+      11.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "bar_white",
+      "border": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "color": [
+        0.011764706,
+        0.02745098,
+        0.047058824,
+        1.0
+      ],
+      "raycast": false,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "FillArea",
+    "path": "GoldenOathHUD/SafeArea/PartyPanel/Members/MP0/FillArea",
+    "parent": 91,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "anchorMin": [
+      0.0,
+      0.0
+    ],
+    "anchorMax": [
+      1.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "name": "Fill",
+    "path": "GoldenOathHUD/SafeArea/PartyPanel/Members/MP0/FillArea/Fill",
+    "parent": 93,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "anchorMin": [
+      0.0,
+      0.0
+    ],
+    "anchorMax": [
+      0.0,
+      0.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "bar_white",
+      "border": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "color": [
+        0.3137255,
+        0.5529412,
+        0.78431374,
+        1.0
+      ],
+      "raycast": false,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Name1",
+    "path": "GoldenOathHUD/SafeArea/PartyPanel/Members/Name1",
+    "parent": 85,
+    "position": [
+      0.0,
+      -46.0
+    ],
+    "size": [
+      96.0,
+      30.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "우드하니",
+      "color": [
+        0.90588236,
+        0.8745098,
+        0.8,
+        1.0
+      ],
+      "fontSize": 19,
+      "alignment": 3
+    }
+  },
+  {
+    "name": "HP1",
+    "path": "GoldenOathHUD/SafeArea/PartyPanel/Members/HP1",
+    "parent": 85,
+    "position": [
+      104.0,
+      -48.0
+    ],
+    "size": [
+      259.0,
+      13.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "slider": 0.62
+  },
+  {
+    "name": "Background",
+    "path": "GoldenOathHUD/SafeArea/PartyPanel/Members/HP1/Background",
+    "parent": 96,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      259.0,
+      13.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "bar_white",
+      "border": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "color": [
+        0.011764706,
+        0.02745098,
+        0.047058824,
+        1.0
+      ],
+      "raycast": false,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "FillArea",
+    "path": "GoldenOathHUD/SafeArea/PartyPanel/Members/HP1/FillArea",
+    "parent": 96,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "anchorMin": [
+      0.0,
+      0.0
+    ],
+    "anchorMax": [
+      1.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "name": "Fill",
+    "path": "GoldenOathHUD/SafeArea/PartyPanel/Members/HP1/FillArea/Fill",
+    "parent": 98,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "anchorMin": [
+      0.0,
+      0.0
+    ],
+    "anchorMax": [
+      0.0,
+      0.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "bar_white",
+      "border": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "color": [
+        0.78431374,
+        0.2509804,
+        0.21960784,
+        1.0
+      ],
+      "raycast": false,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "MP1",
+    "path": "GoldenOathHUD/SafeArea/PartyPanel/Members/MP1",
+    "parent": 85,
+    "position": [
+      104.0,
+      -65.0
+    ],
+    "size": [
+      259.0,
+      11.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "slider": 0.46
+  },
+  {
+    "name": "Background",
+    "path": "GoldenOathHUD/SafeArea/PartyPanel/Members/MP1/Background",
+    "parent": 100,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      259.0,
+      11.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "bar_white",
+      "border": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "color": [
+        0.011764706,
+        0.02745098,
+        0.047058824,
+        1.0
+      ],
+      "raycast": false,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "FillArea",
+    "path": "GoldenOathHUD/SafeArea/PartyPanel/Members/MP1/FillArea",
+    "parent": 100,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "anchorMin": [
+      0.0,
+      0.0
+    ],
+    "anchorMax": [
+      1.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "name": "Fill",
+    "path": "GoldenOathHUD/SafeArea/PartyPanel/Members/MP1/FillArea/Fill",
+    "parent": 102,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "anchorMin": [
+      0.0,
+      0.0
+    ],
+    "anchorMax": [
+      0.0,
+      0.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "bar_white",
+      "border": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "color": [
+        0.3137255,
+        0.5529412,
+        0.78431374,
+        1.0
+      ],
+      "raycast": false,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Name2",
+    "path": "GoldenOathHUD/SafeArea/PartyPanel/Members/Name2",
+    "parent": 85,
+    "position": [
+      0.0,
+      -92.0
+    ],
+    "size": [
+      96.0,
+      30.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "실피드",
+      "color": [
+        0.90588236,
+        0.8745098,
+        0.8,
+        1.0
+      ],
+      "fontSize": 19,
+      "alignment": 3
+    }
+  },
+  {
+    "name": "HP2",
+    "path": "GoldenOathHUD/SafeArea/PartyPanel/Members/HP2",
+    "parent": 85,
+    "position": [
+      104.0,
+      -94.0
+    ],
+    "size": [
+      259.0,
+      13.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "slider": 0.53999996
+  },
+  {
+    "name": "Background",
+    "path": "GoldenOathHUD/SafeArea/PartyPanel/Members/HP2/Background",
+    "parent": 105,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      259.0,
+      13.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "bar_white",
+      "border": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "color": [
+        0.011764706,
+        0.02745098,
+        0.047058824,
+        1.0
+      ],
+      "raycast": false,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "FillArea",
+    "path": "GoldenOathHUD/SafeArea/PartyPanel/Members/HP2/FillArea",
+    "parent": 105,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "anchorMin": [
+      0.0,
+      0.0
+    ],
+    "anchorMax": [
+      1.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "name": "Fill",
+    "path": "GoldenOathHUD/SafeArea/PartyPanel/Members/HP2/FillArea/Fill",
+    "parent": 107,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "anchorMin": [
+      0.0,
+      0.0
+    ],
+    "anchorMax": [
+      0.0,
+      0.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "bar_white",
+      "border": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "color": [
+        0.78431374,
+        0.2509804,
+        0.21960784,
+        1.0
+      ],
+      "raycast": false,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "MP2",
+    "path": "GoldenOathHUD/SafeArea/PartyPanel/Members/MP2",
+    "parent": 85,
+    "position": [
+      104.0,
+      -111.0
+    ],
+    "size": [
+      259.0,
+      11.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "slider": 0.52
+  },
+  {
+    "name": "Background",
+    "path": "GoldenOathHUD/SafeArea/PartyPanel/Members/MP2/Background",
+    "parent": 109,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      259.0,
+      11.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "bar_white",
+      "border": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "color": [
+        0.011764706,
+        0.02745098,
+        0.047058824,
+        1.0
+      ],
+      "raycast": false,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "FillArea",
+    "path": "GoldenOathHUD/SafeArea/PartyPanel/Members/MP2/FillArea",
+    "parent": 109,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "anchorMin": [
+      0.0,
+      0.0
+    ],
+    "anchorMax": [
+      1.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "name": "Fill",
+    "path": "GoldenOathHUD/SafeArea/PartyPanel/Members/MP2/FillArea/Fill",
+    "parent": 111,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "anchorMin": [
+      0.0,
+      0.0
+    ],
+    "anchorMax": [
+      0.0,
+      0.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "bar_white",
+      "border": [
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "color": [
+        0.3137255,
+        0.5529412,
+        0.78431374,
+        1.0
+      ],
+      "raycast": false,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Minimap",
+    "path": "GoldenOathHUD/SafeArea/Minimap",
+    "parent": 1,
+    "position": [
+      36.0,
+      -280.0
+    ],
+    "size": [
+      260.0,
+      235.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "name": "MapMask",
+    "path": "GoldenOathHUD/SafeArea/Minimap/MapMask",
+    "parent": 113,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      218.0,
+      218.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "circle_white",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.1254902,
+        0.21568628,
+        0.16078432,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "ForestPreview",
+    "path": "GoldenOathHUD/SafeArea/Minimap/MapMask/ForestPreview",
+    "parent": 114,
+    "position": [
+      32.0,
+      -31.0
+    ],
+    "size": [
+      52.0,
+      52.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "circle_white",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.20392157,
+        0.36078432,
+        0.2509804,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "LakePreview",
+    "path": "GoldenOathHUD/SafeArea/Minimap/MapMask/LakePreview",
+    "parent": 114,
+    "position": [
+      74.0,
+      -116.0
+    ],
+    "size": [
+      60.0,
+      60.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "circle_white",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.14901961,
+        0.29803923,
+        0.3764706,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "PlayerPointer",
+    "path": "GoldenOathHUD/SafeArea/Minimap/MapMask/PlayerPointer",
+    "parent": 114,
+    "position": [
+      89.0,
+      -84.0
+    ],
+    "size": [
+      36.0,
+      36.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "minimap_player",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "North",
+    "path": "GoldenOathHUD/SafeArea/Minimap/MapMask/North",
+    "parent": 114,
+    "position": [
+      89.0,
+      -7.0
+    ],
+    "size": [
+      40.0,
+      28.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "N",
+      "color": [
+        0.90588236,
+        0.8745098,
+        0.8,
+        1.0
+      ],
+      "fontSize": 18,
+      "alignment": 4
+    }
+  },
+  {
+    "name": "Frame",
+    "path": "GoldenOathHUD/SafeArea/Minimap/Frame",
+    "parent": 113,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      218.0,
+      218.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "circle_frame",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "MapHint",
+    "path": "GoldenOathHUD/SafeArea/Minimap/MapHint",
+    "parent": 113,
+    "position": [
+      22.0,
+      -220.0
+    ],
+    "size": [
+      180.0,
+      20.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "미니맵 · 예시",
+      "color": [
+        0.654902,
+        0.6039216,
+        0.48235294,
+        1.0
+      ],
+      "fontSize": 14,
+      "alignment": 4
+    }
+  },
+  {
+    "name": "CameraPreview",
+    "path": "GoldenOathHUD/SafeArea/Minimap/CameraPreview",
+    "parent": 113,
+    "position": [
+      210.0,
+      -146.0
+    ],
+    "size": [
+      54.0,
+      54.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "circle_white",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.050980393,
+        0.09019608,
+        0.14901961,
+        1.0
+      ],
+      "raycast": true,
+      "type": 0,
+      "fill": 1.0
+    },
+    "action": {
+      "method": "ShowPreview",
+      "string": "카메라",
+      "integer": 0
+    }
+  },
+  {
+    "name": "Icon",
+    "path": "GoldenOathHUD/SafeArea/Minimap/CameraPreview/Icon",
+    "parent": 121,
+    "position": [
+      7.0,
+      -7.0
+    ],
+    "size": [
+      40.0,
+      40.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "utility_camera",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Frame",
+    "path": "GoldenOathHUD/SafeArea/Minimap/CameraPreview/Frame",
+    "parent": 121,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      54.0,
+      54.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "circle_frame",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "ChatPanel",
+    "path": "GoldenOathHUD/SafeArea/ChatPanel",
+    "parent": 1,
+    "position": [
+      36.0,
+      252.0
+    ],
+    "size": [
+      520.0,
+      216.0
+    ],
+    "anchorMin": [
+      0.0,
+      0.0
+    ],
+    "anchorMax": [
+      0.0,
+      0.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "panel_rounded",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": true,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Tab0",
+    "path": "GoldenOathHUD/SafeArea/ChatPanel/Tab0",
+    "parent": 124,
+    "position": [
+      16.0,
+      -12.0
+    ],
+    "size": [
+      88.0,
+      30.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "rounded_white",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        0.02,
+        0.04,
+        0.07,
+        0.2
+      ],
+      "raycast": true,
+      "type": 1,
+      "fill": 1.0
+    },
+    "action": {
+      "method": "SelectChatTab",
+      "string": "",
+      "integer": 0
+    }
+  },
+  {
+    "name": "Label",
+    "path": "GoldenOathHUD/SafeArea/ChatPanel/Tab0/Label",
+    "parent": 125,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      88.0,
+      30.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "전체",
+      "color": [
+        0.8901961,
+        0.7411765,
+        0.3764706,
+        1.0
+      ],
+      "fontSize": 20,
+      "alignment": 4
+    }
+  },
+  {
+    "name": "Tab1",
+    "path": "GoldenOathHUD/SafeArea/ChatPanel/Tab1",
+    "parent": 124,
+    "position": [
+      114.0,
+      -12.0
+    ],
+    "size": [
+      88.0,
+      30.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "rounded_white",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        0.02,
+        0.04,
+        0.07,
+        0.2
+      ],
+      "raycast": true,
+      "type": 1,
+      "fill": 1.0
+    },
+    "action": {
+      "method": "SelectChatTab",
+      "string": "",
+      "integer": 1
+    }
+  },
+  {
+    "name": "Label",
+    "path": "GoldenOathHUD/SafeArea/ChatPanel/Tab1/Label",
+    "parent": 127,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      88.0,
+      30.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "길드",
+      "color": [
+        0.8901961,
+        0.7411765,
+        0.3764706,
+        1.0
+      ],
+      "fontSize": 20,
+      "alignment": 4
+    }
+  },
+  {
+    "name": "Tab2",
+    "path": "GoldenOathHUD/SafeArea/ChatPanel/Tab2",
+    "parent": 124,
+    "position": [
+      212.0,
+      -12.0
+    ],
+    "size": [
+      88.0,
+      30.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "rounded_white",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        0.02,
+        0.04,
+        0.07,
+        0.2
+      ],
+      "raycast": true,
+      "type": 1,
+      "fill": 1.0
+    },
+    "action": {
+      "method": "SelectChatTab",
+      "string": "",
+      "integer": 2
+    }
+  },
+  {
+    "name": "Label",
+    "path": "GoldenOathHUD/SafeArea/ChatPanel/Tab2/Label",
+    "parent": 129,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      88.0,
+      30.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "파티",
+      "color": [
+        0.8901961,
+        0.7411765,
+        0.3764706,
+        1.0
+      ],
+      "fontSize": 20,
+      "alignment": 4
+    }
+  },
+  {
+    "name": "Tab3",
+    "path": "GoldenOathHUD/SafeArea/ChatPanel/Tab3",
+    "parent": 124,
+    "position": [
+      310.0,
+      -12.0
+    ],
+    "size": [
+      88.0,
+      30.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "rounded_white",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        0.02,
+        0.04,
+        0.07,
+        0.2
+      ],
+      "raycast": true,
+      "type": 1,
+      "fill": 1.0
+    },
+    "action": {
+      "method": "SelectChatTab",
+      "string": "",
+      "integer": 3
+    }
+  },
+  {
+    "name": "Label",
+    "path": "GoldenOathHUD/SafeArea/ChatPanel/Tab3/Label",
+    "parent": 131,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      88.0,
+      30.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "귓속말",
+      "color": [
+        0.8901961,
+        0.7411765,
+        0.3764706,
+        1.0
+      ],
+      "fontSize": 20,
+      "alignment": 4
+    }
+  },
+  {
+    "name": "ChatPreview",
+    "path": "GoldenOathHUD/SafeArea/ChatPanel/ChatPreview",
+    "parent": 124,
+    "position": [
+      18.0,
+      -57.0
+    ],
+    "size": [
+      486.0,
+      108.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "<color=#E3BD60>[길드]</color> 레이시스: 5분 뒤 집합!\n<color=#E3BD60>[전체]</color> 황금서약에 오신 것을 환영합니다.\n<color=#E3BD60>[시스템]</color> 채팅 미리보기입니다.",
+      "color": [
+        0.90588236,
+        0.8745098,
+        0.8,
+        1.0
+      ],
+      "fontSize": 19,
+      "alignment": 3
+    }
+  },
+  {
+    "name": "Emoji0",
+    "path": "GoldenOathHUD/SafeArea/ChatPanel/Emoji0",
+    "parent": 124,
+    "position": [
+      14.0,
+      -174.0
+    ],
+    "size": [
+      32.0,
+      32.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "circle_white",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raycast": true,
+      "type": 0,
+      "fill": 1.0
+    },
+    "action": {
+      "method": "ShowPreview",
+      "string": "이모티콘",
+      "integer": 0
+    }
+  },
+  {
+    "name": "Icon",
+    "path": "GoldenOathHUD/SafeArea/ChatPanel/Emoji0/Icon",
+    "parent": 134,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      32.0,
+      32.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "emoji_smile",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Emoji1",
+    "path": "GoldenOathHUD/SafeArea/ChatPanel/Emoji1",
+    "parent": 124,
+    "position": [
+      56.0,
+      -174.0
+    ],
+    "size": [
+      32.0,
+      32.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "circle_white",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raycast": true,
+      "type": 0,
+      "fill": 1.0
+    },
+    "action": {
+      "method": "ShowPreview",
+      "string": "이모티콘",
+      "integer": 0
+    }
+  },
+  {
+    "name": "Icon",
+    "path": "GoldenOathHUD/SafeArea/ChatPanel/Emoji1/Icon",
+    "parent": 136,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      32.0,
+      32.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "emoji_laugh",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Emoji2",
+    "path": "GoldenOathHUD/SafeArea/ChatPanel/Emoji2",
+    "parent": 124,
+    "position": [
+      98.0,
+      -174.0
+    ],
+    "size": [
+      32.0,
+      32.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "circle_white",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raycast": true,
+      "type": 0,
+      "fill": 1.0
+    },
+    "action": {
+      "method": "ShowPreview",
+      "string": "이모티콘",
+      "integer": 0
+    }
+  },
+  {
+    "name": "Icon",
+    "path": "GoldenOathHUD/SafeArea/ChatPanel/Emoji2/Icon",
+    "parent": 138,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      32.0,
+      32.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "emoji_thumb",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Emoji3",
+    "path": "GoldenOathHUD/SafeArea/ChatPanel/Emoji3",
+    "parent": 124,
+    "position": [
+      140.0,
+      -174.0
+    ],
+    "size": [
+      32.0,
+      32.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "circle_white",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raycast": true,
+      "type": 0,
+      "fill": 1.0
+    },
+    "action": {
+      "method": "ShowPreview",
+      "string": "이모티콘",
+      "integer": 0
+    }
+  },
+  {
+    "name": "Icon",
+    "path": "GoldenOathHUD/SafeArea/ChatPanel/Emoji3/Icon",
+    "parent": 140,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      32.0,
+      32.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "heart",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.78431374,
+        0.2509804,
+        0.21960784,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "ChatInputPreview",
+    "path": "GoldenOathHUD/SafeArea/ChatPanel/ChatInputPreview",
+    "parent": 124,
+    "position": [
+      204.0,
+      -174.0
+    ],
+    "size": [
+      290.0,
+      30.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "rounded_white",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        0.02,
+        0.04,
+        0.07,
+        0.2
+      ],
+      "raycast": true,
+      "type": 1,
+      "fill": 1.0
+    },
+    "action": {
+      "method": "ShowPreview",
+      "string": "채팅 입력",
+      "integer": 0
+    }
+  },
+  {
+    "name": "Label",
+    "path": "GoldenOathHUD/SafeArea/ChatPanel/ChatInputPreview/Label",
+    "parent": 142,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      290.0,
+      30.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "채팅 입력 · 미리보기",
+      "color": [
+        0.654902,
+        0.6039216,
+        0.48235294,
+        1.0
+      ],
+      "fontSize": 20,
+      "alignment": 4
+    }
+  },
+  {
+    "name": "ItemBar",
+    "path": "GoldenOathHUD/SafeArea/ItemBar",
+    "parent": 1,
+    "position": [
+      -280.0,
+      98.0
+    ],
+    "size": [
+      536.0,
+      64.0
+    ],
+    "anchorMin": [
+      0.5,
+      0.0
+    ],
+    "anchorMax": [
+      0.5,
+      0.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "name": "Slot1",
+    "path": "GoldenOathHUD/SafeArea/ItemBar/Slot1",
+    "parent": 144,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      66.0,
+      64.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "panel_rounded",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": true,
+      "type": 1,
+      "fill": 1.0
+    },
+    "action": {
+      "method": "ShowPreview",
+      "string": "퀵슬롯 1",
+      "integer": 0
+    }
+  },
+  {
+    "name": "ItemIcon",
+    "path": "GoldenOathHUD/SafeArea/ItemBar/Slot1/ItemIcon",
+    "parent": 145,
+    "position": [
+      10.0,
+      -8.0
+    ],
+    "size": [
+      46.0,
+      46.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "item_potion",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Hotkey",
+    "path": "GoldenOathHUD/SafeArea/ItemBar/Slot1/Hotkey",
+    "parent": 145,
+    "position": [
+      4.0,
+      -2.0
+    ],
+    "size": [
+      20.0,
+      18.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "1",
+      "color": [
+        0.8901961,
+        0.7411765,
+        0.3764706,
+        1.0
+      ],
+      "fontSize": 13,
+      "alignment": 3
+    }
+  },
+  {
+    "name": "Quantity",
+    "path": "GoldenOathHUD/SafeArea/ItemBar/Slot1/Quantity",
+    "parent": 145,
+    "position": [
+      35.0,
+      -42.0
+    ],
+    "size": [
+      26.0,
+      20.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "12",
+      "color": [
+        0.90588236,
+        0.8745098,
+        0.8,
+        1.0
+      ],
+      "fontSize": 15,
+      "alignment": 5
+    }
+  },
+  {
+    "name": "Slot2",
+    "path": "GoldenOathHUD/SafeArea/ItemBar/Slot2",
+    "parent": 144,
+    "position": [
+      78.0,
+      -0.0
+    ],
+    "size": [
+      66.0,
+      64.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "panel_rounded",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": true,
+      "type": 1,
+      "fill": 1.0
+    },
+    "action": {
+      "method": "ShowPreview",
+      "string": "퀵슬롯 2",
+      "integer": 0
+    }
+  },
+  {
+    "name": "ItemIcon",
+    "path": "GoldenOathHUD/SafeArea/ItemBar/Slot2/ItemIcon",
+    "parent": 149,
+    "position": [
+      10.0,
+      -8.0
+    ],
+    "size": [
+      46.0,
+      46.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "item_bread",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Hotkey",
+    "path": "GoldenOathHUD/SafeArea/ItemBar/Slot2/Hotkey",
+    "parent": 149,
+    "position": [
+      4.0,
+      -2.0
+    ],
+    "size": [
+      20.0,
+      18.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "2",
+      "color": [
+        0.8901961,
+        0.7411765,
+        0.3764706,
+        1.0
+      ],
+      "fontSize": 13,
+      "alignment": 3
+    }
+  },
+  {
+    "name": "Quantity",
+    "path": "GoldenOathHUD/SafeArea/ItemBar/Slot2/Quantity",
+    "parent": 149,
+    "position": [
+      35.0,
+      -42.0
+    ],
+    "size": [
+      26.0,
+      20.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "3",
+      "color": [
+        0.90588236,
+        0.8745098,
+        0.8,
+        1.0
+      ],
+      "fontSize": 15,
+      "alignment": 5
+    }
+  },
+  {
+    "name": "Slot3",
+    "path": "GoldenOathHUD/SafeArea/ItemBar/Slot3",
+    "parent": 144,
+    "position": [
+      156.0,
+      -0.0
+    ],
+    "size": [
+      66.0,
+      64.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "panel_rounded",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": true,
+      "type": 1,
+      "fill": 1.0
+    },
+    "action": {
+      "method": "ShowPreview",
+      "string": "퀵슬롯 3",
+      "integer": 0
+    }
+  },
+  {
+    "name": "ItemIcon",
+    "path": "GoldenOathHUD/SafeArea/ItemBar/Slot3/ItemIcon",
+    "parent": 153,
+    "position": [
+      10.0,
+      -8.0
+    ],
+    "size": [
+      46.0,
+      46.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "item_box",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Hotkey",
+    "path": "GoldenOathHUD/SafeArea/ItemBar/Slot3/Hotkey",
+    "parent": 153,
+    "position": [
+      4.0,
+      -2.0
+    ],
+    "size": [
+      20.0,
+      18.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "3",
+      "color": [
+        0.8901961,
+        0.7411765,
+        0.3764706,
+        1.0
+      ],
+      "fontSize": 13,
+      "alignment": 3
+    }
+  },
+  {
+    "name": "Quantity",
+    "path": "GoldenOathHUD/SafeArea/ItemBar/Slot3/Quantity",
+    "parent": 153,
+    "position": [
+      35.0,
+      -42.0
+    ],
+    "size": [
+      26.0,
+      20.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "1",
+      "color": [
+        0.90588236,
+        0.8745098,
+        0.8,
+        1.0
+      ],
+      "fontSize": 15,
+      "alignment": 5
+    }
+  },
+  {
+    "name": "Slot4",
+    "path": "GoldenOathHUD/SafeArea/ItemBar/Slot4",
+    "parent": 144,
+    "position": [
+      234.0,
+      -0.0
+    ],
+    "size": [
+      66.0,
+      64.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "panel_rounded",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": true,
+      "type": 1,
+      "fill": 1.0
+    },
+    "action": {
+      "method": "ShowPreview",
+      "string": "퀵슬롯 4",
+      "integer": 0
+    }
+  },
+  {
+    "name": "ItemIcon",
+    "path": "GoldenOathHUD/SafeArea/ItemBar/Slot4/ItemIcon",
+    "parent": 157,
+    "position": [
+      10.0,
+      -8.0
+    ],
+    "size": [
+      46.0,
+      46.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "item_potion",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Hotkey",
+    "path": "GoldenOathHUD/SafeArea/ItemBar/Slot4/Hotkey",
+    "parent": 157,
+    "position": [
+      4.0,
+      -2.0
+    ],
+    "size": [
+      20.0,
+      18.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "4",
+      "color": [
+        0.8901961,
+        0.7411765,
+        0.3764706,
+        1.0
+      ],
+      "fontSize": 13,
+      "alignment": 3
+    }
+  },
+  {
+    "name": "Quantity",
+    "path": "GoldenOathHUD/SafeArea/ItemBar/Slot4/Quantity",
+    "parent": 157,
+    "position": [
+      35.0,
+      -42.0
+    ],
+    "size": [
+      26.0,
+      20.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "5",
+      "color": [
+        0.90588236,
+        0.8745098,
+        0.8,
+        1.0
+      ],
+      "fontSize": 15,
+      "alignment": 5
+    }
+  },
+  {
+    "name": "Slot5",
+    "path": "GoldenOathHUD/SafeArea/ItemBar/Slot5",
+    "parent": 144,
+    "position": [
+      312.0,
+      -0.0
+    ],
+    "size": [
+      66.0,
+      64.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "panel_rounded",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": true,
+      "type": 1,
+      "fill": 1.0
+    },
+    "action": {
+      "method": "ShowPreview",
+      "string": "퀵슬롯 5",
+      "integer": 0
+    }
+  },
+  {
+    "name": "ItemIcon",
+    "path": "GoldenOathHUD/SafeArea/ItemBar/Slot5/ItemIcon",
+    "parent": 161,
+    "position": [
+      10.0,
+      -8.0
+    ],
+    "size": [
+      46.0,
+      46.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "item_bread",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Hotkey",
+    "path": "GoldenOathHUD/SafeArea/ItemBar/Slot5/Hotkey",
+    "parent": 161,
+    "position": [
+      4.0,
+      -2.0
+    ],
+    "size": [
+      20.0,
+      18.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "5",
+      "color": [
+        0.8901961,
+        0.7411765,
+        0.3764706,
+        1.0
+      ],
+      "fontSize": 13,
+      "alignment": 3
+    }
+  },
+  {
+    "name": "Quantity",
+    "path": "GoldenOathHUD/SafeArea/ItemBar/Slot5/Quantity",
+    "parent": 161,
+    "position": [
+      35.0,
+      -42.0
+    ],
+    "size": [
+      26.0,
+      20.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "2",
+      "color": [
+        0.90588236,
+        0.8745098,
+        0.8,
+        1.0
+      ],
+      "fontSize": 15,
+      "alignment": 5
+    }
+  },
+  {
+    "name": "SetSelector",
+    "path": "GoldenOathHUD/SafeArea/ItemBar/SetSelector",
+    "parent": 144,
+    "position": [
+      406.0,
+      -10.0
+    ],
+    "size": [
+      118.0,
+      44.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "rounded_white",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        0.8901961,
+        0.7411765,
+        0.3764706,
+        1.0
+      ],
+      "raycast": true,
+      "type": 1,
+      "fill": 1.0
+    },
+    "action": {
+      "method": "ToggleSets",
+      "string": "",
+      "integer": 0
+    }
+  },
+  {
+    "name": "Label",
+    "path": "GoldenOathHUD/SafeArea/ItemBar/SetSelector/Label",
+    "parent": 165,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      118.0,
+      44.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "SET 1",
+      "color": [
+        0.050980393,
+        0.09019608,
+        0.14901961,
+        1.0
+      ],
+      "fontSize": 19,
+      "alignment": 4
+    }
+  },
+  {
+    "name": "SetPopup",
+    "path": "GoldenOathHUD/SafeArea/ItemBar/SetPopup",
+    "parent": 144,
+    "position": [
+      406.0,
+      94.0
+    ],
+    "size": [
+      118.0,
+      92.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": false,
+    "image": {
+      "name": "panel_rounded",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": true,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Set1",
+    "path": "GoldenOathHUD/SafeArea/ItemBar/SetPopup/Set1",
+    "parent": 167,
+    "position": [
+      6.0,
+      -5.0
+    ],
+    "size": [
+      106.0,
+      36.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "rounded_white",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        0.02,
+        0.04,
+        0.07,
+        0.2
+      ],
+      "raycast": true,
+      "type": 1,
+      "fill": 1.0
+    },
+    "action": {
+      "method": "SelectSet",
+      "string": "",
+      "integer": 1
+    }
+  },
+  {
+    "name": "Label",
+    "path": "GoldenOathHUD/SafeArea/ItemBar/SetPopup/Set1/Label",
+    "parent": 168,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      106.0,
+      36.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "SET 1",
+      "color": [
+        0.8901961,
+        0.7411765,
+        0.3764706,
+        1.0
+      ],
+      "fontSize": 20,
+      "alignment": 4
+    }
+  },
+  {
+    "name": "Set2",
+    "path": "GoldenOathHUD/SafeArea/ItemBar/SetPopup/Set2",
+    "parent": 167,
+    "position": [
+      6.0,
+      -47.0
+    ],
+    "size": [
+      106.0,
+      36.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "rounded_white",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        0.02,
+        0.04,
+        0.07,
+        0.2
+      ],
+      "raycast": true,
+      "type": 1,
+      "fill": 1.0
+    },
+    "action": {
+      "method": "SelectSet",
+      "string": "",
+      "integer": 2
+    }
+  },
+  {
+    "name": "Label",
+    "path": "GoldenOathHUD/SafeArea/ItemBar/SetPopup/Set2/Label",
+    "parent": 170,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      106.0,
+      36.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "SET 2",
+      "color": [
+        0.8901961,
+        0.7411765,
+        0.3764706,
+        1.0
+      ],
+      "fontSize": 20,
+      "alignment": 4
+    }
+  },
+  {
+    "name": "CombatControls",
+    "path": "GoldenOathHUD/SafeArea/CombatControls",
+    "parent": 1,
+    "position": [
+      -826.0,
+      228.0
+    ],
+    "size": [
+      790.0,
+      200.0
+    ],
+    "anchorMin": [
+      1.0,
+      0.0
+    ],
+    "anchorMax": [
+      1.0,
+      0.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "name": "Skill0",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/Skill0",
+    "parent": 172,
+    "position": [
+      0.0,
+      -82.0
+    ],
+    "size": [
+      92.0,
+      92.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "circle_white",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.050980393,
+        0.09019608,
+        0.14901961,
+        1.0
+      ],
+      "raycast": true,
+      "type": 0,
+      "fill": 1.0
+    },
+    "action": {
+      "method": "ShowPreview",
+      "string": "스킬 T",
+      "integer": 0
+    }
+  },
+  {
+    "name": "Frame",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/Skill0/Frame",
+    "parent": 173,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      92.0,
+      92.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "circle_frame",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Icon",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/Skill0/Icon",
+    "parent": 173,
+    "position": [
+      17.0,
+      -17.0
+    ],
+    "size": [
+      58.0,
+      58.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "skill_moon",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Keycap",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/Skill0/Keycap",
+    "parent": 173,
+    "position": [
+      -6.0,
+      8.0
+    ],
+    "size": [
+      30.0,
+      25.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "panel_rounded",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Key",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/Skill0/Keycap/Key",
+    "parent": 176,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      30.0,
+      25.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "T",
+      "color": [
+        0.8901961,
+        0.7411765,
+        0.3764706,
+        1.0
+      ],
+      "fontSize": 14,
+      "alignment": 4
+    }
+  },
+  {
+    "name": "Cooldown",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/Skill0/Cooldown",
+    "parent": 173,
+    "position": [
+      2.0,
+      -2.0
+    ],
+    "size": [
+      88.0,
+      88.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "circle_white",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.0,
+        0.0,
+        0.0,
+        0.65
+      ],
+      "raycast": false,
+      "type": 3,
+      "fill": 0.0
+    }
+  },
+  {
+    "name": "Skill1",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/Skill1",
+    "parent": 172,
+    "position": [
+      106.0,
+      -82.0
+    ],
+    "size": [
+      92.0,
+      92.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "circle_white",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.050980393,
+        0.09019608,
+        0.14901961,
+        1.0
+      ],
+      "raycast": true,
+      "type": 0,
+      "fill": 1.0
+    },
+    "action": {
+      "method": "ShowPreview",
+      "string": "스킬 R",
+      "integer": 0
+    }
+  },
+  {
+    "name": "Frame",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/Skill1/Frame",
+    "parent": 179,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      92.0,
+      92.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "circle_frame",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Icon",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/Skill1/Icon",
+    "parent": 179,
+    "position": [
+      17.0,
+      -17.0
+    ],
+    "size": [
+      58.0,
+      58.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "skill_star",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Keycap",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/Skill1/Keycap",
+    "parent": 179,
+    "position": [
+      -6.0,
+      8.0
+    ],
+    "size": [
+      30.0,
+      25.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "panel_rounded",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Key",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/Skill1/Keycap/Key",
+    "parent": 182,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      30.0,
+      25.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "R",
+      "color": [
+        0.8901961,
+        0.7411765,
+        0.3764706,
+        1.0
+      ],
+      "fontSize": 14,
+      "alignment": 4
+    }
+  },
+  {
+    "name": "Cooldown",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/Skill1/Cooldown",
+    "parent": 179,
+    "position": [
+      2.0,
+      -2.0
+    ],
+    "size": [
+      88.0,
+      88.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "circle_white",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.0,
+        0.0,
+        0.0,
+        0.65
+      ],
+      "raycast": false,
+      "type": 3,
+      "fill": 0.0
+    }
+  },
+  {
+    "name": "Skill2",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/Skill2",
+    "parent": 172,
+    "position": [
+      212.0,
+      -82.0
+    ],
+    "size": [
+      92.0,
+      92.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "circle_white",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.050980393,
+        0.09019608,
+        0.14901961,
+        1.0
+      ],
+      "raycast": true,
+      "type": 0,
+      "fill": 1.0
+    },
+    "action": {
+      "method": "ShowPreview",
+      "string": "스킬 E",
+      "integer": 0
+    }
+  },
+  {
+    "name": "Frame",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/Skill2/Frame",
+    "parent": 185,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      92.0,
+      92.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "circle_frame",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Icon",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/Skill2/Icon",
+    "parent": 185,
+    "position": [
+      17.0,
+      -17.0
+    ],
+    "size": [
+      58.0,
+      58.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "skill_fire",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Keycap",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/Skill2/Keycap",
+    "parent": 185,
+    "position": [
+      -6.0,
+      8.0
+    ],
+    "size": [
+      30.0,
+      25.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "panel_rounded",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Key",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/Skill2/Keycap/Key",
+    "parent": 188,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      30.0,
+      25.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "E",
+      "color": [
+        0.8901961,
+        0.7411765,
+        0.3764706,
+        1.0
+      ],
+      "fontSize": 14,
+      "alignment": 4
+    }
+  },
+  {
+    "name": "Cooldown",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/Skill2/Cooldown",
+    "parent": 185,
+    "position": [
+      2.0,
+      -2.0
+    ],
+    "size": [
+      88.0,
+      88.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "circle_white",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.0,
+        0.0,
+        0.0,
+        0.65
+      ],
+      "raycast": false,
+      "type": 3,
+      "fill": 0.0
+    }
+  },
+  {
+    "name": "Skill3",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/Skill3",
+    "parent": 172,
+    "position": [
+      318.0,
+      -82.0
+    ],
+    "size": [
+      92.0,
+      92.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "circle_white",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.050980393,
+        0.09019608,
+        0.14901961,
+        1.0
+      ],
+      "raycast": true,
+      "type": 0,
+      "fill": 1.0
+    },
+    "action": {
+      "method": "ShowPreview",
+      "string": "스킬 W",
+      "integer": 0
+    }
+  },
+  {
+    "name": "Frame",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/Skill3/Frame",
+    "parent": 191,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      92.0,
+      92.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "circle_frame",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Icon",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/Skill3/Icon",
+    "parent": 191,
+    "position": [
+      17.0,
+      -17.0
+    ],
+    "size": [
+      58.0,
+      58.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "skill_crystal",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Keycap",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/Skill3/Keycap",
+    "parent": 191,
+    "position": [
+      -6.0,
+      8.0
+    ],
+    "size": [
+      30.0,
+      25.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "panel_rounded",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Key",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/Skill3/Keycap/Key",
+    "parent": 194,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      30.0,
+      25.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "W",
+      "color": [
+        0.8901961,
+        0.7411765,
+        0.3764706,
+        1.0
+      ],
+      "fontSize": 14,
+      "alignment": 4
+    }
+  },
+  {
+    "name": "Cooldown",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/Skill3/Cooldown",
+    "parent": 191,
+    "position": [
+      2.0,
+      -2.0
+    ],
+    "size": [
+      88.0,
+      88.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "circle_white",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.0,
+        0.0,
+        0.0,
+        0.65
+      ],
+      "raycast": false,
+      "type": 3,
+      "fill": 0.0
+    }
+  },
+  {
+    "name": "Skill4",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/Skill4",
+    "parent": 172,
+    "position": [
+      424.0,
+      -82.0
+    ],
+    "size": [
+      92.0,
+      92.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "circle_white",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.050980393,
+        0.09019608,
+        0.14901961,
+        1.0
+      ],
+      "raycast": true,
+      "type": 0,
+      "fill": 1.0
+    },
+    "action": {
+      "method": "ShowPreview",
+      "string": "스킬 Q",
+      "integer": 0
+    }
+  },
+  {
+    "name": "Frame",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/Skill4/Frame",
+    "parent": 197,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      92.0,
+      92.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "circle_frame",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Icon",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/Skill4/Icon",
+    "parent": 197,
+    "position": [
+      17.0,
+      -17.0
+    ],
+    "size": [
+      58.0,
+      58.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "attack_swords",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Keycap",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/Skill4/Keycap",
+    "parent": 197,
+    "position": [
+      -6.0,
+      8.0
+    ],
+    "size": [
+      30.0,
+      25.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "panel_rounded",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Key",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/Skill4/Keycap/Key",
+    "parent": 200,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      30.0,
+      25.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "Q",
+      "color": [
+        0.8901961,
+        0.7411765,
+        0.3764706,
+        1.0
+      ],
+      "fontSize": 14,
+      "alignment": 4
+    }
+  },
+  {
+    "name": "Cooldown",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/Skill4/Cooldown",
+    "parent": 197,
+    "position": [
+      2.0,
+      -2.0
+    ],
+    "size": [
+      88.0,
+      88.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "circle_white",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.0,
+        0.0,
+        0.0,
+        0.65
+      ],
+      "raycast": false,
+      "type": 3,
+      "fill": 0.0
+    }
+  },
+  {
+    "name": "AttackPreview",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/AttackPreview",
+    "parent": 172,
+    "position": [
+      590.0,
+      -0.0
+    ],
+    "size": [
+      196.0,
+      196.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "circle_white",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.78431374,
+        0.2509804,
+        0.21960784,
+        1.0
+      ],
+      "raycast": true,
+      "type": 0,
+      "fill": 1.0
+    },
+    "action": {
+      "method": "ShowPreview",
+      "string": "공격",
+      "integer": 0
+    }
+  },
+  {
+    "name": "Frame",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/AttackPreview/Frame",
+    "parent": 203,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      196.0,
+      196.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "attack_frame",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Swords",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/AttackPreview/Swords",
+    "parent": 203,
+    "position": [
+      57.0,
+      -36.0
+    ],
+    "size": [
+      82.0,
+      82.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "attack_swords",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Label",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/AttackPreview/Label",
+    "parent": 203,
+    "position": [
+      20.0,
+      -126.0
+    ],
+    "size": [
+      156.0,
+      34.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "공격",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fontSize": 28,
+      "alignment": 4
+    }
+  },
+  {
+    "name": "Hint",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/AttackPreview/Hint",
+    "parent": 203,
+    "position": [
+      20.0,
+      -161.0
+    ],
+    "size": [
+      156.0,
+      20.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "연결 예정",
+      "color": [
+        0.90588236,
+        0.8745098,
+        0.8,
+        1.0
+      ],
+      "fontSize": 12,
+      "alignment": 4
+    }
+  },
+  {
+    "name": "Jump",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/Jump",
+    "parent": 172,
+    "position": [
+      339.0,
+      -191.0
+    ],
+    "size": [
+      190.0,
+      35.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "rounded_white",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        0.02,
+        0.04,
+        0.07,
+        0.2
+      ],
+      "raycast": true,
+      "type": 1,
+      "fill": 1.0
+    },
+    "action": {
+      "method": "Jump",
+      "string": "",
+      "integer": 0
+    }
+  },
+  {
+    "name": "Label",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/Jump/Label",
+    "parent": 208,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      190.0,
+      35.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "점프 · SPACE",
+      "color": [
+        0.8901961,
+        0.7411765,
+        0.3764706,
+        1.0
+      ],
+      "fontSize": 20,
+      "alignment": 4
+    }
+  },
+  {
+    "name": "AutoBattlePreview",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/AutoBattlePreview",
+    "parent": 172,
+    "position": [
+      605.0,
+      68.0
+    ],
+    "size": [
+      176.0,
+      42.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "name": "Track",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/AutoBattlePreview/Track",
+    "parent": 210,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      176.0,
+      42.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "panel_rounded",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": true,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Indicator",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/AutoBattlePreview/Indicator",
+    "parent": 210,
+    "position": [
+      5.0,
+      -6.0
+    ],
+    "size": [
+      30.0,
+      30.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "circle_white",
+      "border": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "color": [
+        0.8901961,
+        0.7411765,
+        0.3764706,
+        1.0
+      ],
+      "raycast": false,
+      "type": 0,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Label",
+    "path": "GoldenOathHUD/SafeArea/CombatControls/AutoBattlePreview/Label",
+    "parent": 210,
+    "position": [
+      42.0,
+      -0.0
+    ],
+    "size": [
+      128.0,
+      42.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "자동전투 · 예시",
+      "color": [
+        0.90588236,
+        0.8745098,
+        0.8,
+        1.0
+      ],
+      "fontSize": 16,
+      "alignment": 4
+    }
+  },
+  {
+    "name": "TimeLimit",
+    "path": "GoldenOathHUD/SafeArea/TimeLimit",
+    "parent": 1,
+    "position": [
+      -168.0,
+      -109.0
+    ],
+    "size": [
+      132.0,
+      25.0
+    ],
+    "anchorMin": [
+      1.0,
+      1.0
+    ],
+    "anchorMax": [
+      1.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true
+  },
+  {
+    "name": "Label",
+    "path": "GoldenOathHUD/SafeArea/TimeLimit/Label",
+    "parent": 214,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      74.0,
+      25.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": false,
+    "text": {
+      "value": "남은시간",
+      "color": [
+        0.654902,
+        0.6039216,
+        0.48235294,
+        1.0
+      ],
+      "fontSize": 14,
+      "alignment": 3
+    }
+  },
+  {
+    "name": "Value",
+    "path": "GoldenOathHUD/SafeArea/TimeLimit/Value",
+    "parent": 214,
+    "position": [
+      78.0,
+      -0.0
+    ],
+    "size": [
+      54.0,
+      25.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": false,
+    "text": {
+      "value": "1120",
+      "color": [
+        0.90588236,
+        0.8745098,
+        0.8,
+        1.0
+      ],
+      "fontSize": 14,
+      "alignment": 5
+    }
+  },
+  {
+    "name": "PopupLayer",
+    "path": "GoldenOathHUD/SafeArea/PopupLayer",
+    "parent": 1,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "anchorMin": [
+      0.0,
+      0.0
+    ],
+    "anchorMax": [
+      1.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": false
+  },
+  {
+    "name": "Scrim",
+    "path": "GoldenOathHUD/SafeArea/PopupLayer/Scrim",
+    "parent": 217,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.0,
+      0.0
+    ],
+    "anchorMin": [
+      0.0,
+      0.0
+    ],
+    "anchorMax": [
+      1.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "rounded_white",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        0.0,
+        0.0,
+        0.0,
+        0.55
+      ],
+      "raycast": true,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Dialog",
+    "path": "GoldenOathHUD/SafeArea/PopupLayer/Dialog",
+    "parent": 217,
+    "position": [
+      -290.0,
+      132.0
+    ],
+    "size": [
+      580.0,
+      264.0
+    ],
+    "anchorMin": [
+      0.5,
+      0.5
+    ],
+    "anchorMax": [
+      0.5,
+      0.5
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "panel_rounded",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raycast": true,
+      "type": 1,
+      "fill": 1.0
+    }
+  },
+  {
+    "name": "Title",
+    "path": "GoldenOathHUD/SafeArea/PopupLayer/Dialog/Title",
+    "parent": 219,
+    "position": [
+      26.0,
+      -20.0
+    ],
+    "size": [
+      528.0,
+      42.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "안내",
+      "color": [
+        0.8901961,
+        0.7411765,
+        0.3764706,
+        1.0
+      ],
+      "fontSize": 28,
+      "alignment": 3
+    }
+  },
+  {
+    "name": "Body",
+    "path": "GoldenOathHUD/SafeArea/PopupLayer/Dialog/Body",
+    "parent": 219,
+    "position": [
+      26.0,
+      -81.0
+    ],
+    "size": [
+      528.0,
+      88.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "",
+      "color": [
+        0.90588236,
+        0.8745098,
+        0.8,
+        1.0
+      ],
+      "fontSize": 22,
+      "alignment": 3
+    }
+  },
+  {
+    "name": "Close",
+    "path": "GoldenOathHUD/SafeArea/PopupLayer/Dialog/Close",
+    "parent": 219,
+    "position": [
+      198.0,
+      -193.0
+    ],
+    "size": [
+      184.0,
+      45.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "image": {
+      "name": "rounded_white",
+      "border": [
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ],
+      "color": [
+        0.02,
+        0.04,
+        0.07,
+        0.2
+      ],
+      "raycast": true,
+      "type": 1,
+      "fill": 1.0
+    },
+    "action": {
+      "method": "ClosePopup",
+      "string": "",
+      "integer": 0
+    }
+  },
+  {
+    "name": "Label",
+    "path": "GoldenOathHUD/SafeArea/PopupLayer/Dialog/Close/Label",
+    "parent": 222,
+    "position": [
+      0.0,
+      0.0
+    ],
+    "size": [
+      184.0,
+      45.0
+    ],
+    "anchorMin": [
+      0.0,
+      1.0
+    ],
+    "anchorMax": [
+      0.0,
+      1.0
+    ],
+    "pivot": [
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0
+    ],
+    "active": true,
+    "text": {
+      "value": "확인",
+      "color": [
+        0.8901961,
+        0.7411765,
+        0.3764706,
+        1.0
+      ],
+      "fontSize": 20,
+      "alignment": 4
+    }
+  }
+]

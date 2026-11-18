@@ -1,0 +1,10063 @@
+{
+  "checks": {
+    "stages": [
+      1,
+      2,
+      3,
+      1,
+      2,
+      3
+    ],
+    "held_repeats": true,
+    "weapon_kept": true,
+    "release_stops": true,
+    "passed": true
+  },
+  "samples": [
+    {
+      "time": 0.00842050090432167,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.03666429966688156,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.044712699949741364,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.05302580073475838,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.06133649870753288,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.06965889781713486,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.07832340151071548,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.0868426002562046,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.09478899836540222,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.10307459905743599,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.11134370043873787,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.11963699758052826,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.12832319736480713,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.13634249940514565,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.1453179009258747,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.15349099785089493,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.16160659864544868,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.17000789940357208,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.1783214993774891,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.18636830151081085,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.19480890035629272,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.20317399874329567,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.21151569858193398,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.21972689777612686,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.2281333990395069,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.23669660091400146,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.24484850093722343,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.25321710109710693,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.2614868991076946,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.269889697432518,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.2780626006424427,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.28644679859280586,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.2947594001889229,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.3034887984395027,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.31142589822411537,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.31970519945025444,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.3281238004565239,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.33657779917120934,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.3449726998806,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.3536720983684063,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.36147020012140274,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.3698121979832649,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.37810439988970757,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.3862968981266022,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.39493269845843315,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.40306010097265244,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.41161710023880005,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.4197678007185459,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.4281020984053612,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.43667829781770706,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.44479670003056526,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.4531277008354664,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.46157149970531464,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.469793900847435,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.4783557988703251,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.48658259958028793,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.49489130079746246,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.5036017000675201,
+      "entry": 0,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.5114845000207424,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.5202362984418869,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.5285139009356499,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.5365979000926018,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.5452396981418133,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.5532591007649899,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 0.0,
+      "released": false
+    },
+    {
+      "time": 0.5615909993648529,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 0.06944500654935837,
+      "released": false
+    },
+    {
+      "time": 0.5702532976865768,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 0.1388908475637436,
+      "released": false
+    },
+    {
+      "time": 0.5785454995930195,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 0.20833665132522583,
+      "released": false
+    },
+    {
+      "time": 0.5869839005172253,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 0.2777816653251648,
+      "released": false
+    },
+    {
+      "time": 0.5952941998839378,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 0.3472275137901306,
+      "released": false
+    },
+    {
+      "time": 0.6036400981247425,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 0.41667336225509644,
+      "released": false
+    },
+    {
+      "time": 0.6119777001440525,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 0.48611921072006226,
+      "released": false
+    },
+    {
+      "time": 0.6202813982963562,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 0.5603800415992737,
+      "released": false
+    },
+    {
+      "time": 0.6292443983256817,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 0.6298250555992126,
+      "released": false
+    },
+    {
+      "time": 0.637474499642849,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 0.6992709040641785,
+      "released": false
+    },
+    {
+      "time": 0.6457898989319801,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 0.7687167525291443,
+      "released": false
+    },
+    {
+      "time": 0.6542342975735664,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 0.8381626009941101,
+      "released": false
+    },
+    {
+      "time": 0.6624589003622532,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 0.9076076149940491,
+      "released": false
+    },
+    {
+      "time": 0.6711643002927303,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 0.9772467613220215,
+      "released": false
+    },
+    {
+      "time": 0.6795950010418892,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.6876749992370605,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.6964927986264229,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.7050352990627289,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.7132274992763996,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.7217120006680489,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.7297876998782158,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.7383941002190113,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.7466609999537468,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.7551763989031315,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.7638746984302998,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.7724645994603634,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.7804499007761478,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.7890684977173805,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.7971148006618023,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.8057527989149094,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.8137814998626709,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.822360198944807,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.8309039995074272,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.8390774987637997,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.8473099991679192,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.8556642979383469,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.8637261986732483,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.8723803982138634,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.8805462010204792,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.8888467997312546,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.897239800542593,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.905664000660181,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.9137477986514568,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.9222260005772114,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.9305348992347717,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.9394651986658573,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.9472349993884563,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.9559005983173847,
+      "entry": 1,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.9639285989105701,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.9724090993404388,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.9803020991384983,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.9887868985533714,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 0.9970582984387875,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.0055660009384155,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.0135692991316319,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.0221524983644485,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.0303975008428097,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.0388808995485306,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.047001700848341,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.0554630979895592,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.0636617988348007,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.0723081976175308,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.0802449993789196,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.0888710990548134,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.0971947982907295,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.1056151986122131,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.1138016991317272,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.1222423985600471,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.1303775012493134,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.1389556005597115,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.1473108008503914,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.1558706015348434,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.1640662997961044,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.1727835983037949,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.1807219982147217,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.1889780014753342,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.197342798113823,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.2057124003767967,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.2138471007347107,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.2225782983005047,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.2306341975927353,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.2391510978341103,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.2472516000270844,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.2559223994612694,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.2650116011500359,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.2742142975330353,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.2822168990969658,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.2907791994512081,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.2994194999337196,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.308007501065731,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.316033598035574,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.3247609995305538,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.3329100981354713,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.3410255014896393,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.3492764011025429,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.3577593006193638,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.3657239004969597,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.3742902986705303,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.382574800401926,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.3909616991877556,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.3991701006889343,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.4077931009232998,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.4159786999225616,
+      "entry": 2,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.4244081005454063,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.432423397898674,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.4411327987909317,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.4490609988570213,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.457856398075819,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.465659599751234,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.4743326008319855,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.482353799045086,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.4908412992954254,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.4989660009741783,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.5075938999652863,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.5156911984086037,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.524211797863245,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.532583199441433,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.5414692014455795,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.550076000392437,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.5583004988729954,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.5662684999406338,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.575222797691822,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.5830539986491203,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.5915789976716042,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.599684800952673,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.6081076003611088,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.6163360998034477,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.624882098287344,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.6330812983214855,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.641541998833418,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.6496240980923176,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.6584860011935234,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.6662300005555153,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.6748117990791798,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.6829545982182026,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.6914785988628864,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.6995563991367817,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.7081847004592419,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.7162688001990318,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.7250166982412338,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.7329437993466854,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.7417691983282566,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.7499449998140335,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.7583788000047207,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.7668759003281593,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.7752831988036633,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.7833243981003761,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.7918130978941917,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.8003949001431465,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.8084581978619099,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.8166636005043983,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.8252403996884823,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.8331973999738693,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.8418247997760773,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.8498919010162354,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.8584867008030415,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.8665568009018898,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.8752846978604794,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.8832257986068726,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.8918218985199928,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.9002159982919693,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.9088010005652905,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.9168820977210999,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.9255824014544487,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.933568000793457,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.9421539977192879,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.9504207000136375,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.9589911997318268,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.9668760001659393,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.9754263013601303,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.9836857989430428,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 1.9921462014317513,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.0002763979136944,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.0089728981256485,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.0169714987277985,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.025400400161743,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.033807698637247,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.0419893004000187,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.0502820014953613,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.0589708983898163,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.0669257007539272,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.0755548998713493,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.0838280990719795,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.0926094986498356,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.101256601512432,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.1096099987626076,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.117702901363373,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.1260671988129616,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.1341414004564285,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.1426564007997513,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.150848601013422,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.159349597990513,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.1674381010234356,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.1761151999235153,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.1842672005295753,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.1925757005810738,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.2011693008244038,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.209257200360298,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.217841498553753,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.2267794981598854,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.235096398741007,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.243425600230694,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.251553699374199,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.260375998914242,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.2688057981431484,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.2769756987690926,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.285061899572611,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.2935272976756096,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.301733899861574,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.310069501399994,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.3186026997864246,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.326951500028372,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.33517250046134,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.34373090043664,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.3517194986343384,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.360574100166559,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.368334598839283,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.3769247010350227,
+      "entry": 3,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.3849228993058205,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.3936855010688305,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.4016530998051167,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.410200297832489,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.4183540008962154,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.4267714992165565,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.4351030997931957,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.444487299770117,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.4528235010802746,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.4610515981912613,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.46942999958992,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.4778076000511646,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.4860965982079506,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.494820300489664,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.502845399081707,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.5111633986234665,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.519336398690939,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.527972798794508,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.5362394005060196,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.5446735993027687,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.5529257990419865,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.5614584013819695,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.569548800587654,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.5791148990392685,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.5874004997313023,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.5954856984317303,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.603873398154974,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.612282197922468,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.6204973980784416,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.629009999334812,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.6371405981481075,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.6455736979842186,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.6539013013243675,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.66219500079751,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.6711753979325294,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.6790371984243393,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.687355399131775,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.695930100977421,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.704265099018812,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.712399698793888,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.7207303009927273,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.7289873994886875,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.73755319789052,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.745645400136709,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.7541249990463257,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.7624103985726833,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.770933300256729,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.779091998934746,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.787387400865555,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.7956208996474743,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.8040664978325367,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.8124192990362644,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.820659801363945,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.8291082978248596,
+      "entry": 4,
+      "stage": 1,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.837372399866581,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.845633801072836,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.853882499039173,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.8622385002672672,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.870670698583126,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.8788332007825375,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.887253999710083,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.8955032005906105,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.904586799442768,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.913690000772476,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.922189798206091,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.9303220994770527,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.9389309994876385,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.9470147006213665,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.9558537006378174,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.9635400995612144,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.9722192995250225,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.9803183004260063,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.9890056997537613,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 2.9977438002824783,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.006460200995207,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.0145481005311012,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.023047897964716,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.031743600964546,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.0398226976394653,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.048345200717449,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.0563562996685505,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.0647545009851456,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.07298069819808,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.0812873989343643,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.089547600597143,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.0980078987777233,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.106571100652218,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.114546701312065,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.12313149869442,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.131320998072624,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.1402291990816593,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.148174099624157,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.15674139931798,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.164961598813534,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.1735541000962257,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.181514400988817,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.190327897667885,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.1982216984033585,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.2065842002630234,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.2148292995989323,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.223240900784731,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.2317575998604298,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.2398925982415676,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.2480885982513428,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.256937000900507,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.2657917998731136,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.2746195010840893,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.2828500978648663,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.2913327999413013,
+      "entry": 5,
+      "stage": 2,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.3001307994127274,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.3083350993692875,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.316542997956276,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.324890397489071,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.3333519995212555,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.341680198907852,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.349770098924637,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.3582333996891975,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.3664202988147736,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.3747764006257057,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.3832263983786106,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.3919656984508038,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.399930100888014,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.408440999686718,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.416458997875452,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.4250892996788025,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.4331467002630234,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.441857799887657,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.449828900396824,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.4582927003502846,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.4666051007807255,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.475264500826597,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.483323398977518,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.491533998399973,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.499897599220276,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.508279900997877,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.516736701130867,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.5249343998730183,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.533117800951004,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.541652198880911,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.5497336015105247,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.5582600980997086,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.5665124990046024,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.57489550113678,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.5830977000296116,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.591670900583267,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.599678598344326,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.608312100172043,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.6165968999266624,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.6253441981971264,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.6335273012518883,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.64194880053401,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.65028940141201,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.6585415974259377,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.6666756980121136,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.675536200404167,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.6833037994802,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.6923221983015537,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.7010482996702194,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.7094279006123543,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.717535700649023,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.7258938997983932,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": false
+    },
+    {
+      "time": 3.7343036010861397,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 3.742535900324583,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 3.7505814991891384,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 3.7591435983777046,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 3.767289899289608,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 3.7756942994892597,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 3.7839743979275227,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 3.7925645001232624,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 3.800851199775934,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 3.809160500764847,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 3.8173705004155636,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 3.8258268982172012,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 3.8339285999536514,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 3.8424055986106396,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 3.8506404012441635,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 3.85950979962945,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 3.867681998759508,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 3.8760310001671314,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 3.884233098477125,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 3.892644699662924,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 3.9008556976914406,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 3.909365899860859,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 3.9177601002156734,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 3.9259902983903885,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 3.9342160001397133,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 3.942673098295927,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 3.9510404989123344,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 3.9596111997962,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 3.9676683992147446,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 3.976401798427105,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 3.984180700033903,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 3.9925310984253883,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 4.000789698213339,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 4.0092096999287605,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 4.017501801252365,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 4.025968298316002,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 4.034182000905275,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 4.042633198201656,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 4.050850100815296,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 4.05927599966526,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 4.067476700991392,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 4.0759394988417625,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 4.084143601357937,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 4.0925645008683205,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 4.100841499865055,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 4.109221000224352,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 4.11752749979496,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 4.125889498740435,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 4.134432800114155,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 4.142510998994112,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 4.150701899081469,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 4.159216698259115,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 4.167562298476696,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 4.17584989964962,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 4.184059597551823,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 4.192566599696875,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 4.200712498277426,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 4.209163598716259,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 4.217433698475361,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 4.225906100124121,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 4.234102200716734,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 4.242569997906685,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 4.250968500971794,
+      "entry": 6,
+      "stage": 3,
+      "weapon": 1.0,
+      "released": true
+    },
+    {
+      "time": 4.259308598935604,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.9537032842636108,
+      "released": true
+    },
+    {
+      "time": 4.26776760071516,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.9074060916900635,
+      "released": true
+    },
+    {
+      "time": 4.2768817991018295,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.8600472211837769,
+      "released": true
+    },
+    {
+      "time": 4.284653600305319,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.8137505650520325,
+      "released": true
+    },
+    {
+      "time": 4.293063800781965,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.7672833204269409,
+      "released": true
+    },
+    {
+      "time": 4.301332499831915,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.7209866642951965,
+      "released": true
+    },
+    {
+      "time": 4.309878800064325,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.6746900081634521,
+      "released": true
+    },
+    {
+      "time": 4.317989997565746,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.628393292427063,
+      "released": true
+    },
+    {
+      "time": 4.326397500932217,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.5820960998535156,
+      "released": true
+    },
+    {
+      "time": 4.3347359001636505,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.5357989072799683,
+      "released": true
+    },
+    {
+      "time": 4.343058601021767,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.4895016849040985,
+      "released": true
+    },
+    {
+      "time": 4.351425599306822,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.4432050287723541,
+      "released": true
+    },
+    {
+      "time": 4.359710399061441,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.3969078063964844,
+      "released": true
+    },
+    {
+      "time": 4.367903500795364,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.35061115026474,
+      "released": true
+    },
+    {
+      "time": 4.376375697553158,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.3043144941329956,
+      "released": true
+    },
+    {
+      "time": 4.384493999183178,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.2580178380012512,
+      "released": true
+    },
+    {
+      "time": 4.393062900751829,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.21172061562538147,
+      "released": true
+    },
+    {
+      "time": 4.401545599102974,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.16542395949363708,
+      "released": true
+    },
+    {
+      "time": 4.409685797989368,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.1191272959113121,
+      "released": true
+    },
+    {
+      "time": 4.4180069006979465,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.07283063232898712,
+      "released": true
+    },
+    {
+      "time": 4.426228199154139,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.02653340995311737,
+      "released": true
+    },
+    {
+      "time": 4.434578698128462,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.443106900900602,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.451267100870609,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.4595079980790615,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.467805501073599,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.476156499236822,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.484331101179123,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.492754999548197,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.501306898891926,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.509441301226616,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.517768200486898,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.526089299470186,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.534484598785639,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.5431939996778965,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.55096460133791,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.559894200414419,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.567743498831987,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.576229300349951,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.584340300410986,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.592907100915909,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.600958999246359,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.609483201056719,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.61761549860239,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.626199997961521,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.634357698261738,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.6427499987185,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.650916498154402,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.659426800906658,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.66803839802742,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.676055300980806,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.6844046004116535,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.692718498408794,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.7010833993554115,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.709371197968721,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.717782497406006,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.725996699184179,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.734353698790073,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.742965299636126,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.751026999205351,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.759636498987675,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.767714697867632,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.776044897735119,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.784349501132965,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.792832098901272,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.800999999046326,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.809609599411488,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.817712098360062,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.826202500611544,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.834326900541782,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.8428721986711025,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.850990999490023,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.859550300985575,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.867722298949957,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.876137498766184,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.884335197508335,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.892902299761772,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.901479199528694,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.90988839790225,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.91827129945159,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.926561698317528,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.9350074008107185,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.943560499697924,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.9516771994531155,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.960388798266649,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.968238897621632,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.976877000182867,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.985175598412752,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 4.993250999599695,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.001862000674009,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.01024330034852,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.018231797963381,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.026591598987579,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.034810099750757,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.043330699205399,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.051492597907782,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.059912398457527,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.0681504011154175,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.076570801436901,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.084998898208141,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.093370098620653,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.101421199738979,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.10984630137682,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.118114199489355,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.126555498689413,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.134998299181461,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.143391098827124,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.151522900909185,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.159919701516628,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.168216999620199,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.176565401256084,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.184751398861408,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.193195000290871,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.201775200664997,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.209923900663853,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.218137599527836,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.226721998304129,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.234980199486017,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.24320900067687,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.251351099461317,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.260226398706436,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.268577799201012,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.277178298681974,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.284935399889946,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.2934313006699085,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.301707498729229,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.31032919883728,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.318316098302603,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.326762497425079,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.334888398647308,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.343675598502159,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.351563699543476,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.360035799443722,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.368431098759174,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.376598600298166,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.3849563002586365,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.39342749863863,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.401551999151707,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.4101363979279995,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.418604500591755,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.426740400493145,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.434869199991226,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.443419400602579,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.451547998934984,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.459983799606562,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.468313097953796,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.476704400032759,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.485043600201607,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.4934327974915504,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.50169599801302,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.510353498160839,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.5182958990335464,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.526989299803972,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.535063199698925,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.543352499604225,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.551573600620031,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.5601518005132675,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.568197101354599,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.5767292976379395,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.585124298930168,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.593473799526691,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.601778097450733,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.61003639921546,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.618221201002598,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.62674830108881,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.635222498327494,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.643405698239803,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.651636701077223,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.660237900912762,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.668385401368141,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.676775097846985,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.684998597949743,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.693320497870445,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.701664298772812,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.710019398480654,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.718233898282051,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.726663399487734,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.7349315993487835,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.743507698178291,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.751570601016283,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.760132599622011,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.7683394998312,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.777068700641394,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.784837998449802,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.793469499796629,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.801513697952032,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.810233999043703,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.818303897976875,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.826883301138878,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.834901299327612,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.843529600650072,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.851537700742483,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.860094498842955,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.8682706989347935,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.876660298556089,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.885124798864126,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.893475998193026,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.901624597609043,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.910084400326014,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.918369699269533,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.926743000745773,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.9349813014268875,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.943381197750568,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.95146419852972,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.960268300026655,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.968267899006605,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.976684499531984,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.984910998493433,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 5.993479799479246,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.00154810026288,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.010084398090839,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.0181772001087666,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.0268405973911285,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.034928500652313,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.043380998075008,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.051620300859213,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.060263197869062,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.068316698074341,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.0767960995435715,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.084890898317099,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.09363130107522,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.102064900100231,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.110141798853874,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.1183459013700485,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.126696798950434,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.135151199996471,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.143696900457144,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.151596199721098,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.160106599330902,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.168659698218107,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.176645699888468,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.185013800859451,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.193317800760269,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.201722200959921,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.210026800632477,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.2182736992836,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.22680240124464,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.234964199364185,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.243401799350977,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.251502200961113,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.260317999869585,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.268404100090265,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.276722200214863,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.284841798245907,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.293435800820589,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.301545899361372,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.310035299509764,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.318223997950554,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.326789099723101,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.335086598992348,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.343497600406408,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.351726200431585,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.360251098871231,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.368413899093866,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.376653600484133,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.384892798960209,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.393391698598862,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.401975199580193,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.409964099526405,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.418293599039316,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.426732897758484,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.43490320071578,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.443299397826195,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.45163019746542,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.460068300366402,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.468515899032354,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.476595599204302,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.485055297613144,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.493313398212194,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.501576699316502,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.5101100988686085,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.518343299627304,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.527144201099873,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.535015199333429,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.543404098600149,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.551773298531771,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.560008700937033,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.56820460036397,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.576688300818205,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.584827899932861,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.593276400119066,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.601603500545025,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.6099915988743305,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.618215199559927,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.626997597515583,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.635131098330021,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.643296897411346,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.651659999042749,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.660095598548651,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.66825819760561,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.67657870054245,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.684935498982668,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.693232700228691,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.7017116993665695,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.710122399032116,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.718350797891617,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.727503500878811,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.735643997788429,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.743925999850035,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.752063300460577,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.760692499577999,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.768912099301815,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.777206599712372,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.785447001457214,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.793915499001741,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.802079997956753,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.810622997581959,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.818779997527599,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.8272289000451565,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.835711598396301,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.84393959864974,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.85239589959383,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.860641799867153,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.868893899023533,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.877364799380302,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.885531798005104,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.893725398927927,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.90229469910264,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.910683799535036,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.918786700814962,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.927129898220301,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.935427099466324,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.943943098187447,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.952468898147345,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.96063619852066,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.968796998262405,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.977259900420904,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.985392700880766,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 6.993912599980831,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.002114698290825,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.010685101151466,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.018772300332785,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.027208797633648,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.035435698926449,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.043871100991964,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.051971897482872,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.06057919934392,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.069109797477722,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.077255100011826,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.085787497460842,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.093851298093796,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.102100200951099,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.1105259992182255,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.118891999125481,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.127136297523975,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.135511998087168,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.143833599984646,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.152318000793457,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.1604975014925,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.16883309930563,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.177250899374485,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.1854333989322186,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.194199699908495,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.202068500220776,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.210592500865459,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.218996699899435,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.2271956987679005,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.2353378012776375,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.243925999850035,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.252017300575972,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.2605777978897095,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.269227799028158,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.277362000197172,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.285539098083973,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.293916799128056,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.302213400602341,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.310601998120546,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.318855598568916,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.327248599380255,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.335482399910688,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.343858897686005,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.352134197950363,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.360453899949789,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.369102701544762,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.377643000334501,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.385516699403524,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.394097700715065,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.402159798890352,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.4107715003192425,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.419241800904274,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.427609998732805,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.435896500945091,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.444463297724724,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.452544197440147,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.461047798395157,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.4693484008312225,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.477965198457241,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.485996998846531,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.494428500533104,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.502561300992966,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.511074099689722,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.519465498626232,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.527749098837376,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.536056101322174,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.5448157005012035,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.552766598761082,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.561012201011181,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.569265499711037,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.577703598886728,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.585996799170971,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.594404798001051,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.602545198053122,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.6110693998634815,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.6193225011229515,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.627776198089123,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.635899398475885,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.644727900624275,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.652593698352575,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.6611714996397495,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.669278398156166,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.677707098424435,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.685998599976301,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.694499500095844,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.702780097723007,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.7110775001347065,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.719227001070976,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.727747797966003,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.735957998782396,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.744396701455116,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.752743199467659,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.761033099144697,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.769454900175333,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.7776855006814,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.785970497876406,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.794354300945997,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.80268070101738,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.81103640049696,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.819293398410082,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.827638998627663,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.835983999073505,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.844369798898697,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.852606300264597,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.861036900430918,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.8693234995007515,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.8777304999530315,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.886385299265385,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.894383497536182,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.902617700397968,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.911194700747728,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.919274199754,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.927684299647808,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.935913801193237,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.944433998316526,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.9528498984873295,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.961122799664736,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.96934700012207,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.977661598473787,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.985912397503853,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 7.994423698633909,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.002624098211527,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.011111497879028,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.019358698278666,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.027799300849438,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.036056600511074,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.044356498867273,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.052710801362991,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.061141099780798,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.069305200129747,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.077646598219872,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.085986599326134,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.094479598104954,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.102608300745487,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.111047498881817,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.119423899799585,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.127668499946594,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.136085201054811,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.14439919963479,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.152688898146152,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.160958398133516,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.169367101043463,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.177831500768661,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.185937598347664,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.194455299526453,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.202632497996092,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.211244501173496,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.219303000718355,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.22778720036149,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.23600009828806,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.244366899132729,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.252548798918724,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.261147499084473,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.269285198301077,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.2780169993639,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.286094300448895,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.29461519792676,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.303388100117445,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.312300398945808,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.320554200559855,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.328556898981333,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.336779199540615,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.345253199338913,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.35348679870367,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.361924599856138,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.370247900485992,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.37855140119791,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.38687489926815,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.395265098661184,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.403441600501537,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.411946300417185,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.420405499637127,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.428854398429394,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.436933897435665,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.44528380036354,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.453503899276257,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.461976997554302,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.470251098275185,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.478666100651026,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.486811697483063,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.495249800384045,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.503664400428534,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.512039098888636,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.520377099514008,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.528774198144674,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.537046898156404,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.545235197991133,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.553666699677706,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.561958499252796,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.570504300296307,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.578514099121094,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.586935799568892,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.595238599926233,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.603711199015379,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.611861199140549,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.620501700788736,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.628713000565767,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.637008298188448,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.645536199212074,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.653477597981691,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.662150498479605,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.670138001441956,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.678532600402832,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.686809100210667,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.69534419849515,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.70369739830494,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.7119956985116,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.720243100076914,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.728942599147558,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.736880298703909,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.745268300175667,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.75344479829073,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.761862501502037,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.770355001091957,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.778520300984383,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.786821998655796,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.795292098075151,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.80348439887166,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.811902798712254,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.820227399468422,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.82858920097351,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.836836598813534,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.845428198575974,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.853531397879124,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.86231379956007,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.87024550139904,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.878565900027752,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.8868537992239,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.895215399563313,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.903526600450277,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.911909200251102,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.920215599238873,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.928609497845173,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.936807300895452,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.945287898182869,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.953686498105526,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.961946498602629,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.97057930007577,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.978485699743032,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.987092200666666,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 8.995168700814247,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.00338689982891,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.01195240020752,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.020244400948286,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.028526198118925,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.036845099180937,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.045193400233984,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.053815599530935,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.06189639866352,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.07022349908948,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.078772000968456,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.086930301040411,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.09529009833932,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.10363220050931,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.11213019862771,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.120185799896717,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.128594998270273,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.136819399893284,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.145311400294304,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.153714198619127,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.162047699093819,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.1700733974576,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.178581800311804,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.186938498169184,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.195295497775078,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.203538700938225,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.211930397897959,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.22016130015254,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.228536501526833,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.236989598721266,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.245276600122452,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.253924198448658,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.262302298098803,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.270725101232529,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.27889660000801,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.286876399070024,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.295697998255491,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.304062597453594,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.312322199344635,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.32040910050273,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.328792799264193,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.337325800210238,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.345469199120998,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.353721100836992,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.362194698303938,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.370278798043728,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.37883710116148,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.38725670054555,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.395562000572681,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.403557699173689,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.41249629855156,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.420364398509264,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.428812000900507,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.437104098498821,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.445652399212122,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.454023700207472,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.46207920089364,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.470720700919628,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.478804800659418,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.487207099795341,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.495643898844719,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.503751400858164,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.512341499328613,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.520564898848534,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.528750598430634,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.537120297551155,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.545500200241804,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.553730800747871,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.562172200530767,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.57058509811759,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.578968200832605,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.58721299842,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.595544800162315,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.603683598339558,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.612133298069239,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.620328798890114,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.628973998129368,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.637467600405216,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.645665600895882,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.65368489921093,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.662357300519943,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.670417599380016,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.678797099739313,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.68708759918809,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.695506300777197,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.703847900032997,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.712089400738478,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.720541499555111,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.728806599974632,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.737254898995161,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.745486099272966,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.753689799457788,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.762361999601126,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.77043230086565,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.778853200376034,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.787245199084282,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.79539930075407,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.8037238009274,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.81252110004425,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.820427797734737,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.82890810072422,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.837135400623083,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.845656000077724,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.853763900697231,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.862237300723791,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.870382599532604,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.878979999572039,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.88725670054555,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.895499899983406,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.903723500669003,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.912216499447823,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.920345097780228,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.928843300789595,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.937582798302174,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.945549700409174,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.954010501503944,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.962287999689579,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.970760598778725,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.979318797588348,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.9875658005476,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 9.995790999382734,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.004146501421928,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.012424599379301,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.020732499659061,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.02896250039339,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.037369601428509,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.045653197914362,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.054133098572493,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.06242660060525,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.070701498538256,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.07900469750166,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.087315797805786,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.095674701035023,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.10417839884758,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.11248679831624,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.121347099542618,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.129148799926043,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.137405797839165,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.145901300013065,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.154102899134159,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.162516098469496,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.170802000910044,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.179122000932693,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.18745319917798,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.195849098265171,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.20423049852252,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.212496399879456,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.220959797501564,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.229236498475075,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.237484499812126,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.245752397924662,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.254085898399353,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.263005800545216,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.271059099584818,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.279232300817966,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.28748570010066,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.295851100236177,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.30425800010562,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.312538500875235,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.321102600544691,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.329513400793076,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.337468799203634,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.346110600978136,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.354139100760221,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.362542301416397,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.370849099010229,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.379228599369526,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.387415800243616,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.39602879807353,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.404126301407814,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.412477999925613,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.420868501067162,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.429102800786495,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.437731299549341,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.44586170092225,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.454296998679638,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.462516099214554,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.470936201512814,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.479163497686386,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.487436100840569,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.495841100811958,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.504408400505781,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.512474499642849,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.520895197987556,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.529146198183298,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.537851698696613,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.54576189815998,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.554502800107002,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.563012398779392,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.57103119790554,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.579473800957203,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.587535999715328,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.59586239978671,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.604156099259853,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.612538900226355,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.620822500437498,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.629299201071262,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.637504499405622,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.645909398794174,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.654092200100422,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.662529300898314,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.670740600675344,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.679082598537207,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.687798999249935,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.695986397564411,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.70431949943304,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.712631698697805,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.721039600670338,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.72922319918871,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.73768299818039,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.745929699391127,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.754386898130178,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.76283409819007,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.77131750062108,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.779165297746658,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.788086101412773,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.795939598232508,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.804152898490429,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.812770299613476,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.82105639949441,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.829272199422121,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.837666798382998,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.845917597413063,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.854395899921656,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.862578999251127,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.871155600994825,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.879206098616123,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.887968700379133,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.896420698612928,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.904600199311972,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.912768300622702,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.92127250134945,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.929390400648117,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.937933500856161,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.94613379985094,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.954716298729181,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.962733898311853,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.971257198601961,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.979396998882294,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.988282598555088,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 10.996437098830938,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.004529397934675,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.012951098382473,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.021151401102543,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.029625497758389,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.037973798811436,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.046175800263882,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.054447200149298,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.062811400741339,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.071257498115301,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.079374499619007,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.087952300906181,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.09619339928031,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.104859597980976,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.112773399800062,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.121495798230171,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.1295075006783,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.137829799205065,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.14611129835248,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.154630199074745,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.162778798490763,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.171198699623346,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.179389998316765,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.188066199421883,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.196452397853136,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.204633697867393,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.21303839981556,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.221503999084234,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.230047900229692,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.2383131980896,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.247034598141909,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.256611000746489,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.264791700989008,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.273233197629452,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.281962901353836,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.290490500628948,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.298822298645973,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.307425998151302,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.315402500331402,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.323957100510597,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.331952098757029,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.340561799705029,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.348878800868988,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.357116300612688,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.365348897874355,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.373912200331688,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.381958600133657,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.390636000782251,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.398701697587967,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.407518800348043,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.41553669795394,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.423922900110483,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.432118099182844,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.440619699656963,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.448736600577831,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.457515697926283,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.465506099164486,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.473987098783255,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.48243609815836,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.491077098995447,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.499181099236012,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.507831498980522,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.51581810042262,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.524815700948238,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.532397501170635,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.541110098361969,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.549062699079514,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.557552698999643,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.565687499940395,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.574471600353718,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.582412000745535,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.591132801026106,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.599224399775267,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.607769198715687,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.615976199507713,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.624586001038551,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.632493000477552,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.641208499670029,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.649179100990295,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.657556097954512,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.665861498564482,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.674406699836254,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.682754497975111,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.691305801272392,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.699629001319408,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.707962401211262,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.716143298894167,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.725399598479271,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.73356119915843,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.742215897887945,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.750657100230455,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.759090401232243,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.766921900212765,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.77542220056057,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.78350479900837,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.79201240092516,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.800213698297739,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.80884549766779,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.81693910062313,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.825364701449871,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.833676900714636,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.842118099331856,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.850801900029182,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.858700599521399,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.867210298776627,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.875227600336075,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.883587200194597,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.892080899327993,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.900608498603106,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.908781200647354,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.91695399954915,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.92556719854474,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.933494098484516,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.942190699279308,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.950240097939968,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.958974998444319,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.966869298368692,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.975761398673058,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.983541499823332,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 11.99238919839263,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    },
+    {
+      "time": 12.000246599316597,
+      "entry": 6,
+      "stage": 0,
+      "weapon": 0.0,
+      "released": true
+    }
+  ]
+}

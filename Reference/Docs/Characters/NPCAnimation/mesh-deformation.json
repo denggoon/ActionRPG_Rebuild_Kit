@@ -1,0 +1,97 @@
+{
+  "passed": true,
+  "sample_interval_seconds": 0.05,
+  "clips": {
+    "Blacksmith_MaleIdle": {
+      "passed": true,
+      "samples": 61,
+      "stretched_short_edges": 0,
+      "maximum_edge_growth_m": 0.1288329703444292,
+      "worst": null
+    },
+    "Blacksmith_Waving": {
+      "passed": true,
+      "samples": 12,
+      "stretched_short_edges": 0,
+      "maximum_edge_growth_m": 0.16647041913819272,
+      "worst": null
+    },
+    "Blacksmith_Acknowledging": {
+      "passed": true,
+      "samples": 40,
+      "stretched_short_edges": 0,
+      "maximum_edge_growth_m": 0.1328420866380693,
+      "worst": null
+    },
+    "Guard_MaleIdle": {
+      "passed": true,
+      "samples": 61,
+      "stretched_short_edges": 0,
+      "maximum_edge_growth_m": 0.08518989355036488,
+      "worst": null
+    },
+    "Guard_Waving": {
+      "passed": true,
+      "samples": 12,
+      "stretched_short_edges": 0,
+      "maximum_edge_growth_m": 0.08968335105167335,
+      "worst": null
+    },
+    "Guard_Acknowledging": {
+      "passed": true,
+      "samples": 40,
+      "stretched_short_edges": 0,
+      "maximum_edge_growth_m": 0.0926477329206706,
+      "worst": null
+    },
+    "Market_FemaleIdle": {
+      "passed": true,
+      "samples": 121,
+      "stretched_short_edges": 0,
+      "maximum_edge_growth_m": 0.05710498764898626,
+      "worst": null
+    },
+    "Market_Waving": {
+      "passed": true,
+      "samples": 12,
+      "stretched_short_edges": 0,
+      "maximum_edge_growth_m": 0.05688627048961946,
+      "worst": null
+    },
+    "Market_Acknowledging": {
+      "passed": true,
+      "samples": 40,
+      "stretched_short_edges": 0,
+      "maximum_edge_growth_m": 0.05878192413996117,
+      "worst": null
+    },
+    "Innkeeper_MaleIdle": {
+      "passed": true,
+      "samples": 61,
+      "stretched_short_edges": 0,
+      "maximum_edge_growth_m": 0.043335160819507515,
+      "worst": null
+    },
+    "Innkeeper_Waving": {
+      "passed": true,
+      "samples": 12,
+      "stretched_short_edges": 0,
+      "maximum_edge_growth_m": 0.06918370182724341,
+      "worst": null
+    },
+    "Innkeeper_Acknowledging": {
+      "passed": true,
+      "samples": 40,
+      "stretched_short_edges": 0,
+      "maximum_edge_growth_m": 0.04172574423159612,
+      "worst": null
+    },
+    "Child_Sitting": {
+      "passed": true,
+      "samples": 43,
+      "stretched_short_edges": 0,
+      "maximum_edge_growth_m": 0.04943147964068205,
+      "worst": null
+    }
+  }
+}

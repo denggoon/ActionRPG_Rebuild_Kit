@@ -1,0 +1,18 @@
+{
+  "reviewed": "2026-11-05",
+  "scope": "실제 Windows 패키지의 체형별 대기·공격·가드와 캐릭터 선택 화면",
+  "result": "확인한 화면에서 상체 뒤집힘과 재질 누락 없음",
+  "corrected": "3.5등신의 척추 중간 관절이 윗관절보다 높던 배치를 수정하고 별도 골격과 모션을 재생성했다.",
+  "evidence_directory": "Docs/Characters/With/Preview/Packaged",
+  "startup_restore": {
+    "passed": true,
+    "method": "테스트 패키지의 GameUserSettings에 저장한 ProfileId=With_4_3으로 별도 실행",
+    "observed": "시작 후 지상 정지 시점에 플레이어 표현 전환: With_4_3 로그 확인",
+    "log": "Saved/Logs/WithRestoreRuntime.log"
+  },
+  "limitations": [
+    "자동 검사 통과는 모든 지형과 모션의 세부 관통 검증을 뜻하지 않는다.",
+    "선택 화면은 체형 비교용 고정 카툰 재질을 사용한다.",
+    "새 재구축 키트의 독립 컴파일·패키징은 이번 검증에 포함하지 않았다."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "fall_to_jump_start": true,
+  "log": "Saved/Logs/InertializationFinalPlay.log",
+  "editor_build": "성공",
+  "inertialization_error_count": 0,
+  "windows_game_build": "성공",
+  "play_passed": true,
+  "crash_error_count": 0,
+  "double_jump": true
+}

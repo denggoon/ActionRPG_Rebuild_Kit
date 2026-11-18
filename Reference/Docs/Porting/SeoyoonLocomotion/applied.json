@@ -1,0 +1,65 @@
+{
+  "abp": "/Game/Characters/Seoyoon/Locomotion/ABP_SeoyoonLocomotion.ABP_SeoyoonLocomotion",
+  "mesh": "/Game/Characters/Seoyoon/SecondaryMotion/Seoyoon_SecondaryMotion/SkeletalMeshes/Seoyoon_SecondaryMotion.Seoyoon_SecondaryMotion",
+  "skeleton": "/Game/Ported/TestLevel/RunLoopRepair/Seoyoon_RunLoop/SkeletalMeshes/Seoyoon_RunLoop_Skeleton.Seoyoon_RunLoop_Skeleton",
+  "definitions": [
+    [
+      "Idle",
+      "Idle",
+      0.0,
+      8.333333,
+      1.0,
+      false
+    ],
+    [
+      "Walking",
+      "Walk",
+      0.0,
+      0.9666666,
+      1.0,
+      false
+    ],
+    [
+      "Running",
+      "Run",
+      0.0,
+      0.6999999,
+      1.0,
+      false
+    ],
+    [
+      "Jump",
+      "JumpStart",
+      0.2,
+      0.8,
+      1.6,
+      false
+    ],
+    [
+      "Jump",
+      "Fall",
+      0.8,
+      0.8,
+      1.0,
+      true
+    ],
+    [
+      "Jump",
+      "Landing",
+      1.0666666,
+      1.6666666,
+      1.4,
+      false
+    ]
+  ],
+  "clips": [
+    "/Game/Characters/Seoyoon/Locomotion/Animations/A_Seoyoon_Idle",
+    "/Game/Characters/Seoyoon/Locomotion/Animations/A_Seoyoon_Walk",
+    "/Game/Characters/Seoyoon/Locomotion/Animations/A_Seoyoon_Run",
+    "/Game/Characters/Seoyoon/Locomotion/Animations/A_Seoyoon_JumpStart",
+    "/Game/Characters/Seoyoon/Locomotion/Animations/A_Seoyoon_Fall",
+    "/Game/Characters/Seoyoon/Locomotion/Animations/A_Seoyoon_Landing"
+  ],
+  "fall_method": "오른쪽 무릎을 과도하게 접지 않는 원본 0.8초 자세를 유지하고 도약 끝 자세와 일치시킨다.",
+  "jump_physics": "기존 CharacterMovement 높이·공중 조작·2단 점프 유지"
+}

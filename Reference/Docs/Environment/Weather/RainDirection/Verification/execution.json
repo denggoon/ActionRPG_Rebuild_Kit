@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "date": "2026-10-27T22:08:04",
+  "executable_sha256": "0B30C2A2129DEDA206446E4EB56A06151F155721A685D5516E2261F1B998BEDE",
+  "gpu_checks": 18,
+  "direction_checks": 64,
+  "max_angle_error_degrees": 0.0057465213974949745,
+  "max_error_cm": 0.011131548731373694,
+  "movement_stages": 7,
+  "captures": 7
+}

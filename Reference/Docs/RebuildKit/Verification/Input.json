@@ -1,0 +1,161 @@
+{
+	"passed": true,
+	"checks": [
+		{
+			"passed": true,
+			"label": "입력 에셋과 도움말의 F2·F3 연결",
+			"camera": "사용자 설정 · 넓은 사선",
+			"focus": "SViewport"
+		},
+		{
+			"passed": true,
+			"label": "T의 기존 화풍 매핑 제거",
+			"camera": "사용자 설정 · 넓은 사선",
+			"focus": "SViewport"
+		},
+		{
+			"passed": true,
+			"label": "Shift 구르기 매핑 유지",
+			"camera": "사용자 설정 · 넓은 사선",
+			"focus": "SViewport"
+		},
+		{
+			"passed": true,
+			"label": "실제 F2 입력으로 다음 아트풍 전환",
+			"camera": "사용자 설정 · 넓은 사선",
+			"focus": "SViewport"
+		},
+		{
+			"passed": true,
+			"label": "F2 유지·키 반복 입력은 추가 전환하지 않음",
+			"camera": "사용자 설정 · 넓은 사선",
+			"focus": "SViewport"
+		},
+		{
+			"passed": true,
+			"label": "실제 F3 입력으로 다음 카메라 전환",
+			"camera": "기존 카메라 · 탐험",
+			"focus": "SViewport"
+		},
+		{
+			"passed": true,
+			"label": "F3 유지·키 반복 입력은 추가 전환하지 않음",
+			"camera": "기존 카메라 · 탐험",
+			"focus": "SViewport"
+		},
+		{
+			"passed": true,
+			"label": "T 입력으로 아트풍이 바뀌지 않음",
+			"camera": "기존 카메라 · 탐험",
+			"focus": "SViewport"
+		},
+		{
+			"passed": true,
+			"label": "다시 누르면 다음 카메라로 한 칸 전환",
+			"camera": "참고 영상 · 높은 사선",
+			"focus": "SViewport"
+		},
+		{
+			"passed": true,
+			"label": "프리셋 전환이 구르기를 실행하지 않음",
+			"camera": "참고 영상 · 높은 사선",
+			"focus": "SViewport"
+		},
+		{
+			"passed": true,
+			"label": "순환 목록에 사용자 카메라 추가",
+			"camera": "카메라 순환 검사",
+			"focus": "SViewport"
+		},
+		{
+			"passed": true,
+			"label": "사용자 마지막 카메라 다음은 첫 프리셋",
+			"camera": "사용자 설정 · 넓은 사선",
+			"focus": "SViewport"
+		},
+		{
+			"passed": true,
+			"label": "사용자 항목을 포함한 전체 카메라 목록 한 바퀴 순환",
+			"camera": "사용자 설정 · 넓은 사선",
+			"focus": "SViewport"
+		},
+		{
+			"passed": true,
+			"label": "순환 뒤 카메라 미저장 편집값 보존",
+			"camera": "기존 카메라 · 탐험 · 조정됨",
+			"focus": "SViewport"
+		},
+		{
+			"passed": true,
+			"label": "사용자 카메라 편집값과 상태 표시도 순환 후 복원",
+			"camera": "카메라 순환 검사 · 조정됨",
+			"focus": "SViewport"
+		},
+		{
+			"passed": true,
+			"label": "순환 목록에 사용자 아트풍 추가",
+			"camera": "사용자 설정 · 넓은 사선",
+			"focus": "SViewport"
+		},
+		{
+			"passed": true,
+			"label": "F2가 기본 제공 마지막 다음에 사용자 아트풍 선택",
+			"camera": "사용자 설정 · 넓은 사선",
+			"focus": "SViewport"
+		},
+		{
+			"passed": true,
+			"label": "사용자 마지막 아트풍 다음은 첫 프리셋",
+			"camera": "사용자 설정 · 넓은 사선",
+			"focus": "SViewport"
+		},
+		{
+			"passed": true,
+			"label": "사용자 항목을 포함한 전체 아트풍 목록 한 바퀴 순환",
+			"camera": "사용자 설정 · 넓은 사선",
+			"focus": "SViewport"
+		},
+		{
+			"passed": true,
+			"label": "기본 제공 아트풍의 미저장 조정값 유지",
+			"camera": "사용자 설정 · 넓은 사선",
+			"focus": "SViewport"
+		},
+		{
+			"passed": true,
+			"label": "사용자 아트풍 미저장 편집값 유지",
+			"camera": "사용자 설정 · 넓은 사선",
+			"focus": "SViewport"
+		},
+		{
+			"passed": true,
+			"label": "실제 프리셋 이름 입력창이 텍스트 입력 소유",
+			"camera": "사용자 설정 · 넓은 사선",
+			"focus": "SEditableText"
+		},
+		{
+			"passed": true,
+			"label": "이름 입력 중 F2·F3 전환 차단",
+			"camera": "사용자 설정 · 넓은 사선",
+			"focus": "SEditableText"
+		},
+		{
+			"passed": true,
+			"label": "콘솔 입력 중 F2·F3 전환 차단",
+			"camera": "사용자 설정 · 넓은 사선",
+			"focus": "SViewport"
+		},
+		{
+			"passed": true,
+			"label": "편집·콘솔 종료 후 두 단축키 입력 복귀",
+			"camera": "기존 카메라 · 탐험 · 조정됨",
+			"focus": "SViewport"
+		},
+		{
+			"passed": true,
+			"label": "상단 두 줄 상태 표시가 단축키 선택과 일치",
+			"camera": "기존 카메라 · 탐험 · 조정됨",
+			"focus": "SViewport"
+		}
+	]
+}

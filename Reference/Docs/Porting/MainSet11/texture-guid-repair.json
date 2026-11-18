@@ -1,0 +1,22 @@
+[
+  {
+    "path": "/Game/Backgrounds/MainSet11/MeshyImports/castle-gateA/Meshy_Model_Import0004_Roughness.Meshy_Model_Import0004_Roughness",
+    "previous_guid": "EE9934244284379E600F468EC783B72E",
+    "new_guid": "7C0ED57E4F73630590F925AA1CE9FCED"
+  },
+  {
+    "path": "/Game/Backgrounds/MainSet11/MeshyImports/castle-gateA/Meshy_Model_Import0004_Normal.Meshy_Model_Import0004_Normal",
+    "previous_guid": "D1991A4C421576463DA21EA413DC06E6",
+    "new_guid": "805C2DF24EDF0A6883732A844F977246"
+  },
+  {
+    "path": "/Game/Backgrounds/MainSet11/MeshyImports/castle-gateA/Meshy_Model_Import0004_Metallic.Meshy_Model_Import0004_Metallic",
+    "previous_guid": "62DBE6864BB15E5DBA346AB5944169DF",
+    "new_guid": "076EE99D4B42129EAE22C48E518286B2"
+  },
+  {
+    "path": "/Game/Backgrounds/MainSet11/MeshyImports/castle-gateA/Meshy_Model_Import0004_BaseColor.Meshy_Model_Import0004_BaseColor",
+    "previous_guid": "EF0E993849DFCC7CCB1E2F8A4C29E3DE",
+    "new_guid": "64D79D09443FAD6ABC8998B7C02BB620"
+  }
+]

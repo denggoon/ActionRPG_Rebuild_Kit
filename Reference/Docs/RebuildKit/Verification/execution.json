@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "date": "2026-11-03T17:55:12.2101624+09:00",
+  "executable_sha256": "0C5B5ABB3845A8B2B0D62FD326002C7FD8ACE4B670B923D9576FBE34721D306C",
+  "cases": [
+    {
+      "name": "Camera",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "Input",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "Guard",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "name": "Graphics",
+      "passed": true,
+      "exit_code": 0
+    }
+  ]
+}

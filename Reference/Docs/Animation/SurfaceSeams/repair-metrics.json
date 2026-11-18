@@ -1,0 +1,927 @@
+{
+  "changed_vertices": 63870,
+  "original_weight_candidates": 597693,
+  "unified_vertices": 0,
+  "tested_poses": 130,
+  "reference_alignment_error_m": 5.031226919111065e-07,
+  "geometry_unchanged": true,
+  "uv_unchanged": true,
+  "max_before_gap_cm": 36.921327114105225,
+  "max_after_gap_cm": 0.0,
+  "max_before_edge_stretch": 195.9640655517578,
+  "max_after_edge_stretch": 7.404692649841309,
+  "poses": [
+    {
+      "pose": "A_Seoyoon_Fall:0.0",
+      "before_gap_cm": 11.593567132949829,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 120.66268920898438,
+      "after_edge_stretch": 2.3407750129699707
+    },
+    {
+      "pose": "A_Seoyoon_Fall:0.25",
+      "before_gap_cm": 11.593567132949829,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 120.66268920898438,
+      "after_edge_stretch": 2.3407750129699707
+    },
+    {
+      "pose": "A_Seoyoon_Fall:0.5",
+      "before_gap_cm": 11.593567132949829,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 120.66268920898438,
+      "after_edge_stretch": 2.3407750129699707
+    },
+    {
+      "pose": "A_Seoyoon_Fall:0.75",
+      "before_gap_cm": 11.593567132949829,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 120.66268920898438,
+      "after_edge_stretch": 2.3407750129699707
+    },
+    {
+      "pose": "A_Seoyoon_Fall:1.0",
+      "before_gap_cm": 11.593567132949829,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 120.66268920898438,
+      "after_edge_stretch": 2.3407750129699707
+    },
+    {
+      "pose": "A_Seoyoon_Idle:0.0",
+      "before_gap_cm": 5.498900413513184,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 37.48297119140625,
+      "after_edge_stretch": 1.6763426065444946
+    },
+    {
+      "pose": "A_Seoyoon_Idle:0.25",
+      "before_gap_cm": 5.566388964653015,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 37.3926887512207,
+      "after_edge_stretch": 1.6352345943450928
+    },
+    {
+      "pose": "A_Seoyoon_Idle:0.5",
+      "before_gap_cm": 5.510814189910889,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 37.69173812866211,
+      "after_edge_stretch": 1.681279182434082
+    },
+    {
+      "pose": "A_Seoyoon_Idle:0.75",
+      "before_gap_cm": 5.595238208770752,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 37.44245147705078,
+      "after_edge_stretch": 1.6392017602920532
+    },
+    {
+      "pose": "A_Seoyoon_Idle:1.0",
+      "before_gap_cm": 5.499127507209778,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 37.45552444458008,
+      "after_edge_stretch": 1.6753801107406616
+    },
+    {
+      "pose": "A_Seoyoon_JumpStart:0.0",
+      "before_gap_cm": 12.565354108810425,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 106.640625,
+      "after_edge_stretch": 2.857085704803467
+    },
+    {
+      "pose": "A_Seoyoon_JumpStart:0.25",
+      "before_gap_cm": 17.979354858398438,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 161.04624938964844,
+      "after_edge_stretch": 3.112403392791748
+    },
+    {
+      "pose": "A_Seoyoon_JumpStart:0.5",
+      "before_gap_cm": 16.204739809036255,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 137.9857177734375,
+      "after_edge_stretch": 2.5439398288726807
+    },
+    {
+      "pose": "A_Seoyoon_JumpStart:0.75",
+      "before_gap_cm": 14.689645767211914,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 126.97208404541016,
+      "after_edge_stretch": 1.956272840499878
+    },
+    {
+      "pose": "A_Seoyoon_JumpStart:1.0",
+      "before_gap_cm": 11.593567132949829,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 120.66268920898438,
+      "after_edge_stretch": 2.3407750129699707
+    },
+    {
+      "pose": "A_Seoyoon_Landing:0.0",
+      "before_gap_cm": 13.419854640960693,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 80.40331268310547,
+      "after_edge_stretch": 2.5523016452789307
+    },
+    {
+      "pose": "A_Seoyoon_Landing:0.25",
+      "before_gap_cm": 11.014313697814941,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 51.23577880859375,
+      "after_edge_stretch": 2.267200231552124
+    },
+    {
+      "pose": "A_Seoyoon_Landing:0.5",
+      "before_gap_cm": 7.84528374671936,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 37.11627197265625,
+      "after_edge_stretch": 1.8724443912506104
+    },
+    {
+      "pose": "A_Seoyoon_Landing:0.75",
+      "before_gap_cm": 5.734308958053589,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 36.5906867980957,
+      "after_edge_stretch": 1.684156060218811
+    },
+    {
+      "pose": "A_Seoyoon_Landing:1.0",
+      "before_gap_cm": 5.498904585838318,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 37.48297882080078,
+      "after_edge_stretch": 1.6763426065444946
+    },
+    {
+      "pose": "A_Seoyoon_Run:0.0",
+      "before_gap_cm": 11.683744192123413,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 103.67124938964844,
+      "after_edge_stretch": 2.306786060333252
+    },
+    {
+      "pose": "A_Seoyoon_Run:0.25",
+      "before_gap_cm": 13.030906915664673,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 106.40158081054688,
+      "after_edge_stretch": 2.448998212814331
+    },
+    {
+      "pose": "A_Seoyoon_Run:0.5",
+      "before_gap_cm": 12.299078702926636,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 71.77694702148438,
+      "after_edge_stretch": 1.9941275119781494
+    },
+    {
+      "pose": "A_Seoyoon_Run:0.75",
+      "before_gap_cm": 11.90320611000061,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 63.772850036621094,
+      "after_edge_stretch": 2.7444252967834473
+    },
+    {
+      "pose": "A_Seoyoon_Run:1.0",
+      "before_gap_cm": 11.68373703956604,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 103.67169189453125,
+      "after_edge_stretch": 2.3068175315856934
+    },
+    {
+      "pose": "A_Seoyoon_Walk:0.0",
+      "before_gap_cm": 7.475249171257019,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 52.045169830322266,
+      "after_edge_stretch": 1.8263884782791138
+    },
+    {
+      "pose": "A_Seoyoon_Walk:0.25",
+      "before_gap_cm": 7.241249084472656,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 75.5405044555664,
+      "after_edge_stretch": 2.081376552581787
+    },
+    {
+      "pose": "A_Seoyoon_Walk:0.5",
+      "before_gap_cm": 7.1808576583862305,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 39.17778015136719,
+      "after_edge_stretch": 1.7564688920974731
+    },
+    {
+      "pose": "A_Seoyoon_Walk:0.75",
+      "before_gap_cm": 9.240793585777283,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 56.048519134521484,
+      "after_edge_stretch": 2.7785511016845703
+    },
+    {
+      "pose": "A_Seoyoon_Walk:1.0",
+      "before_gap_cm": 7.475234866142273,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 52.045135498046875,
+      "after_edge_stretch": 1.8263882398605347
+    },
+    {
+      "pose": "A_Seoyoon_Bashful:0.0",
+      "before_gap_cm": 5.498904585838318,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 37.48297882080078,
+      "after_edge_stretch": 1.6763426065444946
+    },
+    {
+      "pose": "A_Seoyoon_Bashful:0.25",
+      "before_gap_cm": 11.555323600769043,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 69.58587646484375,
+      "after_edge_stretch": 2.066321849822998
+    },
+    {
+      "pose": "A_Seoyoon_Bashful:0.5",
+      "before_gap_cm": 9.351199269294739,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 74.13882446289062,
+      "after_edge_stretch": 2.0539746284484863
+    },
+    {
+      "pose": "A_Seoyoon_Bashful:0.75",
+      "before_gap_cm": 11.767648458480835,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 70.96826171875,
+      "after_edge_stretch": 2.005575180053711
+    },
+    {
+      "pose": "A_Seoyoon_Bashful:1.0",
+      "before_gap_cm": 5.498904585838318,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 37.48297882080078,
+      "after_edge_stretch": 1.6763426065444946
+    },
+    {
+      "pose": "A_Seoyoon_DwarfIdle:0.0",
+      "before_gap_cm": 5.498904585838318,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 37.48297882080078,
+      "after_edge_stretch": 1.6763426065444946
+    },
+    {
+      "pose": "A_Seoyoon_DwarfIdle:0.25",
+      "before_gap_cm": 7.60529100894928,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 46.341793060302734,
+      "after_edge_stretch": 2.06636905670166
+    },
+    {
+      "pose": "A_Seoyoon_DwarfIdle:0.5",
+      "before_gap_cm": 8.377350568771362,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 46.656917572021484,
+      "after_edge_stretch": 2.226315498352051
+    },
+    {
+      "pose": "A_Seoyoon_DwarfIdle:0.75",
+      "before_gap_cm": 9.76487934589386,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 50.103233337402344,
+      "after_edge_stretch": 2.1927692890167236
+    },
+    {
+      "pose": "A_Seoyoon_DwarfIdle:1.0",
+      "before_gap_cm": 5.498904585838318,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 37.48297882080078,
+      "after_edge_stretch": 1.6763426065444946
+    },
+    {
+      "pose": "A_Seoyoon_DwarfIdleOne:0.0",
+      "before_gap_cm": 5.498904585838318,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 37.48297882080078,
+      "after_edge_stretch": 1.6763426065444946
+    },
+    {
+      "pose": "A_Seoyoon_DwarfIdleOne:0.25",
+      "before_gap_cm": 17.074294090270996,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 105.13420867919922,
+      "after_edge_stretch": 4.399684906005859
+    },
+    {
+      "pose": "A_Seoyoon_DwarfIdleOne:0.5",
+      "before_gap_cm": 9.443878531455994,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 58.22248077392578,
+      "after_edge_stretch": 2.228710651397705
+    },
+    {
+      "pose": "A_Seoyoon_DwarfIdleOne:0.75",
+      "before_gap_cm": 9.637760519981384,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 44.7115364074707,
+      "after_edge_stretch": 1.9802789688110352
+    },
+    {
+      "pose": "A_Seoyoon_DwarfIdleOne:1.0",
+      "before_gap_cm": 5.498904585838318,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 37.48297882080078,
+      "after_edge_stretch": 1.6763426065444946
+    },
+    {
+      "pose": "A_Seoyoon_DwarfIdleTwo:0.0",
+      "before_gap_cm": 5.498904585838318,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 37.48297882080078,
+      "after_edge_stretch": 1.6763426065444946
+    },
+    {
+      "pose": "A_Seoyoon_DwarfIdleTwo:0.25",
+      "before_gap_cm": 9.15625810623169,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 40.416290283203125,
+      "after_edge_stretch": 2.5012242794036865
+    },
+    {
+      "pose": "A_Seoyoon_DwarfIdleTwo:0.5",
+      "before_gap_cm": 8.445259928703308,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 42.56479263305664,
+      "after_edge_stretch": 2.233729600906372
+    },
+    {
+      "pose": "A_Seoyoon_DwarfIdleTwo:0.75",
+      "before_gap_cm": 8.210748434066772,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 43.57815170288086,
+      "after_edge_stretch": 2.2047436237335205
+    },
+    {
+      "pose": "A_Seoyoon_DwarfIdleTwo:1.0",
+      "before_gap_cm": 5.498904585838318,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 37.48297882080078,
+      "after_edge_stretch": 1.6763426065444946
+    },
+    {
+      "pose": "A_Seoyoon_Happy:0.0",
+      "before_gap_cm": 5.498904585838318,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 37.48297882080078,
+      "after_edge_stretch": 1.6763426065444946
+    },
+    {
+      "pose": "A_Seoyoon_Happy:0.25",
+      "before_gap_cm": 7.102211117744446,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 52.317283630371094,
+      "after_edge_stretch": 2.171938419342041
+    },
+    {
+      "pose": "A_Seoyoon_Happy:0.5",
+      "before_gap_cm": 8.673126697540283,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 50.93335723876953,
+      "after_edge_stretch": 2.8052282333374023
+    },
+    {
+      "pose": "A_Seoyoon_Happy:0.75",
+      "before_gap_cm": 16.060678958892822,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 98.46582794189453,
+      "after_edge_stretch": 3.3838109970092773
+    },
+    {
+      "pose": "A_Seoyoon_Happy:1.0",
+      "before_gap_cm": 5.498904585838318,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 37.48297882080078,
+      "after_edge_stretch": 1.6763426065444946
+    },
+    {
+      "pose": "A_Seoyoon_AirSlamHold:0.0",
+      "before_gap_cm": 27.90623188018799,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 185.27943420410156,
+      "after_edge_stretch": 5.844247341156006
+    },
+    {
+      "pose": "A_Seoyoon_AirSlamHold:0.25",
+      "before_gap_cm": 27.90623188018799,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 185.27943420410156,
+      "after_edge_stretch": 5.844247341156006
+    },
+    {
+      "pose": "A_Seoyoon_AirSlamHold:0.5",
+      "before_gap_cm": 27.90623188018799,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 185.27943420410156,
+      "after_edge_stretch": 5.844247341156006
+    },
+    {
+      "pose": "A_Seoyoon_AirSlamHold:0.75",
+      "before_gap_cm": 27.90623188018799,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 185.27943420410156,
+      "after_edge_stretch": 5.844247341156006
+    },
+    {
+      "pose": "A_Seoyoon_AirSlamHold:1.0",
+      "before_gap_cm": 27.90623188018799,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 185.27943420410156,
+      "after_edge_stretch": 5.844247341156006
+    },
+    {
+      "pose": "A_Seoyoon_AirSlamRaise:0.0",
+      "before_gap_cm": 20.725693702697754,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 102.61802673339844,
+      "after_edge_stretch": 3.278517961502075
+    },
+    {
+      "pose": "A_Seoyoon_AirSlamRaise:0.25",
+      "before_gap_cm": 17.818130254745483,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 101.53318786621094,
+      "after_edge_stretch": 3.086780071258545
+    },
+    {
+      "pose": "A_Seoyoon_AirSlamRaise:0.5",
+      "before_gap_cm": 22.96245574951172,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 112.2857437133789,
+      "after_edge_stretch": 4.562012195587158
+    },
+    {
+      "pose": "A_Seoyoon_AirSlamRaise:0.75",
+      "before_gap_cm": 27.94609785079956,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 145.09259033203125,
+      "after_edge_stretch": 5.600931167602539
+    },
+    {
+      "pose": "A_Seoyoon_AirSlamRaise:1.0",
+      "before_gap_cm": 30.02751588821411,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 142.27525329589844,
+      "after_edge_stretch": 5.226841926574707
+    },
+    {
+      "pose": "A_Seoyoon_AirSlamStrike:0.0",
+      "before_gap_cm": 30.239920616149902,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 131.75270080566406,
+      "after_edge_stretch": 4.574947357177734
+    },
+    {
+      "pose": "A_Seoyoon_AirSlamStrike:0.25",
+      "before_gap_cm": 33.919289112091064,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 116.54609680175781,
+      "after_edge_stretch": 4.282476425170898
+    },
+    {
+      "pose": "A_Seoyoon_AirSlamStrike:0.5",
+      "before_gap_cm": 36.921327114105225,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 133.80345153808594,
+      "after_edge_stretch": 4.528776168823242
+    },
+    {
+      "pose": "A_Seoyoon_AirSlamStrike:0.75",
+      "before_gap_cm": 22.41023540496826,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 141.0828857421875,
+      "after_edge_stretch": 4.474931240081787
+    },
+    {
+      "pose": "A_Seoyoon_AirSlamStrike:1.0",
+      "before_gap_cm": 27.90623188018799,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 185.27943420410156,
+      "after_edge_stretch": 5.844247341156006
+    },
+    {
+      "pose": "A_Seoyoon_Attack1:0.0",
+      "before_gap_cm": 16.6335928440094,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 99.61592102050781,
+      "after_edge_stretch": 3.9574270248413086
+    },
+    {
+      "pose": "A_Seoyoon_Attack1:0.25",
+      "before_gap_cm": 19.411613941192627,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 116.21233367919922,
+      "after_edge_stretch": 4.286569595336914
+    },
+    {
+      "pose": "A_Seoyoon_Attack1:0.5",
+      "before_gap_cm": 21.591942310333252,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 129.2401885986328,
+      "after_edge_stretch": 4.716342449188232
+    },
+    {
+      "pose": "A_Seoyoon_Attack1:0.75",
+      "before_gap_cm": 11.304770708084106,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 86.13735961914062,
+      "after_edge_stretch": 2.863539457321167
+    },
+    {
+      "pose": "A_Seoyoon_Attack1:1.0",
+      "before_gap_cm": 23.853304386138916,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 141.1738739013672,
+      "after_edge_stretch": 4.86007022857666
+    },
+    {
+      "pose": "A_Seoyoon_Attack2:0.0",
+      "before_gap_cm": 23.853304386138916,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 141.1738739013672,
+      "after_edge_stretch": 4.86007022857666
+    },
+    {
+      "pose": "A_Seoyoon_Attack2:0.25",
+      "before_gap_cm": 20.488476753234863,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 77.09661102294922,
+      "after_edge_stretch": 3.90012526512146
+    },
+    {
+      "pose": "A_Seoyoon_Attack2:0.5",
+      "before_gap_cm": 23.878233432769775,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 126.24910736083984,
+      "after_edge_stretch": 5.796986103057861
+    },
+    {
+      "pose": "A_Seoyoon_Attack2:0.75",
+      "before_gap_cm": 16.093803644180298,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 123.50556945800781,
+      "after_edge_stretch": 4.139427661895752
+    },
+    {
+      "pose": "A_Seoyoon_Attack2:1.0",
+      "before_gap_cm": 24.736835956573486,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 167.26510620117188,
+      "after_edge_stretch": 6.103717803955078
+    },
+    {
+      "pose": "A_Seoyoon_Attack3:0.0",
+      "before_gap_cm": 15.156357288360596,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 123.4326171875,
+      "after_edge_stretch": 4.26224946975708
+    },
+    {
+      "pose": "A_Seoyoon_Attack3:0.25",
+      "before_gap_cm": 27.132606506347656,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 154.87716674804688,
+      "after_edge_stretch": 6.740270614624023
+    },
+    {
+      "pose": "A_Seoyoon_Attack3:0.5",
+      "before_gap_cm": 30.563108921051025,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 183.0268096923828,
+      "after_edge_stretch": 6.647332191467285
+    },
+    {
+      "pose": "A_Seoyoon_Attack3:0.75",
+      "before_gap_cm": 21.29530429840088,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 120.0557861328125,
+      "after_edge_stretch": 4.952540397644043
+    },
+    {
+      "pose": "A_Seoyoon_Attack3:1.0",
+      "before_gap_cm": 13.316916227340698,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 82.41410827636719,
+      "after_edge_stretch": 2.386465311050415
+    },
+    {
+      "pose": "A_Seoyoon_MovingRoll:0.0",
+      "before_gap_cm": 21.92106008529663,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 163.71395874023438,
+      "after_edge_stretch": 4.839831829071045
+    },
+    {
+      "pose": "A_Seoyoon_MovingRoll:0.25",
+      "before_gap_cm": 19.511951208114624,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 174.73585510253906,
+      "after_edge_stretch": 5.659821510314941
+    },
+    {
+      "pose": "A_Seoyoon_MovingRoll:0.5",
+      "before_gap_cm": 21.326589584350586,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 156.5255584716797,
+      "after_edge_stretch": 7.404692649841309
+    },
+    {
+      "pose": "A_Seoyoon_MovingRoll:0.75",
+      "before_gap_cm": 32.7349853515625,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 195.9640655517578,
+      "after_edge_stretch": 7.2096452713012695
+    },
+    {
+      "pose": "A_Seoyoon_MovingRoll:1.0",
+      "before_gap_cm": 18.484190702438354,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 104.71266174316406,
+      "after_edge_stretch": 5.146000862121582
+    },
+    {
+      "pose": "A_Seoyoon_QuickRoll:0.0",
+      "before_gap_cm": 11.694910526275635,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 148.97903442382812,
+      "after_edge_stretch": 3.412013292312622
+    },
+    {
+      "pose": "A_Seoyoon_QuickRoll:0.25",
+      "before_gap_cm": 20.48725128173828,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 136.49354553222656,
+      "after_edge_stretch": 3.4383127689361572
+    },
+    {
+      "pose": "A_Seoyoon_QuickRoll:0.5",
+      "before_gap_cm": 16.440136432647705,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 173.8811492919922,
+      "after_edge_stretch": 5.594330310821533
+    },
+    {
+      "pose": "A_Seoyoon_QuickRoll:0.75",
+      "before_gap_cm": 18.441667556762695,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 119.6866226196289,
+      "after_edge_stretch": 2.83624005317688
+    },
+    {
+      "pose": "A_Seoyoon_QuickRoll:1.0",
+      "before_gap_cm": 13.863379955291748,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 112.97079467773438,
+      "after_edge_stretch": 2.9789719581604004
+    },
+    {
+      "pose": "A_Seoyoon_StepBackward:0.0",
+      "before_gap_cm": 9.17764663696289,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 85.7397232055664,
+      "after_edge_stretch": 2.2627601623535156
+    },
+    {
+      "pose": "A_Seoyoon_StepBackward:0.25",
+      "before_gap_cm": 12.558677196502686,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 85.07501220703125,
+      "after_edge_stretch": 2.5340328216552734
+    },
+    {
+      "pose": "A_Seoyoon_StepBackward:0.5",
+      "before_gap_cm": 11.908222436904907,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 69.36034393310547,
+      "after_edge_stretch": 3.085297107696533
+    },
+    {
+      "pose": "A_Seoyoon_StepBackward:0.75",
+      "before_gap_cm": 10.590224266052246,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 114.31587219238281,
+      "after_edge_stretch": 2.7729315757751465
+    },
+    {
+      "pose": "A_Seoyoon_StepBackward:1.0",
+      "before_gap_cm": 9.652407765388489,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 97.02367401123047,
+      "after_edge_stretch": 2.5739355087280273
+    },
+    {
+      "pose": "A_Seoyoon_StepForward:0.0",
+      "before_gap_cm": 9.1763436794281,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 85.73807525634766,
+      "after_edge_stretch": 2.2624104022979736
+    },
+    {
+      "pose": "A_Seoyoon_StepForward:0.25",
+      "before_gap_cm": 11.83542251586914,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 104.20207214355469,
+      "after_edge_stretch": 2.925128936767578
+    },
+    {
+      "pose": "A_Seoyoon_StepForward:0.5",
+      "before_gap_cm": 12.030973434448242,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 85.11473083496094,
+      "after_edge_stretch": 3.1136505603790283
+    },
+    {
+      "pose": "A_Seoyoon_StepForward:0.75",
+      "before_gap_cm": 9.64826762676239,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 80.02657318115234,
+      "after_edge_stretch": 2.4652607440948486
+    },
+    {
+      "pose": "A_Seoyoon_StepForward:1.0",
+      "before_gap_cm": 9.17607307434082,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 85.73799896240234,
+      "after_edge_stretch": 2.2623696327209473
+    },
+    {
+      "pose": "A_Seoyoon_StepLeft:0.0",
+      "before_gap_cm": 9.177805185317993,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 85.73804473876953,
+      "after_edge_stretch": 2.2626430988311768
+    },
+    {
+      "pose": "A_Seoyoon_StepLeft:0.25",
+      "before_gap_cm": 8.955296874046326,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 115.26093292236328,
+      "after_edge_stretch": 2.159210681915283
+    },
+    {
+      "pose": "A_Seoyoon_StepLeft:0.5",
+      "before_gap_cm": 10.091526508331299,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 118.71922302246094,
+      "after_edge_stretch": 2.3105690479278564
+    },
+    {
+      "pose": "A_Seoyoon_StepLeft:0.75",
+      "before_gap_cm": 10.552366971969604,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 82.68077087402344,
+      "after_edge_stretch": 2.610158681869507
+    },
+    {
+      "pose": "A_Seoyoon_StepLeft:1.0",
+      "before_gap_cm": 9.220091700553894,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 85.7384262084961,
+      "after_edge_stretch": 2.2687273025512695
+    },
+    {
+      "pose": "A_Seoyoon_StepRight:0.0",
+      "before_gap_cm": 9.16863739490509,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 85.73783111572266,
+      "after_edge_stretch": 2.2616004943847656
+    },
+    {
+      "pose": "A_Seoyoon_StepRight:0.25",
+      "before_gap_cm": 16.532543897628784,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 93.71528625488281,
+      "after_edge_stretch": 3.591845750808716
+    },
+    {
+      "pose": "A_Seoyoon_StepRight:0.5",
+      "before_gap_cm": 9.7361421585083,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 89.52662658691406,
+      "after_edge_stretch": 2.1697752475738525
+    },
+    {
+      "pose": "A_Seoyoon_StepRight:0.75",
+      "before_gap_cm": 10.428472757339478,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 115.36509704589844,
+      "after_edge_stretch": 2.3032419681549072
+    },
+    {
+      "pose": "A_Seoyoon_StepRight:1.0",
+      "before_gap_cm": 9.173041582107544,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 85.73774719238281,
+      "after_edge_stretch": 2.2611327171325684
+    },
+    {
+      "pose": "A_Seoyoon_WalkBack:0.0",
+      "before_gap_cm": 14.390521049499512,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 100.64361572265625,
+      "after_edge_stretch": 3.0298571586608887
+    },
+    {
+      "pose": "A_Seoyoon_WalkBack:0.25",
+      "before_gap_cm": 14.696979522705078,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 81.9239501953125,
+      "after_edge_stretch": 2.887021780014038
+    },
+    {
+      "pose": "A_Seoyoon_WalkBack:0.5",
+      "before_gap_cm": 14.160194396972656,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 86.4715576171875,
+      "after_edge_stretch": 2.9669158458709717
+    },
+    {
+      "pose": "A_Seoyoon_WalkBack:0.75",
+      "before_gap_cm": 14.210144281387329,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 86.625,
+      "after_edge_stretch": 3.046527147293091
+    },
+    {
+      "pose": "A_Seoyoon_WalkBack:1.0",
+      "before_gap_cm": 14.401527643203735,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 100.64645385742188,
+      "after_edge_stretch": 3.0304689407348633
+    },
+    {
+      "pose": "A_Seoyoon_WalkLeft:0.0",
+      "before_gap_cm": 11.290677785873413,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 37.13154983520508,
+      "after_edge_stretch": 1.9217370748519897
+    },
+    {
+      "pose": "A_Seoyoon_WalkLeft:0.25",
+      "before_gap_cm": 11.515940427780151,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 74.3865737915039,
+      "after_edge_stretch": 3.1355440616607666
+    },
+    {
+      "pose": "A_Seoyoon_WalkLeft:0.5",
+      "before_gap_cm": 11.267496347427368,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 55.21048355102539,
+      "after_edge_stretch": 2.535400629043579
+    },
+    {
+      "pose": "A_Seoyoon_WalkLeft:0.75",
+      "before_gap_cm": 11.031632423400879,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 49.28914260864258,
+      "after_edge_stretch": 2.1080265045166016
+    },
+    {
+      "pose": "A_Seoyoon_WalkLeft:1.0",
+      "before_gap_cm": 11.290673017501831,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 37.13154602050781,
+      "after_edge_stretch": 1.9217320680618286
+    },
+    {
+      "pose": "A_Seoyoon_WalkRight:0.0",
+      "before_gap_cm": 9.178315997123718,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 47.0455207824707,
+      "after_edge_stretch": 2.929769992828369
+    },
+    {
+      "pose": "A_Seoyoon_WalkRight:0.25",
+      "before_gap_cm": 8.951241970062256,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 74.2100830078125,
+      "after_edge_stretch": 2.074629545211792
+    },
+    {
+      "pose": "A_Seoyoon_WalkRight:0.5",
+      "before_gap_cm": 8.9725923538208,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 33.425506591796875,
+      "after_edge_stretch": 2.154099702835083
+    },
+    {
+      "pose": "A_Seoyoon_WalkRight:0.75",
+      "before_gap_cm": 10.039016008377075,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 60.6575927734375,
+      "after_edge_stretch": 3.8012242317199707
+    },
+    {
+      "pose": "A_Seoyoon_WalkRight:1.0",
+      "before_gap_cm": 9.178305268287659,
+      "after_gap_cm": 0.0,
+      "before_edge_stretch": 47.04544448852539,
+      "after_edge_stretch": 2.929738759994507
+    }
+  ],
+  "protected_back_hair_vertices": 3890,
+  "back_hair_weights_unchanged": true
+}

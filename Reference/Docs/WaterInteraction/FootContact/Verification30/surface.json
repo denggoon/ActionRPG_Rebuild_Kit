@@ -1,0 +1,136 @@
+{
+	"passed": true,
+	"checks": [
+		{
+			"label": "수면 데이터·효과 풀·재질 로딩",
+			"passed": true
+		},
+		{
+			"label": "실제 레벨의 스플라인 수면 추출",
+			"passed": true
+		},
+		{
+			"label": "수면 삼각형 중심과 공간 검색 높이 일치",
+			"passed": true
+		},
+		{
+			"label": "수면 삼각형 중심과 공간 검색 높이 일치",
+			"passed": true
+		},
+		{
+			"label": "수면 삼각형 중심과 공간 검색 높이 일치",
+			"passed": true
+		},
+		{
+			"label": "수면 삼각형 중심과 공간 검색 높이 일치",
+			"passed": true
+		},
+		{
+			"label": "수면 삼각형 중심과 공간 검색 높이 일치",
+			"passed": true
+		},
+		{
+			"label": "수면 삼각형 중심과 공간 검색 높이 일치",
+			"passed": true
+		},
+		{
+			"label": "수면 삼각형 중심과 공간 검색 높이 일치",
+			"passed": true
+		},
+		{
+			"label": "수면 삼각형 중심과 공간 검색 높이 일치",
+			"passed": true
+		},
+		{
+			"label": "수면 삼각형 중심과 공간 검색 높이 일치",
+			"passed": true
+		},
+		{
+			"label": "수면 삼각형 중심과 공간 검색 높이 일치",
+			"passed": true
+		},
+		{
+			"label": "수면 삼각형 중심과 공간 검색 높이 일치",
+			"passed": true
+		},
+		{
+			"label": "수면 삼각형 중심과 공간 검색 높이 일치",
+			"passed": true
+		},
+		{
+			"label": "수면 삼각형 중심과 공간 검색 높이 일치",
+			"passed": true
+		},
+		{
+			"label": "수면 삼각형 중심과 공간 검색 높이 일치",
+			"passed": true
+		},
+		{
+			"label": "수면 삼각형 중심과 공간 검색 높이 일치",
+			"passed": true
+		},
+		{
+			"label": "수면 삼각형 중심과 공간 검색 높이 일치",
+			"passed": true
+		},
+		{
+			"label": "수면 밖 지형을 물로 판정하지 않음",
+			"passed": true
+		},
+		{
+			"label": "깊이 증가에 따른 파문 확대 곡선",
+			"passed": true
+		},
+		{
+			"label": "중간 깊이보다 깊은 물에서는 높은 물방울 제한",
+			"passed": true
+		},
+		{
+			"label": "깊이 보정 끄기",
+			"passed": true
+		},
+		{
+			"label": "깊이 영향도 0은 기본 반응 유지",
+			"passed": true
+		},
+		{
+			"label": "실제로 걸을 수 있는 얕은 물 지점 검색",
+			"passed": true
+		},
+		{
+			"label": "수면 잔물결과 물방울 생성",
+			"passed": true
+		},
+		{
+			"label": "효과 풀의 인스턴스 수 상한",
+			"passed": true
+		},
+		{
+			"label": "발걸음 강도 0에서 발 효과 제외",
+			"passed": true
+		},
+		{
+			"label": "착지 강도 0에서 착지 효과 제외",
+			"passed": true
+		},
+		{
+			"label": "캐릭터 물 반응 끄기",
+			"passed": true
+		},
+		{
+			"label": "전체 수면 반응 끄기",
+			"passed": true
+		},
+		{
+			"label": "물튀김 강도 0이면 캐릭터 효과 생성하지 않음",
+			"passed": true
+		},
+		{
+			"label": "효과 해제 시 남은 물방울 정리",
+			"passed": true
+		}
+	],
+	"sources": 19,
+	"triangles": 1520,
+	"grid_cells": 628
+}

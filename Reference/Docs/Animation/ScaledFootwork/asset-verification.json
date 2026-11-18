@@ -1,0 +1,54 @@
+{
+  "passed": true,
+  "clips": [
+    {
+      "clip": "/Game/Characters/Seoyoon/Locomotion/Animations/A_Seoyoon_Idle",
+      "foot_drift_world_cm": 0,
+      "leg_length_change_cm": 0.0,
+      "arm_motion_degrees": 9.653797627608096,
+      "passed": true
+    },
+    {
+      "clip": "/Game/Characters/Seoyoon/Locomotion/Animations/A_Seoyoon_Landing",
+      "foot_drift_world_cm": 7.503669616451947e-05,
+      "leg_length_change_cm": 7.815970093361102e-14,
+      "arm_motion_degrees": 53.42189532104244,
+      "passed": true
+    },
+    {
+      "clip": "/Game/Characters/Seoyoon/IdleVariations/Animations/A_Seoyoon_DwarfIdle",
+      "foot_drift_world_cm": 0,
+      "leg_length_change_cm": 0.0,
+      "arm_motion_degrees": 25.922793770717394,
+      "passed": true
+    },
+    {
+      "clip": "/Game/Characters/Seoyoon/IdleVariations/Animations/A_Seoyoon_DwarfIdleOne",
+      "foot_drift_world_cm": 0,
+      "leg_length_change_cm": 0.0,
+      "arm_motion_degrees": 99.54568488615948,
+      "passed": true
+    },
+    {
+      "clip": "/Game/Characters/Seoyoon/IdleVariations/Animations/A_Seoyoon_DwarfIdleTwo",
+      "foot_drift_world_cm": 0,
+      "leg_length_change_cm": 0.0,
+      "arm_motion_degrees": 61.96437930533223,
+      "passed": true
+    },
+    {
+      "clip": "/Game/Characters/Seoyoon/IdleVariations/Animations/A_Seoyoon_Happy",
+      "foot_drift_world_cm": 0,
+      "leg_length_change_cm": 0.0,
+      "arm_motion_degrees": 47.12848365829096,
+      "passed": true
+    },
+    {
+      "clip": "/Game/Characters/Seoyoon/IdleVariations/Animations/A_Seoyoon_Bashful",
+      "foot_drift_world_cm": 0,
+      "leg_length_change_cm": 0.0,
+      "arm_motion_degrees": 59.9430103621955,
+      "passed": true
+    }
+  ]
+}

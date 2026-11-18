@@ -1,0 +1,321 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "case": 0,
+      "name": "StaticMeshActor_38/corner-watchtower-3d_Import0005/0/-1",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "case": 1,
+      "name": "StaticMeshActor_38/corner-watchtower-3d_Import0005/0/1",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "case": 2,
+      "name": "StaticMeshActor_38/corner-watchtower-3d_Import0005/1/-1",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "case": 3,
+      "name": "StaticMeshActor_38/corner-watchtower-3d_Import0005/1/1",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "case": 4,
+      "name": "StaticMeshActor_38/corner-watchtower-3d_Import0005/2/-1",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "case": 5,
+      "name": "StaticMeshActor_38/corner-watchtower-3d_Import0005/2/1",
+      "before": 1,
+      "after": 0
+    },
+    {
+      "case": 6,
+      "name": "StaticMeshActor_38/corner-watchtower-3d_Import0005/3/-1",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "case": 7,
+      "name": "StaticMeshActor_38/corner-watchtower-3d_Import0005/3/1",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "case": 8,
+      "name": "StaticMeshActor_45/fortress-tower-3d_Import0002/0/-1",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "case": 9,
+      "name": "StaticMeshActor_45/fortress-tower-3d_Import0002/0/1",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "case": 10,
+      "name": "StaticMeshActor_45/fortress-tower-3d_Import0002/1/-1",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "case": 11,
+      "name": "StaticMeshActor_45/fortress-tower-3d_Import0002/1/1",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "case": 12,
+      "name": "StaticMeshActor_45/fortress-tower-3d_Import0002/2/-1",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "case": 13,
+      "name": "StaticMeshActor_45/fortress-tower-3d_Import0002/2/1",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "case": 14,
+      "name": "StaticMeshActor_45/fortress-tower-3d_Import0002/3/-1",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "case": 15,
+      "name": "StaticMeshActor_45/fortress-tower-3d_Import0002/3/1",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "case": 16,
+      "name": "StaticMeshActor_47/fortress-tower-3d_Import0002/0/-1",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "case": 17,
+      "name": "StaticMeshActor_47/fortress-tower-3d_Import0002/0/1",
+      "before": 1,
+      "after": 0
+    },
+    {
+      "case": 18,
+      "name": "StaticMeshActor_47/fortress-tower-3d_Import0002/1/-1",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "case": 19,
+      "name": "StaticMeshActor_47/fortress-tower-3d_Import0002/1/1",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "case": 20,
+      "name": "StaticMeshActor_47/fortress-tower-3d_Import0002/2/-1",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "case": 21,
+      "name": "StaticMeshActor_47/fortress-tower-3d_Import0002/2/1",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "case": 22,
+      "name": "StaticMeshActor_47/fortress-tower-3d_Import0002/3/-1",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "case": 23,
+      "name": "StaticMeshActor_47/fortress-tower-3d_Import0002/3/1",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "case": 24,
+      "name": "StaticMeshActor_61/corner-watchtower-3d_Import0005/0/-1",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "case": 25,
+      "name": "StaticMeshActor_61/corner-watchtower-3d_Import0005/0/1",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "case": 26,
+      "name": "StaticMeshActor_61/corner-watchtower-3d_Import0005/1/-1",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "case": 27,
+      "name": "StaticMeshActor_61/corner-watchtower-3d_Import0005/1/1",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "case": 28,
+      "name": "StaticMeshActor_61/corner-watchtower-3d_Import0005/2/-1",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "case": 29,
+      "name": "StaticMeshActor_61/corner-watchtower-3d_Import0005/2/1",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "case": 30,
+      "name": "StaticMeshActor_61/corner-watchtower-3d_Import0005/3/-1",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "case": 31,
+      "name": "StaticMeshActor_61/corner-watchtower-3d_Import0005/3/1",
+      "before": 0,
+      "after": 0
+    }
+  ],
+  "repeat_amounts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "pixel_counts": [
+    {
+      "run": "SilhouetteMeshyBefore",
+      "gold_family_pixels": [
+        34195,
+        114,
+        29281,
+        100,
+        34195,
+        426,
+        34195,
+        5732,
+        1016,
+        10507,
+        282,
+        9886,
+        7141,
+        4356,
+        14414,
+        13463,
+        34195,
+        165,
+        34195,
+        34195,
+        34195,
+        2636,
+        34195,
+        773,
+        1042,
+        10546,
+        270,
+        9534,
+        7077,
+        4292,
+        15612,
+        13549
+      ]
+    },
+    {
+      "run": "SilhouetteMeshyAfter",
+      "gold_family_pixels": [
+        33695,
+        51,
+        28835,
+        1,
+        33695,
+        64,
+        33695,
+        5214,
+        358,
+        10182,
+        170,
+        9264,
+        7073,
+        4263,
+        12775,
+        13383,
+        33695,
+        1,
+        33695,
+        33695,
+        33695,
+        2420,
+        33695,
+        296,
+        216,
+        10291,
+        167,
+        8967,
+        7051,
+        4229,
+        13896,
+        13486
+      ]
+    },
+    {
+      "run": "SilhouetteRepeatAfter",
+      "gold_family_pixels": [
+        1,
+        2,
+        2,
+        1,
+        21,
+        2,
+        11,
+        1,
+        0,
+        9,
+        14,
+        1,
+        31,
+        22,
+        1,
+        22,
+        1,
+        2,
+        21,
+        19
+      ]
+    }
+  ],
+  "note": "사용자 영상의 정확한 위치가 아닌 실제 레벨 폐허 32구도 비교다. 캡처에는 CPU 판정과 별개로 후처리를 강제했다. 금색 픽셀 수에는 풀과 의상이 섞이므로 보조 자료이며 전체 프레임의 점멸 부재를 보장하지 않는다."
+}

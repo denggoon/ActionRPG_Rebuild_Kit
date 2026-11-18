@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "checks": 199,
+  "with_variants": 4,
+  "executable_sha256": "6f50235753a1976c34e1ee5197ac82eec0625b3e1874034af5e1e8524b1f4ad7",
+  "container_sha256": {
+    "global.ucas": "8ed65c7596da836adeb3b86e43023e72720a2e35e40b9ab87958ea264227cdd3",
+    "global.utoc": "ef8e6050fbc2528e1aa9c2d374264059a843c9c53039574bba4407262d8d3f10",
+    "MMO-Windows.pak": "4bcd297877469454d204ecef099ca9ed97693ef25bd5dee965e28558d77c15d3",
+    "MMO-Windows.ucas": "e713c11bc09758c2233648aa7eb6e9b20bc8aea39719b6b2300c81aeda3e8aa2",
+    "MMO-Windows.utoc": "ea17ecb888387dab785ebf10cc3aa0d435f593fa3f5374561142855914076399"
+  },
+  "conditions": {
+    "fps_limit": 60,
+    "render_offscreen": true,
+    "front_three_quarter_view": true
+  },
+  "independent_rebuild_verified": false
+}

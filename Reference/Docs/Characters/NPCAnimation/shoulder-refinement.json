@@ -1,0 +1,22 @@
+{
+  "Blacksmith": {
+    "arm_joint_x_cm": 21.74976110458374,
+    "geometry_changed": false,
+    "vertices": 67714
+  },
+  "Guard": {
+    "arm_joint_x_cm": 20.919483065605164,
+    "geometry_changed": false,
+    "vertices": 64483
+  },
+  "Market": {
+    "arm_joint_x_cm": 19.027838706970215,
+    "geometry_changed": false,
+    "vertices": 78766
+  },
+  "Innkeeper": {
+    "arm_joint_x_cm": 22.822776317596436,
+    "geometry_changed": false,
+    "vertices": 132416
+  }
+}

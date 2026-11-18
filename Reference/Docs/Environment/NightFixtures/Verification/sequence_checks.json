@@ -1,0 +1,131 @@
+{
+  "passed": true,
+  "frames": 20,
+  "body_region_normalized": [
+    0.38,
+    0.78,
+    0.62,
+    0.87
+  ],
+  "maximum_mean_channel_delta": 0.2784675439970756,
+  "maximum_changed_fraction": 0.0,
+  "differences": [
+    {
+      "frame": 1,
+      "mean_channel_delta": 0.2310564520340488,
+      "changed_fraction": 0.0
+    },
+    {
+      "frame": 2,
+      "mean_channel_delta": 0.2621220429265236,
+      "changed_fraction": 0.0
+    },
+    {
+      "frame": 3,
+      "mean_channel_delta": 0.2606924643584521,
+      "changed_fraction": 0.0
+    },
+    {
+      "frame": 4,
+      "mean_channel_delta": 0.2705493759465246,
+      "changed_fraction": 0.0
+    },
+    {
+      "frame": 5,
+      "mean_channel_delta": 0.2784675439970756,
+      "changed_fraction": 0.0
+    },
+    {
+      "frame": 6,
+      "mean_channel_delta": 0.2624484307274531,
+      "changed_fraction": 0.0
+    },
+    {
+      "frame": 7,
+      "mean_channel_delta": 0.2572980312287848,
+      "changed_fraction": 0.0
+    },
+    {
+      "frame": 8,
+      "mean_channel_delta": 0.22595827458352916,
+      "changed_fraction": 0.0
+    },
+    {
+      "frame": 9,
+      "mean_channel_delta": 0.20554598151339495,
+      "changed_fraction": 0.0
+    },
+    {
+      "frame": 10,
+      "mean_channel_delta": 0.24221891482583946,
+      "changed_fraction": 0.0
+    },
+    {
+      "frame": 11,
+      "mean_channel_delta": 0.26767063554232595,
+      "changed_fraction": 0.0
+    },
+    {
+      "frame": 12,
+      "mean_channel_delta": 0.2782260170243877,
+      "changed_fraction": 0.0
+    },
+    {
+      "frame": 13,
+      "mean_channel_delta": 0.26855188260483576,
+      "changed_fraction": 0.0
+    },
+    {
+      "frame": 14,
+      "mean_channel_delta": 0.24041072640868974,
+      "changed_fraction": 0.0
+    },
+    {
+      "frame": 15,
+      "mean_channel_delta": 0.25391012585513606,
+      "changed_fraction": 0.0
+    },
+    {
+      "frame": 16,
+      "mean_channel_delta": 0.24673612199070447,
+      "changed_fraction": 0.0
+    },
+    {
+      "frame": 17,
+      "mean_channel_delta": 0.24834194997127787,
+      "changed_fraction": 0.0
+    },
+    {
+      "frame": 18,
+      "mean_channel_delta": 0.22404564207008199,
+      "changed_fraction": 0.0
+    },
+    {
+      "frame": 19,
+      "mean_channel_delta": 0.24061308684526608,
+      "changed_fraction": 0.0
+    }
+  ],
+  "street_lamp_faces": [
+    {
+      "view": 0,
+      "left_warm_pixels": 18482,
+      "right_warm_pixels": 21895
+    },
+    {
+      "view": 1,
+      "left_warm_pixels": 20948,
+      "right_warm_pixels": 19702
+    },
+    {
+      "view": 2,
+      "left_warm_pixels": 20312,
+      "right_warm_pixels": 22131
+    },
+    {
+      "view": 3,
+      "left_warm_pixels": 22656,
+      "right_warm_pixels": 23732
+    }
+  ]
+}

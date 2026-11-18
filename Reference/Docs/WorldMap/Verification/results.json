@@ -1,0 +1,327 @@
+{
+	"passed": true,
+	"checks": [
+		{
+			"label": "지도 촬영 이미지·좌표·원형 재질 로딩",
+			"passed": true
+		},
+		{
+			"label": "실제 PC 월드 좌표와 지도 좌표 왕복 일치",
+			"passed": true
+		},
+		{
+			"label": "월드 X 북쪽은 지도 위쪽",
+			"passed": true
+		},
+		{
+			"label": "월드 Y 동쪽은 지도 오른쪽",
+			"passed": true
+		},
+		{
+			"label": "실제 주민과 훈련 액터의 표시 지점 수집",
+			"passed": true
+		},
+		{
+			"label": "M 키 Enhanced Input과 도움말 연결",
+			"passed": true
+		},
+		{
+			"label": "카메라 0도 · 화면 이동 방향 0와 화살표 일치 · 몸 방향과 독립",
+			"passed": true
+		},
+		{
+			"label": "카메라 0도 · 화면 이동 방향 1와 화살표 일치 · 몸 방향과 독립",
+			"passed": true
+		},
+		{
+			"label": "카메라 0도 · 화면 이동 방향 2와 화살표 일치 · 몸 방향과 독립",
+			"passed": true
+		},
+		{
+			"label": "카메라 0도 · 화면 이동 방향 3와 화살표 일치 · 몸 방향과 독립",
+			"passed": true
+		},
+		{
+			"label": "정지 시 화면 기준 캐릭터가 바라보는 방향 표시",
+			"passed": true
+		},
+		{
+			"label": "카메라 회전과 지도·북쪽 공통 회전 일치",
+			"passed": true
+		},
+		{
+			"label": "미니맵 회전 중 월드맵 북쪽 고정",
+			"passed": true
+		},
+		{
+			"label": "북쪽 고정 모드 지도·캐릭터 시선 표시 유지",
+			"passed": true
+		},
+		{
+			"label": "카메라 90도 · 화면 이동 방향 0와 화살표 일치 · 몸 방향과 독립",
+			"passed": true
+		},
+		{
+			"label": "카메라 90도 · 화면 이동 방향 1와 화살표 일치 · 몸 방향과 독립",
+			"passed": true
+		},
+		{
+			"label": "카메라 90도 · 화면 이동 방향 2와 화살표 일치 · 몸 방향과 독립",
+			"passed": true
+		},
+		{
+			"label": "카메라 90도 · 화면 이동 방향 3와 화살표 일치 · 몸 방향과 독립",
+			"passed": true
+		},
+		{
+			"label": "정지 시 화면 기준 캐릭터가 바라보는 방향 표시",
+			"passed": true
+		},
+		{
+			"label": "카메라 회전과 지도·북쪽 공통 회전 일치",
+			"passed": true
+		},
+		{
+			"label": "미니맵 회전 중 월드맵 북쪽 고정",
+			"passed": true
+		},
+		{
+			"label": "북쪽 고정 모드 지도·캐릭터 시선 표시 유지",
+			"passed": true
+		},
+		{
+			"label": "카메라 180도 · 화면 이동 방향 0와 화살표 일치 · 몸 방향과 독립",
+			"passed": true
+		},
+		{
+			"label": "카메라 180도 · 화면 이동 방향 1와 화살표 일치 · 몸 방향과 독립",
+			"passed": true
+		},
+		{
+			"label": "카메라 180도 · 화면 이동 방향 2와 화살표 일치 · 몸 방향과 독립",
+			"passed": true
+		},
+		{
+			"label": "카메라 180도 · 화면 이동 방향 3와 화살표 일치 · 몸 방향과 독립",
+			"passed": true
+		},
+		{
+			"label": "정지 시 화면 기준 캐릭터가 바라보는 방향 표시",
+			"passed": true
+		},
+		{
+			"label": "카메라 회전과 지도·북쪽 공통 회전 일치",
+			"passed": true
+		},
+		{
+			"label": "미니맵 회전 중 월드맵 북쪽 고정",
+			"passed": true
+		},
+		{
+			"label": "북쪽 고정 모드 지도·캐릭터 시선 표시 유지",
+			"passed": true
+		},
+		{
+			"label": "카메라 270도 · 화면 이동 방향 0와 화살표 일치 · 몸 방향과 독립",
+			"passed": true
+		},
+		{
+			"label": "카메라 270도 · 화면 이동 방향 1와 화살표 일치 · 몸 방향과 독립",
+			"passed": true
+		},
+		{
+			"label": "카메라 270도 · 화면 이동 방향 2와 화살표 일치 · 몸 방향과 독립",
+			"passed": true
+		},
+		{
+			"label": "카메라 270도 · 화면 이동 방향 3와 화살표 일치 · 몸 방향과 독립",
+			"passed": true
+		},
+		{
+			"label": "정지 시 화면 기준 캐릭터가 바라보는 방향 표시",
+			"passed": true
+		},
+		{
+			"label": "카메라 회전과 지도·북쪽 공통 회전 일치",
+			"passed": true
+		},
+		{
+			"label": "미니맵 회전 중 월드맵 북쪽 고정",
+			"passed": true
+		},
+		{
+			"label": "북쪽 고정 모드 지도·캐릭터 시선 표시 유지",
+			"passed": true
+		},
+		{
+			"label": "카메라 359도 · 화면 이동 방향 0와 화살표 일치 · 몸 방향과 독립",
+			"passed": true
+		},
+		{
+			"label": "카메라 359도 · 화면 이동 방향 1와 화살표 일치 · 몸 방향과 독립",
+			"passed": true
+		},
+		{
+			"label": "카메라 359도 · 화면 이동 방향 2와 화살표 일치 · 몸 방향과 독립",
+			"passed": true
+		},
+		{
+			"label": "카메라 359도 · 화면 이동 방향 3와 화살표 일치 · 몸 방향과 독립",
+			"passed": true
+		},
+		{
+			"label": "정지 시 화면 기준 캐릭터가 바라보는 방향 표시",
+			"passed": true
+		},
+		{
+			"label": "카메라 회전과 지도·북쪽 공통 회전 일치",
+			"passed": true
+		},
+		{
+			"label": "미니맵 회전 중 월드맵 북쪽 고정",
+			"passed": true
+		},
+		{
+			"label": "북쪽 고정 모드 지도·캐릭터 시선 표시 유지",
+			"passed": true
+		},
+		{
+			"label": "카메라 0도 · 화면 이동 방향 0와 화살표 일치 · 몸 방향과 독립",
+			"passed": true
+		},
+		{
+			"label": "카메라 0도 · 화면 이동 방향 1와 화살표 일치 · 몸 방향과 독립",
+			"passed": true
+		},
+		{
+			"label": "카메라 0도 · 화면 이동 방향 2와 화살표 일치 · 몸 방향과 독립",
+			"passed": true
+		},
+		{
+			"label": "카메라 0도 · 화면 이동 방향 3와 화살표 일치 · 몸 방향과 독립",
+			"passed": true
+		},
+		{
+			"label": "정지 시 화면 기준 캐릭터가 바라보는 방향 표시",
+			"passed": true
+		},
+		{
+			"label": "카메라 회전과 지도·북쪽 공통 회전 일치",
+			"passed": true
+		},
+		{
+			"label": "미니맵 회전 중 월드맵 북쪽 고정",
+			"passed": true
+		},
+		{
+			"label": "북쪽 고정 모드 지도·캐릭터 시선 표시 유지",
+			"passed": true
+		},
+		{
+			"label": "미니맵이 자기 자신 포인터 입력 허용",
+			"passed": true
+		},
+		{
+			"label": "시안 기반 원형 나침반 UI 텍스처 로드",
+			"passed": true
+		},
+		{
+			"label": "클릭 위치의 실제 입력 경로가 미니맵 포함",
+			"passed": true
+		},
+		{
+			"label": "합성 포인터 이벤트의 로컬 사용자 번호 확인",
+			"passed": true
+		},
+		{
+			"label": "나침반 클릭으로 회전 전환·설정 저장·월드맵 열기 분리",
+			"passed": true
+		},
+		{
+			"label": "클릭 위치의 실제 입력 경로가 미니맵 포함",
+			"passed": true
+		},
+		{
+			"label": "합성 포인터 이벤트의 로컬 사용자 번호 확인",
+			"passed": true
+		},
+		{
+			"label": "실제 지도 본체 클릭은 월드맵 열기",
+			"passed": true
+		},
+		{
+			"label": "M 키로 월드맵 열기",
+			"passed": true
+		},
+		{
+			"label": "월드맵 선택 버튼 터치로 미니맵 북쪽 고정 공유",
+			"passed": true
+		},
+		{
+			"label": "지도에서 카메라와 월드 공격 차단",
+			"passed": true
+		},
+		{
+			"label": "지도 클릭으로 목적지와 실제 직선 거리 생성",
+			"passed": true
+		},
+		{
+			"label": "지도 조작 중 키보드 이동 차단",
+			"passed": true
+		},
+		{
+			"label": "드래그로 지도 이동",
+			"passed": true
+		},
+		{
+			"label": "지도 확대 상한",
+			"passed": true
+		},
+		{
+			"label": "지도 축소 하한과 전체 범위 복원",
+			"passed": true
+		},
+		{
+			"label": "내 위치 찾기",
+			"passed": true
+		},
+		{
+			"label": "지도 입력 모드에서 M으로 닫기",
+			"passed": true
+		},
+		{
+			"label": "지도 종료 후 클릭 없이 키보드 이동 복귀",
+			"passed": true
+		},
+		{
+			"label": "터치 위치의 실제 입력 경로가 미니맵 포함",
+			"passed": true
+		},
+		{
+			"label": "합성 포인터 이벤트의 로컬 사용자 번호 확인",
+			"passed": true
+		},
+		{
+			"label": "세로 실제 터치 경로에서 나침반 전환·월드맵 열기 분리",
+			"passed": true
+		},
+		{
+			"label": "세로 화면에서 월드맵 배치",
+			"passed": true
+		},
+		{
+			"label": "Esc로 월드맵 닫기",
+			"passed": true
+		},
+		{
+			"label": "촬영 모드 진입 시 열린 지도 정리",
+			"passed": true
+		},
+		{
+			"label": "목적지 지우기",
+			"passed": true
+		}
+	],
+	"map_size_cm": 42718,
+	"markers": 15
+}

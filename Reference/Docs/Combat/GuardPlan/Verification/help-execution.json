@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "checks": 96,
+  "tested_executable_sha256": "F8B5F69B1C8D1D0D9BC513A7B41F2BB1A59484967ACDBD1254007DB0AFE40321",
+  "later_change": "킥 본 갱신 정책만 추가. 도움말·입력 매핑 코드는 동일."
+}

@@ -1,0 +1,162 @@
+{
+  "map": "/Game/Levels/MainSet31_MMO",
+  "actor_count": 1842,
+  "preserved": [
+    {
+      "label": "TrainingDummy_1",
+      "kind": "Training",
+      "location": [
+        -3559.276479690845,
+        -7590.0,
+        65.69755743842666
+      ]
+    },
+    {
+      "label": "TrainingDummy_2",
+      "kind": "Training",
+      "location": [
+        -3499.276479690845,
+        -7370.0,
+        65.69755743842666
+      ]
+    },
+    {
+      "label": "TrainingDummy_3",
+      "kind": "Training",
+      "location": [
+        -3499.276479690845,
+        -7150.0,
+        65.69755743842666
+      ]
+    },
+    {
+      "label": "blacksmith_60k_Import0001_Animated",
+      "kind": "NPC",
+      "location": [
+        -12977.388066,
+        -5910.584677,
+        133.348676
+      ]
+    },
+    {
+      "label": "blacksmith_60k_Import2_Animated",
+      "kind": "NPC",
+      "location": [
+        -6910.418306,
+        -7057.687751,
+        61.474675
+      ]
+    },
+    {
+      "label": "blacksmith_60k_Import3_Animated",
+      "kind": "NPC",
+      "location": [
+        -12577.421727,
+        -3787.045249,
+        123.356424
+      ]
+    },
+    {
+      "label": "Medieval_Knight_Remesh_60k_Import0002_Animated",
+      "kind": "NPC",
+      "location": [
+        -12821.920632,
+        -5725.677606,
+        134.884005
+      ]
+    },
+    {
+      "label": "Medieval_Knight_Remesh_60k_Import3_Animated",
+      "kind": "NPC",
+      "location": [
+        -9024.050321,
+        -3777.406081,
+        17.431952
+      ]
+    },
+    {
+      "label": "Medieval_Knight_Remesh_60k_Import4_Animated",
+      "kind": "NPC",
+      "location": [
+        -11394.88942,
+        -5822.150872,
+        144.793442
+      ]
+    },
+    {
+      "label": "Medieval_Knight_Remesh_60k_Import5_Animated",
+      "kind": "NPC",
+      "location": [
+        -5839.007432,
+        -9854.395086,
+        75.405599
+      ]
+    },
+    {
+      "label": "village_girl_remesh_60k_Import5_Animated",
+      "kind": "NPC",
+      "location": [
+        -11749.917999993617,
+        -3012.403063803785,
+        17.877686933592145
+      ]
+    },
+    {
+      "label": "village_girl_remesh_60k_Import6_Animated",
+      "kind": "NPC",
+      "location": [
+        -13176.997157,
+        -5953.903948,
+        130.20895
+      ]
+    },
+    {
+      "label": "innkeeper_quad_100k_Import0001_Animated",
+      "kind": "NPC",
+      "location": [
+        -13437.824676,
+        -5852.925449,
+        129.42627
+      ]
+    },
+    {
+      "label": "innkeeper_quad_100k_Import2_Animated",
+      "kind": "NPC",
+      "location": [
+        -13802.628765,
+        -8705.015529,
+        378.773851
+      ]
+    },
+    {
+      "label": "GirlCharacter_NeatHair_Import0005_Animated",
+      "kind": "NPC",
+      "location": [
+        -13948.414602,
+        -6642.767464,
+        156.576014
+      ]
+    }
+  ],
+  "hidden_import_models": [
+    "armored_female_3d_model_3",
+    "armored_female_3d_model_0",
+    "armored_female_3d_model_1",
+    "blacksmith_60k_Import0001",
+    "blacksmith_60k_Import2",
+    "blacksmith_60k_Import3",
+    "Medieval_Knight_Remesh_60k_Import0002",
+    "Medieval_Knight_Remesh_60k_Import3",
+    "Medieval_Knight_Remesh_60k_Import4",
+    "Medieval_Knight_Remesh_60k_Import5",
+    "village_girl_remesh_60k_Import5",
+    "village_girl_remesh_60k_Import6",
+    "innkeeper_quad_100k_Import0001",
+    "innkeeper_quad_100k_Import2",
+    "GirlCharacter_NeatHair_Import0005"
+  ],
+  "night_lights": 9,
+  "emissive_fixtures": 8,
+  "house_windows": 1,
+  "profile": "/Game/Environment/TOD/DA_MainSet31_MMO_TOD"
+}

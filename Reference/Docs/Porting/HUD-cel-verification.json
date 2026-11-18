@@ -1,0 +1,6 @@
+{
+  "hud": "{\r\n\t\"nodes\": 224,\r\n\t\"buttons\": 36,\r\n\t\"portrait\": false,\r\n\t\"PopupLayer\": false,\r\n\t\"QuestPanel/Rows\": true,\r\n\t\"PartyPanel/Members\": true,\r\n\t\"ItemBar/SetPopup\": false,\r\n\t\"BossPreview\": false,\r\n\t\"health\": \"3 / 3\",\r\n\t\"set\": \"SET 1\",\r\n\t\"chat\": \"[전체] 황금서약에 오신 것을 환영합니다.\\n[시스템] 채팅은 화면 미리보기입니다.\\n모험을 시작해 보세요.\",\r\n\t\"design_width\": 2340,\r\n\t\"design_height\": 1321.7342529296875\r\n}",
+  "material_slots": 54,
+  "changed_slots": 54,
+  "restored_all": true
+}

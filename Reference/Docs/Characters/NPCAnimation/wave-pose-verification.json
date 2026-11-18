@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "roles": {
+    "Blacksmith": {
+      "samples": 65,
+      "peak_wrist_height_relative_to_head_cm": 2.289932586683193,
+      "lowest_wrist_height_relative_to_head_cm": -4.246754016206836,
+      "minimum_palm_front_dot": 0.999999612361677,
+      "minimum_finger_up_dot": 0.8133222747757827,
+      "maximum_wrist_angle_degrees": 27.40145057442084,
+      "minimum_wrist_above_elbow_cm": 21.943470638536866,
+      "bone_length_error_cm": 9.237055564881302e-14,
+      "passed": true
+    },
+    "Guard": {
+      "samples": 65,
+      "peak_wrist_height_relative_to_head_cm": 2.4027260435261155,
+      "lowest_wrist_height_relative_to_head_cm": -4.455955696008743,
+      "minimum_palm_front_dot": 0.9998111622640594,
+      "minimum_finger_up_dot": 0.8559067352482319,
+      "maximum_wrist_angle_degrees": 34.999990573404176,
+      "minimum_wrist_above_elbow_cm": 17.377038631888325,
+      "bone_length_error_cm": 7.460698725481052e-14,
+      "passed": true
+    },
+    "Market": {
+      "samples": 65,
+      "peak_wrist_height_relative_to_head_cm": 2.3058773545718623,
+      "lowest_wrist_height_relative_to_head_cm": -4.276373479654893,
+      "minimum_palm_front_dot": 0.9999942801431931,
+      "minimum_finger_up_dot": 0.8133227861633008,
+      "maximum_wrist_angle_degrees": 35.000000877924585,
+      "minimum_wrist_above_elbow_cm": 16.61205044391508,
+      "bone_length_error_cm": 6.394884621840902e-14,
+      "passed": true
+    },
+    "Innkeeper": {
+      "samples": 65,
+      "peak_wrist_height_relative_to_head_cm": 2.3048259637353397,
+      "lowest_wrist_height_relative_to_head_cm": -4.274377846390877,
+      "minimum_palm_front_dot": 0.9942402988829958,
+      "minimum_finger_up_dot": 0.8831224434014657,
+      "maximum_wrist_angle_degrees": 34.99999962880611,
+      "minimum_wrist_above_elbow_cm": 22.181619456240668,
+      "bone_length_error_cm": 9.592326932761353e-14,
+      "passed": true
+    }
+  }
+}

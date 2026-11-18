@@ -1,0 +1,318 @@
+{
+  "level": "/Game/Levels/TestLevel_Ported",
+  "static_meshes": 52,
+  "actors": [
+    {
+      "label": "TestLevel_Map",
+      "class": "Actor",
+      "location": "<Struct 'Vector' (0x000001F3801163B0) {x: 0.000000, y: 0.000000, z: 0.000000}>"
+    },
+    {
+      "label": "L_TestLevel_03",
+      "class": "Actor",
+      "location": "<Struct 'Vector' (0x000001F3801163B0) {x: 0.000000, y: 0.000000, z: 0.000000}>"
+    },
+    {
+      "label": "A_TestLevel_03",
+      "class": "Actor",
+      "location": "<Struct 'Vector' (0x000001F3801163B0) {x: 0.000000, y: 0.000000, z: -300.000000}>"
+    },
+    {
+      "label": "all_set",
+      "class": "Actor",
+      "location": "<Struct 'Vector' (0x000001F3801163B0) {x: 0.000000, y: 0.000000, z: -300.000000}>"
+    },
+    {
+      "label": "AAA_001",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3801163B0) {x: -1086.537075, y: -5324.053574, z: -220.768023}>"
+    },
+    {
+      "label": "AAA_003",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3801163B0) {x: 49.730349, y: 38.388491, z: -233.775091}>"
+    },
+    {
+      "label": "AAA_004",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3801163B0) {x: -2017.897415, y: -1364.210129, z: -112.698972}>"
+    },
+    {
+      "label": "env_house01",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3801163B0) {x: 2147.727585, y: 251.614904, z: -300.000000}>"
+    },
+    {
+      "label": "env_house02",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3801163B0) {x: -3274.541855, y: 278.931427, z: -300.000000}>"
+    },
+    {
+      "label": "env_house03",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3801163B0) {x: 1887.685204, y: -1575.683975, z: -300.000000}>"
+    },
+    {
+      "label": "env_house_center",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3805E3620) {x: 0.000000, y: 2304.152107, z: -314.530163}>"
+    },
+    {
+      "label": "env_pence",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3805E3620) {x: -1515.885830, y: -4028.290558, z: -300.000000}>"
+    },
+    {
+      "label": "env_prob_Market",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3805E3620) {x: -2454.412842, y: -425.572920, z: -300.000000}>"
+    },
+    {
+      "label": "env_tent_canopy",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3805E3620) {x: -2198.376846, y: -2296.387100, z: -321.191025}>"
+    },
+    {
+      "label": "env_terrain",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3805E3620) {x: 0.000000, y: 0.000000, z: -1839.560699}>"
+    },
+    {
+      "label": "env_wall_001",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3805E3620) {x: -2513.759613, y: -5249.655914, z: -313.180742}>"
+    },
+    {
+      "label": "env_wall_002",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3805E3620) {x: 1550.536251, y: -5169.731522, z: -313.180742}>"
+    },
+    {
+      "label": "env_wall_003",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3805E3620) {x: 2642.834282, y: -4832.273483, z: -313.180742}>"
+    },
+    {
+      "label": "env_wall_004",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3805E3620) {x: 3738.092422, y: -4139.596939, z: -313.180742}>"
+    },
+    {
+      "label": "env_wall_005",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3805E3620) {x: 4478.131866, y: -3290.031815, z: -313.180742}>"
+    },
+    {
+      "label": "env_wall_006",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3805E3620) {x: 5194.490051, y: -2100.048828, z: -313.180742}>"
+    },
+    {
+      "label": "env_wall_007",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3805E3620) {x: 5585.230637, y: -1049.193192, z: -313.180742}>"
+    },
+    {
+      "label": "env_wall_008",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3805E3620) {x: 5567.970276, y: 217.402506, z: -313.180742}>"
+    },
+    {
+      "label": "env_wall_009",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3805E3620) {x: 5155.530548, y: 1283.318806, z: -313.180742}>"
+    },
+    {
+      "label": "env_wall_010",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3805E3620) {x: -3538.631821, y: -4525.239944, z: -313.180742}>"
+    },
+    {
+      "label": "env_wall_011",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3805E3620) {x: 177.023315, y: -5379.902649, z: -313.180742}>"
+    },
+    {
+      "label": "env_wall_012",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3805E3620) {x: 4269.670486, y: 1998.285484, z: -313.180742}>"
+    },
+    {
+      "label": "env_wall_013",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3805E3620) {x: 3120.780563, y: 2204.952431, z: -313.180742}>"
+    },
+    {
+      "label": "env_wall_014",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3805E3620) {x: 1945.109558, y: 2814.597321, z: -313.180742}>"
+    },
+    {
+      "label": "env_wall_015",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3805E3620) {x: -4093.466949, y: -3527.749634, z: -313.180742}>"
+    },
+    {
+      "label": "env_wall_016",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3805E3620) {x: -4582.449722, y: -2274.731827, z: -313.180742}>"
+    },
+    {
+      "label": "env_wall_017",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3805E3620) {x: -4731.618500, y: -1143.232250, z: -313.180742}>"
+    },
+    {
+      "label": "env_wall_018",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3805E3620) {x: -4660.293198, y: 271.384406, z: -313.180742}>"
+    },
+    {
+      "label": "env_wall_019",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3805E3620) {x: -4369.048691, y: 1370.981407, z: -313.180742}>"
+    },
+    {
+      "label": "env_wall_020",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3805E3620) {x: -3687.992096, y: 2616.145515, z: -313.180742}>"
+    },
+    {
+      "label": "env_wall_021",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3805E3620) {x: -2909.358597, y: 3430.441666, z: -313.180742}>"
+    },
+    {
+      "label": "env_wall_022",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3805E3620) {x: -1680.979919, y: 3920.802689, z: -313.180742}>"
+    },
+    {
+      "label": "env_wall_023",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3805E3620) {x: -546.710968, y: 3851.458740, z: -313.180742}>"
+    },
+    {
+      "label": "env_wall_024",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3805E3620) {x: 857.339668, y: 3557.587814, z: -313.180742}>"
+    },
+    {
+      "label": "env_wall_box",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3805E3620) {x: 3263.073730, y: -4614.991379, z: -298.431717}>"
+    },
+    {
+      "label": "env_wall_box_001",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F380761230) {x: 1486.200237, y: 3305.138016, z: -298.431717}>"
+    },
+    {
+      "label": "env_wall_box_002",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F380760920) {x: -4438.527298, y: -2938.003731, z: -298.431717}>"
+    },
+    {
+      "label": "env_wall_gate",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F380760920) {x: -1075.323105, y: -5385.792923, z: -298.431718}>"
+    },
+    {
+      "label": "env_wall_middle_001",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3807612D0) {x: 5823.932648, y: -435.456657, z: -298.431718}>"
+    },
+    {
+      "label": "env_wall_middle_002",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3807610A0) {x: 4935.885620, y: -2759.179878, z: -298.431718}>"
+    },
+    {
+      "label": "env_wall_middle_003",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F380760F60) {x: -3180.865669, y: -5115.464783, z: -298.431718}>"
+    },
+    {
+      "label": "env_wall_middle_004",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F380760E20) {x: 886.390400, y: -5372.998428, z: -298.431718}>"
+    },
+    {
+      "label": "env_wall_middle_005",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F380760CE0) {x: 4912.884903, y: 1852.978134, z: -298.431719}>"
+    },
+    {
+      "label": "env_wall_middle_006",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F380760B00) {x: 2356.951714, y: 2238.239861, z: -298.431718}>"
+    },
+    {
+      "label": "env_wall_middle_007",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F380747170) {x: -4837.422943, y: -418.619251, z: -298.431718}>"
+    },
+    {
+      "label": "env_wall_middle_008",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F380747120) {x: -4186.671829, y: 2089.497185, z: -298.431718}>"
+    },
+    {
+      "label": "env_wall_middle_009",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F380744C90) {x: -2418.513489, y: 3962.863541, z: -298.431718}>"
+    },
+    {
+      "label": "env_wall_middle_010",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3807453C0) {x: 176.931953, y: 3804.362869, z: -298.431718}>"
+    },
+    {
+      "label": "env_watchtowe2",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3807453C0) {x: 3737.447739, y: -2120.657539, z: -300.000000}>"
+    },
+    {
+      "label": "env_watchtower1",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3807453C0) {x: -1489.050293, y: -3745.270538, z: -328.386211}>"
+    },
+    {
+      "label": "output_unwrapped",
+      "class": "StaticMeshActor",
+      "location": "<Struct 'Vector' (0x000001F3807454B0) {x: 780.851555, y: -2695.444870, z: -300.000000}>"
+    },
+    {
+      "label": "플레이어 시작점",
+      "class": "PlayerStart",
+      "location": "<Struct 'Vector' (0x000001F3807454B0) {x: 0.000000, y: 0.000000, z: 120.000000}>"
+    },
+    {
+      "label": "DirectionalLight",
+      "class": "DirectionalLight",
+      "location": "<Struct 'Vector' (0x000001F380746A90) {x: 0.000000, y: 0.000000, z: 2000.000000}>"
+    },
+    {
+      "label": "SkyLight",
+      "class": "SkyLight",
+      "location": "<Struct 'Vector' (0x000001F380746A90) {x: 0.000000, y: 0.000000, z: 1000.000000}>"
+    },
+    {
+      "label": "SkyAtmosphere",
+      "class": "SkyAtmosphere",
+      "location": "<Struct 'Vector' (0x000001F380746A90) {x: 0.000000, y: 0.000000, z: 0.000000}>"
+    },
+    {
+      "label": "NPC_Chick",
+      "class": "SkeletalMeshActor",
+      "location": "<Struct 'Vector' (0x000001F380746A40) {x: -1173.200000, y: 3287.500000, z: 0.000000}>"
+    }
+  ],
+  "player_mesh": "/Game/Ported/TestLevel/Seoyoon/Seoyoon/SkeletalMeshes/Seoyoon.Seoyoon",
+  "animations": {
+    "_idleAnimation": "/Game/Ported/TestLevel/Seoyoon/Seoyoon/SkeletalMeshes/SeoyoonSeoyoon_Idle_Combat_Centered.SeoyoonSeoyoon_Idle_Combat_Centered",
+    "_runAnimation": "/Game/Ported/TestLevel/Seoyoon/Seoyoon/SkeletalMeshes/SeoyoonSeoyoon_Run_Stabilized.SeoyoonSeoyoon_Run_Stabilized",
+    "_jumpAnimation": "/Game/Ported/TestLevel/Seoyoon/Seoyoon/SkeletalMeshes/SeoyoonSeoyoon_JumpStart.SeoyoonSeoyoon_JumpStart"
+  },
+  "status": "임포트 및 저장 완료, 플레이 비교 필요"
+}

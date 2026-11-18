@@ -1,0 +1,22 @@
+{
+  "restore_signature": "0160e401ac64df434ffca57ab92148f293cc9c864b57a3981b727b65abf5fb7d",
+  "date": "2026-11-03T17:57:54.667495+09:00",
+  "validation": {
+    "independent_build": true,
+    "mock_bootstrap": true,
+    "independent_package": true,
+    "execution_checks": {
+      "Camera": 97,
+      "Input": 26,
+      "Guard": 95,
+      "Graphics": 65
+    },
+    "all_features": false
+  },
+  "executable_sha256": "0C5B5ABB3845A8B2B0D62FD326002C7FD8ACE4B670B923D9576FBE34721D306C",
+  "notes": [
+    "동일 PC의 독립 폴더에서 키트만 복사하여 컴파일·목업 생성·쿠킹·패키징·실행했다. 원본 배경은 사용하지 않았다.",
+    "카메라 97·입력 26·가드 95·그래픽 65개 통과. 가드 시간 검사는 검사 전용 PNG 분리 플래그를 사용한다.",
+    "TOD 세부 표현·생활 조명·날씨·수면·지도·가로세로 UI의 전체 기능 동등성 및 다른 PC 설치는 아직 전체 검증 완료로 기록하지 않는다."
+  ]
+}

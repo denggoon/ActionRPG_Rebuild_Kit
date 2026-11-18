@@ -1,0 +1,30 @@
+{
+  "passed": false,
+  "map_compatibility_passed": true,
+  "date": "2026-10-28T01:29:02",
+  "executable_sha256": "353878EED5AF159FBC2A22CBBF58A1D8966EF8434327D65B514EBE5398F2A3D1",
+  "results": [
+    {
+      "name": "InputHelp",
+      "passed": false,
+      "checks": 94,
+      "failed": [
+        {
+          "passed": false,
+          "label": "실제 F8 매핑으로 세로 모드 전환"
+        },
+        {
+          "passed": false,
+          "label": "F8 키 반복으로 화면 방향이 연속 변경되지 않음"
+        }
+      ]
+    },
+    {
+      "name": "ScreenshotMode",
+      "passed": true,
+      "checks": 28,
+      "failed": []
+    }
+  ],
+  "limitation": "기존 F8 방향 전환 두 검사는 자동 검증 창에서 미통과. 지도 세로 배치는 별도 실제 렌더링 크기로 통과."
+}

@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "styles": [
+    {
+      "name": "original",
+      "style": "<TestLevelLookStyle.ORIGINAL: 0>",
+      "material": "/Game/Ported/TestLevel/M_SeoyoonSurface.M_SeoyoonSurface"
+    },
+    {
+      "name": "zelda",
+      "style": "<TestLevelLookStyle.ZELDA: 1>",
+      "material": "/Game/Ported/TestLevel/StylizedLook/MI_Cel_M_SeoyoonSurface.MI_Cel_M_SeoyoonSurface"
+    },
+    {
+      "name": "mabinogi",
+      "style": "<TestLevelLookStyle.MABINOGI_MOBILE: 2>",
+      "material": "/Game/Ported/TestLevel/StylizedLook/MI_Mabinogi_Cel_M_SeoyoonSurface.MI_Mabinogi_Cel_M_SeoyoonSurface"
+    },
+    {
+      "name": "tos",
+      "style": "<TestLevelLookStyle.TREE_OF_SAVIOR: 3>",
+      "material": "/Game/Ported/TestLevel/StylizedLook/MI_TreeOfSavior_Cel_M_SeoyoonSurface.MI_TreeOfSavior_Cel_M_SeoyoonSurface"
+    }
+  ]
+}

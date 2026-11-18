@@ -1,0 +1,212 @@
+[
+  {
+    "label": "blacksmith_60k_Import0001",
+    "component": "StaticMeshComponent0",
+    "changes": {
+      "enabled": [
+        "QUERY_AND_PHYSICS: 3>",
+        "NO_COLLISION: 0>"
+      ],
+      "actor_collision": [
+        true,
+        false
+      ]
+    }
+  },
+  {
+    "label": "Medieval_Knight_Remesh_60k_Import0002",
+    "component": "StaticMeshComponent0",
+    "changes": {
+      "enabled": [
+        "QUERY_AND_PHYSICS: 3>",
+        "NO_COLLISION: 0>"
+      ],
+      "actor_collision": [
+        true,
+        false
+      ]
+    }
+  },
+  {
+    "label": "blacksmith_60k_Import2",
+    "component": "StaticMeshComponent0",
+    "changes": {
+      "enabled": [
+        "QUERY_AND_PHYSICS: 3>",
+        "NO_COLLISION: 0>"
+      ],
+      "actor_collision": [
+        true,
+        false
+      ]
+    }
+  },
+  {
+    "label": "village_girl_remesh_60k_Import5",
+    "component": "StaticMeshComponent0",
+    "changes": {
+      "enabled": [
+        "QUERY_AND_PHYSICS: 3>",
+        "NO_COLLISION: 0>"
+      ],
+      "actor_collision": [
+        true,
+        false
+      ]
+    }
+  },
+  {
+    "label": "village_girl_remesh_60k_Import6",
+    "component": "StaticMeshComponent0",
+    "changes": {
+      "enabled": [
+        "QUERY_AND_PHYSICS: 3>",
+        "NO_COLLISION: 0>"
+      ],
+      "actor_collision": [
+        true,
+        false
+      ]
+    }
+  },
+  {
+    "label": "innkeeper_quad_100k_Import0001",
+    "component": "StaticMeshComponent0",
+    "changes": {
+      "enabled": [
+        "QUERY_AND_PHYSICS: 3>",
+        "NO_COLLISION: 0>"
+      ],
+      "actor_collision": [
+        true,
+        false
+      ]
+    }
+  },
+  {
+    "label": "innkeeper_quad_100k_Import2",
+    "component": "StaticMeshComponent0",
+    "changes": {
+      "enabled": [
+        "QUERY_AND_PHYSICS: 3>",
+        "NO_COLLISION: 0>"
+      ],
+      "actor_collision": [
+        true,
+        false
+      ]
+    }
+  },
+  {
+    "label": "Medieval_Knight_Remesh_60k_Import3",
+    "component": "StaticMeshComponent0",
+    "changes": {
+      "enabled": [
+        "QUERY_AND_PHYSICS: 3>",
+        "NO_COLLISION: 0>"
+      ],
+      "actor_collision": [
+        true,
+        false
+      ]
+    }
+  },
+  {
+    "label": "GirlCharacter_NeatHair_Import0005",
+    "component": "StaticMeshComponent0",
+    "changes": {
+      "enabled": [
+        "QUERY_AND_PHYSICS: 3>",
+        "NO_COLLISION: 0>"
+      ],
+      "actor_collision": [
+        true,
+        false
+      ]
+    }
+  },
+  {
+    "label": "Medieval_Knight_Remesh_60k_Import4",
+    "component": "StaticMeshComponent0",
+    "changes": {
+      "enabled": [
+        "QUERY_AND_PHYSICS: 3>",
+        "NO_COLLISION: 0>"
+      ],
+      "actor_collision": [
+        true,
+        false
+      ]
+    }
+  },
+  {
+    "label": "blacksmith_60k_Import3",
+    "component": "StaticMeshComponent0",
+    "changes": {
+      "enabled": [
+        "QUERY_AND_PHYSICS: 3>",
+        "NO_COLLISION: 0>"
+      ],
+      "actor_collision": [
+        true,
+        false
+      ]
+    }
+  },
+  {
+    "label": "Medieval_Knight_Remesh_60k_Import5",
+    "component": "StaticMeshComponent0",
+    "changes": {
+      "enabled": [
+        "QUERY_AND_PHYSICS: 3>",
+        "NO_COLLISION: 0>"
+      ],
+      "actor_collision": [
+        true,
+        false
+      ]
+    }
+  },
+  {
+    "label": "armored_female_3d_model_3",
+    "component": "StaticMeshComponent0",
+    "changes": {
+      "enabled": [
+        "QUERY_AND_PHYSICS: 3>",
+        "NO_COLLISION: 0>"
+      ],
+      "actor_collision": [
+        true,
+        false
+      ]
+    }
+  },
+  {
+    "label": "armored_female_3d_model_0",
+    "component": "StaticMeshComponent0",
+    "changes": {
+      "enabled": [
+        "QUERY_AND_PHYSICS: 3>",
+        "NO_COLLISION: 0>"
+      ],
+      "actor_collision": [
+        true,
+        false
+      ]
+    }
+  },
+  {
+    "label": "armored_female_3d_model_1",
+    "component": "StaticMeshComponent0",
+    "changes": {
+      "enabled": [
+        "QUERY_AND_PHYSICS: 3>",
+        "NO_COLLISION: 0>"
+      ],
+      "actor_collision": [
+        true,
+        false
+      ]
+    }
+  }
+]

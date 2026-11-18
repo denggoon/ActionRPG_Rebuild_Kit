@@ -1,0 +1,191 @@
+{
+  "user_video": "20261020-0235-21.0567880.mp4",
+  "mode_descriptions": {
+    "0": "기존 마스크·발광·점광원",
+    "1": "마스크 숨김",
+    "2": "점광원 숨김",
+    "3": "마스크·발광 끔, 점광원 유지",
+    "4": "마스크·발광·점광원 모두 끔"
+  },
+  "nanite_enabled": false,
+  "findings": [
+    "점광원을 꺼도 받침 변화가 남았다.",
+    "받침을 관통하는 바람에 흔들리는 풀이 표면의 움직임처럼 보였다. 식물 숨김 비교에서 변화가 크게 줄었다.",
+    "마스크를 숨기면 숯의 합성 경계 변화도 줄었다.",
+    "화로 원본 메시·크기·배치·충돌과 새벽·노을 색상은 유지했다."
+  ],
+  "comparisons": [
+    {
+      "comparison": "이전",
+      "mode": 0,
+      "frames": 12,
+      "regions": {
+        "테두리": {
+          "mean_delta": 0.23440012335777283,
+          "max_step_mean_delta": 0.2499149590730667,
+          "fraction_over_12": 2.3191094619666047e-05
+        },
+        "몸통": {
+          "mean_delta": 0.17937085032463074,
+          "max_step_mean_delta": 0.18549127876758575,
+          "fraction_over_12": 1.6695884464479505e-05
+        },
+        "다리": {
+          "mean_delta": 0.22933639585971832,
+          "max_step_mean_delta": 0.25760483741760254,
+          "fraction_over_12": 0.000921796756271955
+        },
+        "받침": {
+          "mean_delta": 3.8766608238220215,
+          "max_step_mean_delta": 6.051690101623535,
+          "fraction_over_12": 0.1219723458359822
+        }
+      },
+      "interval_seconds_minimum": 0.05
+    },
+    {
+      "comparison": "이전",
+      "mode": 1,
+      "frames": 12,
+      "regions": {
+        "테두리": {
+          "mean_delta": 0.23116883635520935,
+          "max_step_mean_delta": 0.24736393988132477,
+          "fraction_over_12": 4.6382189239332094e-05
+        },
+        "몸통": {
+          "mean_delta": 0.1787864863872528,
+          "max_step_mean_delta": 0.19130700826644897,
+          "fraction_over_12": 4.591368227731864e-05
+        },
+        "다리": {
+          "mean_delta": 0.2556449770927429,
+          "max_step_mean_delta": 0.30684205889701843,
+          "fraction_over_12": 0.001669199531627594
+        },
+        "받침": {
+          "mean_delta": 4.670517921447754,
+          "max_step_mean_delta": 5.631497859954834,
+          "fraction_over_12": 0.1614113159567705
+        }
+      },
+      "interval_seconds_minimum": 0.05
+    },
+    {
+      "comparison": "이전",
+      "mode": 2,
+      "frames": 12,
+      "regions": {
+        "테두리": {
+          "mean_delta": 0.2285946160554886,
+          "max_step_mean_delta": 0.2508503496646881,
+          "fraction_over_12": 0.0
+        },
+        "몸통": {
+          "mean_delta": 0.1848081350326538,
+          "max_step_mean_delta": 0.19318947196006775,
+          "fraction_over_12": 1.252191334835963e-05
+        },
+        "다리": {
+          "mean_delta": 0.2412865310907364,
+          "max_step_mean_delta": 0.3497762084007263,
+          "fraction_over_12": 0.001793766660853534
+        },
+        "받침": {
+          "mean_delta": 3.9348537921905518,
+          "max_step_mean_delta": 5.565034866333008,
+          "fraction_over_12": 0.14134615384615384
+        }
+      },
+      "interval_seconds_minimum": 0.05
+    },
+    {
+      "comparison": "이전",
+      "mode": 3,
+      "frames": 12,
+      "regions": {
+        "테두리": {
+          "mean_delta": 0.23331786692142487,
+          "max_step_mean_delta": 0.24872449040412903,
+          "fraction_over_12": 0.0
+        },
+        "몸통": {
+          "mean_delta": 0.17886440455913544,
+          "max_step_mean_delta": 0.1844811737537384,
+          "fraction_over_12": 1.252191334835963e-05
+        },
+        "다리": {
+          "mean_delta": 0.2673875093460083,
+          "max_step_mean_delta": 0.3986480236053467,
+          "fraction_over_12": 0.0021674680485313535
+        },
+        "받침": {
+          "mean_delta": 4.770655632019043,
+          "max_step_mean_delta": 6.165996551513672,
+          "fraction_over_12": 0.16377940241576605
+        }
+      },
+      "interval_seconds_minimum": 0.05
+    },
+    {
+      "comparison": "이전",
+      "mode": 4,
+      "frames": 12,
+      "regions": {
+        "테두리": {
+          "mean_delta": 0.23385126888751984,
+          "max_step_mean_delta": 0.2550170123577118,
+          "fraction_over_12": 0.0
+        },
+        "몸통": {
+          "mean_delta": 0.18708017468452454,
+          "max_step_mean_delta": 0.1917814463376999,
+          "fraction_over_12": 4.173971116119876e-06
+        },
+        "다리": {
+          "mean_delta": 0.2520076036453247,
+          "max_step_mean_delta": 0.3586370646953583,
+          "fraction_over_12": 0.001818680086698722
+        },
+        "받침": {
+          "mean_delta": 4.6632256507873535,
+          "max_step_mean_delta": 6.155943870544434,
+          "fraction_over_12": 0.18871582962492053
+        }
+      },
+      "interval_seconds_minimum": 0.05
+    },
+    {
+      "comparison": "식물 숨김 비교",
+      "mode": 0,
+      "frames": 12,
+      "regions": {
+        "테두리": {
+          "mean_delta": 0.23337198793888092,
+          "max_step_mean_delta": 0.24727891385555267,
+          "fraction_over_12": 0.0
+        },
+        "몸통": {
+          "mean_delta": 0.17556974291801453,
+          "max_step_mean_delta": 0.1789868324995041,
+          "fraction_over_12": 4.173971116119876e-06
+        },
+        "다리": {
+          "mean_delta": 0.18637733161449432,
+          "max_step_mean_delta": 0.1972229778766632,
+          "fraction_over_12": 0.0
+        },
+        "받침": {
+          "mean_delta": 0.17685949802398682,
+          "max_step_mean_delta": 0.18394522368907928,
+          "fraction_over_12": 0.0
+        }
+      },
+      "interval_seconds_minimum": 0.05
+    }
+  ],
+  "final_surface_checks": "BrazierVerification/surface_checks.json",
+  "final_decision": "조명·발광·마스크 교체 대신 화로 받침 안의 지형 풀 생성만 제외한다. 기존 빛의 색·밝기·미세한 숯 발광 변화는 유지한다.",
+  "final_interval_seconds_minimum": 0.1,
+  "note": "분리 비교와 최종 확인은 촬영 간격·길이가 다르다. 수치를 같은 시간 창의 정밀 성능 비교로 해석하지 않는다."
+}

@@ -1,0 +1,66 @@
+{
+  "Blacksmith": {
+    "Waving": {
+      "source_seconds": 0.5333333611488342,
+      "rate": 0.35,
+      "motion_seconds": 1.5238096032823836,
+      "blend_out_seconds": 0.6000000238418579,
+      "blend_out_trigger_time": 0.0
+    },
+    "Acknowledging": {
+      "source_seconds": 1.9333332777023315,
+      "rate": 1.0,
+      "motion_seconds": 1.9333332777023315,
+      "blend_out_seconds": 0.5,
+      "blend_out_trigger_time": 0.0
+    }
+  },
+  "Guard": {
+    "Waving": {
+      "source_seconds": 0.5333333611488342,
+      "rate": 0.35,
+      "motion_seconds": 1.5238096032823836,
+      "blend_out_seconds": 0.6000000238418579,
+      "blend_out_trigger_time": 0.0
+    },
+    "Acknowledging": {
+      "source_seconds": 1.9333332777023315,
+      "rate": 1.0,
+      "motion_seconds": 1.9333332777023315,
+      "blend_out_seconds": 0.5,
+      "blend_out_trigger_time": 0.0
+    }
+  },
+  "Market": {
+    "Waving": {
+      "source_seconds": 0.5333333611488342,
+      "rate": 0.35,
+      "motion_seconds": 1.5238096032823836,
+      "blend_out_seconds": 0.6000000238418579,
+      "blend_out_trigger_time": 0.0
+    },
+    "Acknowledging": {
+      "source_seconds": 1.9333332777023315,
+      "rate": 1.0,
+      "motion_seconds": 1.9333332777023315,
+      "blend_out_seconds": 0.5,
+      "blend_out_trigger_time": 0.0
+    }
+  },
+  "Innkeeper": {
+    "Waving": {
+      "source_seconds": 0.5333333611488342,
+      "rate": 0.35,
+      "motion_seconds": 1.5238096032823836,
+      "blend_out_seconds": 0.6000000238418579,
+      "blend_out_trigger_time": 0.0
+    },
+    "Acknowledging": {
+      "source_seconds": 1.9333332777023315,
+      "rate": 1.0,
+      "motion_seconds": 1.9333332777023315,
+      "blend_out_seconds": 0.5,
+      "blend_out_trigger_time": 0.0
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "viewport": [
+    720,
+    1283
+  ],
+  "horizontal_fov": 35.904659271240234,
+  "vertical_fov": 59.999992596011126,
+  "hud": {
+    "nodes": 224,
+    "buttons": 36,
+    "portrait": true,
+    "PopupLayer": false,
+    "QuestPanel/Rows": false,
+    "PartyPanel/Members": false,
+    "ItemBar/SetPopup": false,
+    "BossPreview": true,
+    "health": "3 / 3",
+    "set": "SET 1",
+    "chat": "<gold>[길드]</> 레이시스: 5분 뒤 집합!\n<gold>[전체]</> 황금서약에 오신 것을 환영합니다.\n<gold>[시스템]</> 채팅 미리보기입니다.",
+    "design_width": 1077.474609375,
+    "design_height": 1920
+  },
+  "passed": true
+}

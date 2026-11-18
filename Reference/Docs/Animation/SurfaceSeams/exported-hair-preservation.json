@@ -1,0 +1,9 @@
+{
+  "same_vertex_count": 1023875,
+  "maximum_position_difference_m": 0.0,
+  "hair_secondary_vertices": 78453,
+  "back_head_vertices": 3891,
+  "hair_max_weight_difference": 0.0,
+  "back_head_max_weight_difference": 0.0,
+  "passed": true
+}

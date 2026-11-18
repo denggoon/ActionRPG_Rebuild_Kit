@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "date": "2026-10-27T22:06:09",
+  "executable_sha256": "0B30C2A2129DEDA206446E4EB56A06151F155721A685D5516E2261F1B998BEDE",
+  "surface_checks": 32,
+  "runtime_checks": 26,
+  "captures": 8,
+  "emissions": {
+    "0": 81,
+    "1": 16,
+    "2": 2,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 1
+  },
+  "max_fps": 0,
+  "running": true,
+  "foot_contacts": [
+    {
+      "foot": "X=-1231.874 Y=-5992.606 Z=-52.382",
+      "surface": "X=-1231.874 Y=-5992.606 Z=20.751",
+      "depth_cm": 73.13285064697266,
+      "leg_length_cm": 117.3381576538086,
+      "notify_delay_seconds": -4.5547494664788246E-07,
+      "side": 1
+    }
+  ]
+}

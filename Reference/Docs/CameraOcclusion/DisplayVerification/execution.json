@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "counts": {
+    "wall": 103,
+    "trees": 27,
+    "presets": 62
+  },
+  "executable_sha256": "d094b66b27ed225d15b52308518b4043e5f03ae6d1eb36efc9418a3432d8a545",
+  "containers": {
+    "global.ucas": "8ed65c7596da836adeb3b86e43023e72720a2e35e40b9ab87958ea264227cdd3",
+    "global.utoc": "ef8e6050fbc2528e1aa9c2d374264059a843c9c53039574bba4407262d8d3f10",
+    "MMO-Windows.pak": "c65ffed93689acf402e79098e356a6285699bd1ad64f3cfeb2961b93811f84d0",
+    "MMO-Windows.ucas": "fdb582994b0827c1bdd5f12f9aae361286d5c2b55378804d007df298d19a8555",
+    "MMO-Windows.utoc": "696f3d6127b4bd36c438869345bf87e88286a1bc658632c2522e5d21a67a5566"
+  },
+  "independent_rebuild_verified": false
+}

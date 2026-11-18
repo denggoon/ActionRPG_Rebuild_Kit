@@ -1,0 +1,15 @@
+{
+  "mesh": "/Game/Characters/NPC/Ambient/Innkeeper/SK_Innkeeper_Resident.SK_Innkeeper_Resident",
+  "original_material": "/Game/Backgrounds/MainSet14/MeshyImports/chr_innkeeper/innkeeper_quad_100k_Import0001_Mat.innkeeper_quad_100k_Import0001_Mat",
+  "material": "/Game/Characters/NPC/Ambient/Innkeeper/Materials/MI_Innkeeper_HairRepair.MI_Innkeeper_HairRepair",
+  "skeleton": "/Game/Characters/NPC/Ambient/Innkeeper/SK_Innkeeper_Resident_Skeleton.SK_Innkeeper_Resident_Skeleton",
+  "texture_parameters": [
+    "BaseColor",
+    "Metallic",
+    "Roughness",
+    "Normal",
+    "Emissive",
+    "AO"
+  ],
+  "status": "verified_in_package"
+}

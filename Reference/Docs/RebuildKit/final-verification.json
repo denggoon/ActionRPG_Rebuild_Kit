@@ -1,0 +1,43 @@
+{
+  "reviewed": "2026-11-06",
+  "passed": true,
+  "kit_file_report": "Docs/RebuildKit/export-verification.json",
+  "kit_archive_report": "Docs/RebuildKit/zip-verification.json",
+  "validation": {
+    "file_integrity": true,
+    "independent_build": false,
+    "all_features": false
+  },
+  "restore_signature": "cc9d54c4ae014ceef5da324f8215eab1923c69b8b16a855181aedc8a4ac4ed1c",
+  "game_package_checks": {
+    "input_modes": 32,
+    "player_appearance": 125,
+    "passed": true,
+    "reports": [
+      "Docs/InputModes/runtime-verification.json",
+      "Docs/InputModes/character-regression.json"
+    ]
+  },
+  "scope": "실제 게임 패키지의 플레이어 선택 실행 검사와 새 키트의 파일 무결성 검사다. 새 키트의 독립 컴파일·패키징을 수행하지 않았다.",
+  "previous_verified_snapshot": {
+    "passed": true,
+    "files": 1734,
+    "assets": 283,
+    "folder_payload_mib": 718.53,
+    "zip_mib": 469.19,
+    "validation": {
+      "file_integrity": true,
+      "independent_build": true,
+      "all_features": false,
+      "mock_bootstrap": true,
+      "independent_package": true,
+      "execution_checks": {
+        "Camera": 97,
+        "Input": 26,
+        "Guard": 95,
+        "Graphics": 65
+      }
+    },
+    "restore_signature": "0160e401ac64df434ffca57ab92148f293cc9c864b57a3981b727b65abf5fb7d"
+  }
+}

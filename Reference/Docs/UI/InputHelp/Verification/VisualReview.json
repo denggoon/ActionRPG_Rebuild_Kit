@@ -1,0 +1,22 @@
+{
+  "executable_sha256": "D80FC9ED32847A32C451AC2E14104AD39C09DB17810A022A6AFB3CD812EA00FD",
+  "captures": [
+    "LandscapeBasic",
+    "LandscapeCapture",
+    "LandscapeDevelopment",
+    "PortraitBasic",
+    "PortraitCapture",
+    "PortraitDevelopment"
+  ],
+  "observations": [
+    "세 탭의 글자를 중앙에 배치",
+    "마우스와 키캡의 이미지 표시 확인",
+    "기본 조작의 기능명과 설명을 분리",
+    "세로 화면의 설명과 다음 항목 간격 확인",
+    "하단 안내와 콘텐츠 테두리 분리"
+  ],
+  "date": "2026-10-23T12:59:33",
+  "review_method": "실제 패키지 화면 육안 검토",
+  "limitation": "시안의 키 배치와 설명 중 현재 게임과 다른 부분은 실제 입력 매핑을 우선함",
+  "reference": "SourceArt/UI/InputHelp/ApprovedReference.png"
+}

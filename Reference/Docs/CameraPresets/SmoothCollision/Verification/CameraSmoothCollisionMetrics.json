@@ -1,0 +1,19 @@
+{
+	"frame_rates": [
+		{
+			"fps": 30,
+			"maximum_step_cm": 55.713491000693011,
+			"returned_distance_cm": 1000
+		},
+		{
+			"fps": 60,
+			"maximum_step_cm": 28.363240229568191,
+			"returned_distance_cm": 1000
+		},
+		{
+			"fps": 120,
+			"maximum_step_cm": 14.183130403579867,
+			"returned_distance_cm": 1000
+		}
+	]
+}

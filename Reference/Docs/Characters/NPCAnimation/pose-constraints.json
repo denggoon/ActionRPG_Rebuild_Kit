@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "checks": 1438,
+  "roles": {
+    "Blacksmith": {
+      "head_error_degrees": 1.7745352001653195e-05,
+      "wrist_error_degrees": 0,
+      "wave_wrist_error_degrees": 26.78578282420742,
+      "hand_support_error_cm": 0,
+      "passed": true
+    },
+    "Guard": {
+      "head_error_degrees": 1.954377205284798e-05,
+      "wrist_error_degrees": 0,
+      "wave_wrist_error_degrees": 34.999990573404176,
+      "hand_support_error_cm": 0,
+      "passed": true
+    },
+    "Market": {
+      "head_error_degrees": 3.221793787913893e-05,
+      "wrist_error_degrees": 0,
+      "wave_wrist_error_degrees": 34.99999911866478,
+      "hand_support_error_cm": 0,
+      "passed": true
+    },
+    "Innkeeper": {
+      "head_error_degrees": 1.8937615583927184e-05,
+      "wrist_error_degrees": 0,
+      "wave_wrist_error_degrees": 34.99999962880611,
+      "hand_support_error_cm": 0,
+      "passed": true
+    },
+    "Child": {
+      "head_error_degrees": 0.008276986367911797,
+      "wrist_error_degrees": 0,
+      "wave_wrist_error_degrees": 0,
+      "hand_support_error_cm": 0.004231815328316256,
+      "passed": true
+    }
+  }
+}

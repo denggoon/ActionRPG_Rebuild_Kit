@@ -1,0 +1,239 @@
+[
+  {
+    "action": "/Game/Input/IA_MoveForward.IA_MoveForward",
+    "context": "/Game/Input/IMC_Gameplay.IMC_Gameplay",
+    "keys": [
+      "W",
+      "Up"
+    ]
+  },
+  {
+    "action": "/Game/Input/IA_MoveBackward.IA_MoveBackward",
+    "context": "/Game/Input/IMC_Gameplay.IMC_Gameplay",
+    "keys": [
+      "S",
+      "Down"
+    ]
+  },
+  {
+    "action": "/Game/Input/IA_MoveLeft.IA_MoveLeft",
+    "context": "/Game/Input/IMC_Gameplay.IMC_Gameplay",
+    "keys": [
+      "A",
+      "Left"
+    ]
+  },
+  {
+    "action": "/Game/Input/IA_MoveRight.IA_MoveRight",
+    "context": "/Game/Input/IMC_Gameplay.IMC_Gameplay",
+    "keys": [
+      "D",
+      "Right"
+    ]
+  },
+  {
+    "action": "/Game/Input/IA_LookX.IA_LookX",
+    "context": "/Game/Input/IMC_Gameplay.IMC_Gameplay",
+    "keys": [
+      "MouseX"
+    ]
+  },
+  {
+    "action": "/Game/Input/IA_LookY.IA_LookY",
+    "context": "/Game/Input/IMC_Gameplay.IMC_Gameplay",
+    "keys": [
+      "MouseY"
+    ]
+  },
+  {
+    "action": "/Game/Input/IA_ZoomIn.IA_ZoomIn",
+    "context": "/Game/Input/IMC_Gameplay.IMC_Gameplay",
+    "keys": [
+      "MouseScrollUp"
+    ]
+  },
+  {
+    "action": "/Game/Input/IA_ZoomOut.IA_ZoomOut",
+    "context": "/Game/Input/IMC_Gameplay.IMC_Gameplay",
+    "keys": [
+      "MouseScrollDown"
+    ]
+  },
+  {
+    "action": "/Game/Input/IA_Orbit.IA_Orbit",
+    "context": "/Game/Input/IMC_Gameplay.IMC_Gameplay",
+    "keys": [
+      "RightMouseButton"
+    ]
+  },
+  {
+    "action": "/Game/Input/IA_Attack.IA_Attack",
+    "context": "/Game/Input/IMC_Gameplay.IMC_Gameplay",
+    "keys": [
+      "LeftMouseButton"
+    ]
+  },
+  {
+    "action": "/Game/Input/IA_Target.IA_Target",
+    "context": "/Game/Input/IMC_Gameplay.IMC_Gameplay",
+    "keys": [
+      "Tab"
+    ]
+  },
+  {
+    "action": "/Game/Input/IA_PreviousTarget.IA_PreviousTarget",
+    "context": "/Game/Input/IMC_Gameplay.IMC_Gameplay",
+    "keys": [
+      "Q"
+    ]
+  },
+  {
+    "action": "/Game/Input/IA_NextTarget.IA_NextTarget",
+    "context": "/Game/Input/IMC_Gameplay.IMC_Gameplay",
+    "keys": [
+      "E"
+    ]
+  },
+  {
+    "action": "/Game/Input/IA_JumpOrQuickStep.IA_JumpOrQuickStep",
+    "context": "/Game/Input/IMC_Gameplay.IMC_Gameplay",
+    "keys": [
+      "SpaceBar"
+    ]
+  },
+  {
+    "action": "/Game/Input/IA_Dodge.IA_Dodge",
+    "context": "/Game/Input/IMC_Gameplay.IMC_Gameplay",
+    "keys": [
+      "LeftShift",
+      "RightShift",
+      "ThumbMouseButton"
+    ]
+  },
+  {
+    "action": "/Game/Input/IA_Idle1.IA_Idle1",
+    "context": "/Game/Input/IMC_Development.IMC_Development",
+    "keys": [
+      "One"
+    ]
+  },
+  {
+    "action": "/Game/Input/IA_Idle2.IA_Idle2",
+    "context": "/Game/Input/IMC_Development.IMC_Development",
+    "keys": [
+      "Two"
+    ]
+  },
+  {
+    "action": "/Game/Input/IA_Idle3.IA_Idle3",
+    "context": "/Game/Input/IMC_Development.IMC_Development",
+    "keys": [
+      "Three"
+    ]
+  },
+  {
+    "action": "/Game/Input/IA_Idle4.IA_Idle4",
+    "context": "/Game/Input/IMC_Development.IMC_Development",
+    "keys": [
+      "Four"
+    ]
+  },
+  {
+    "action": "/Game/Input/IA_Idle5.IA_Idle5",
+    "context": "/Game/Input/IMC_Development.IMC_Development",
+    "keys": [
+      "Five"
+    ]
+  },
+  {
+    "action": "/Game/Input/IA_Idle6.IA_Idle6",
+    "context": "/Game/Input/IMC_Development.IMC_Development",
+    "keys": [
+      "Six"
+    ]
+  },
+  {
+    "action": "/Game/Input/IA_Style.IA_Style",
+    "context": "/Game/Input/IMC_Development.IMC_Development",
+    "keys": [
+      "F2"
+    ]
+  },
+  {
+    "action": "/Game/Input/IA_CameraPreset.IA_CameraPreset",
+    "context": "/Game/Input/IMC_Development.IMC_Development",
+    "keys": [
+      "F3"
+    ]
+  },
+  {
+    "action": "/Game/Input/IA_Mannequin.IA_Mannequin",
+    "context": "/Game/Input/IMC_Development.IMC_Development",
+    "keys": [
+      "F4"
+    ]
+  },
+  {
+    "action": "/Game/Input/IA_SeoyoonBody.IA_SeoyoonBody",
+    "context": "/Game/Input/IMC_Development.IMC_Development",
+    "keys": [
+      "F5"
+    ]
+  },
+  {
+    "action": "/Game/Input/IA_WithBody.IA_WithBody",
+    "context": "/Game/Input/IMC_Development.IMC_Development",
+    "keys": [
+      "F6"
+    ]
+  },
+  {
+    "action": "/Game/Input/IA_ResetPosition.IA_ResetPosition",
+    "context": "/Game/Input/IMC_Development.IMC_Development",
+    "keys": [
+      "R"
+    ]
+  },
+  {
+    "action": "/Game/Input/IA_ScreenshotMode.IA_ScreenshotMode",
+    "context": "/Game/Input/IMC_Gameplay.IMC_Gameplay",
+    "keys": [
+      "F10"
+    ]
+  },
+  {
+    "action": "/Game/Input/IA_ScreenshotCapture.IA_ScreenshotCapture",
+    "context": "/Game/Input/IMC_Gameplay.IMC_Gameplay",
+    "keys": [
+      "F7"
+    ]
+  },
+  {
+    "action": "/Game/Input/IA_ScreenshotExit.IA_ScreenshotExit",
+    "context": "/Game/Input/IMC_Gameplay.IMC_Gameplay",
+    "keys": [
+      "Escape"
+    ]
+  },
+  {
+    "action": "/Game/Input/IA_ToggleOrientation.IA_ToggleOrientation",
+    "context": "/Game/Input/IMC_Gameplay.IMC_Gameplay",
+    "keys": [
+      "F8"
+    ]
+  },
+  {
+    "action": "/Game/Input/IA_WorldMap.IA_WorldMap",
+    "context": "/Game/Input/IMC_Gameplay.IMC_Gameplay",
+    "keys": [
+      "M"
+    ]
+  },
+  {
+    "action": "/Game/Input/IA_Guard.IA_Guard",
+    "context": "/Game/Input/IMC_Gameplay.IMC_Gameplay",
+    "keys": [
+      "ThumbMouseButton2"
+    ]
+  }
+]

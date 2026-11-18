@@ -1,0 +1,509 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "0 프로필 적용",
+      "passed": true
+    },
+    {
+      "name": "0 같은 플레이어 위치 유지",
+      "passed": true
+    },
+    {
+      "name": "0 체력 유지",
+      "passed": true
+    },
+    {
+      "name": "0 카메라 값 유지",
+      "passed": true
+    },
+    {
+      "name": "0 메시와 애니메이션 골격 일치",
+      "passed": true
+    },
+    {
+      "name": "0 기본 공격 몽타주 골격",
+      "passed": true
+    },
+    {
+      "name": "0 기본 공격 몽타주 골격",
+      "passed": true
+    },
+    {
+      "name": "0 기본 공격 몽타주 골격",
+      "passed": true
+    },
+    {
+      "name": "0 가드 킥 몽타주 골격",
+      "passed": true
+    },
+    {
+      "name": "0 가드 킥 몽타주 골격",
+      "passed": true
+    },
+    {
+      "name": "0 대기 상태 계산",
+      "passed": true
+    },
+    {
+      "name": "0 키보드 이동",
+      "passed": true
+    },
+    {
+      "name": "0 이동 중 전환 차단",
+      "passed": true
+    },
+    {
+      "name": "0 기본 공격 시작",
+      "passed": true
+    },
+    {
+      "name": "0 공격 중 전환 차단",
+      "passed": true
+    },
+    {
+      "name": "0 가드 유지",
+      "passed": true
+    },
+    {
+      "name": "0 가드 중 전환 차단",
+      "passed": true
+    },
+    {
+      "name": "0 가드 킥 시작",
+      "passed": true
+    },
+    {
+      "name": "0 점프와 공중 전환 차단",
+      "passed": true
+    },
+    {
+      "name": "0 구르기 시작",
+      "passed": true
+    },
+    {
+      "name": "1 프로필 적용",
+      "passed": true
+    },
+    {
+      "name": "1 같은 플레이어 위치 유지",
+      "passed": true
+    },
+    {
+      "name": "1 체력 유지",
+      "passed": true
+    },
+    {
+      "name": "1 카메라 값 유지",
+      "passed": true
+    },
+    {
+      "name": "1 메시와 애니메이션 골격 일치",
+      "passed": true
+    },
+    {
+      "name": "1 기본 공격 몽타주 골격",
+      "passed": true
+    },
+    {
+      "name": "1 기본 공격 몽타주 골격",
+      "passed": true
+    },
+    {
+      "name": "1 기본 공격 몽타주 골격",
+      "passed": true
+    },
+    {
+      "name": "1 가드 킥 몽타주 골격",
+      "passed": true
+    },
+    {
+      "name": "1 가드 킥 몽타주 골격",
+      "passed": true
+    },
+    {
+      "name": "1 대기 상태 계산",
+      "passed": true
+    },
+    {
+      "name": "1 키보드 이동",
+      "passed": true
+    },
+    {
+      "name": "1 이동 중 전환 차단",
+      "passed": true
+    },
+    {
+      "name": "1 기본 공격 시작",
+      "passed": true
+    },
+    {
+      "name": "1 공격 중 전환 차단",
+      "passed": true
+    },
+    {
+      "name": "1 가드 유지",
+      "passed": true
+    },
+    {
+      "name": "1 가드 중 전환 차단",
+      "passed": true
+    },
+    {
+      "name": "1 가드 킥 시작",
+      "passed": true
+    },
+    {
+      "name": "1 점프와 공중 전환 차단",
+      "passed": true
+    },
+    {
+      "name": "1 구르기 시작",
+      "passed": true
+    },
+    {
+      "name": "2 프로필 적용",
+      "passed": true
+    },
+    {
+      "name": "2 같은 플레이어 위치 유지",
+      "passed": true
+    },
+    {
+      "name": "2 체력 유지",
+      "passed": true
+    },
+    {
+      "name": "2 카메라 값 유지",
+      "passed": true
+    },
+    {
+      "name": "2 메시와 애니메이션 골격 일치",
+      "passed": true
+    },
+    {
+      "name": "2 기본 공격 몽타주 골격",
+      "passed": true
+    },
+    {
+      "name": "2 기본 공격 몽타주 골격",
+      "passed": true
+    },
+    {
+      "name": "2 기본 공격 몽타주 골격",
+      "passed": true
+    },
+    {
+      "name": "2 가드 킥 몽타주 골격",
+      "passed": true
+    },
+    {
+      "name": "2 가드 킥 몽타주 골격",
+      "passed": true
+    },
+    {
+      "name": "2 대기 상태 계산",
+      "passed": true
+    },
+    {
+      "name": "2 키보드 이동",
+      "passed": true
+    },
+    {
+      "name": "2 이동 중 전환 차단",
+      "passed": true
+    },
+    {
+      "name": "2 기본 공격 시작",
+      "passed": true
+    },
+    {
+      "name": "2 공격 중 전환 차단",
+      "passed": true
+    },
+    {
+      "name": "2 가드 유지",
+      "passed": true
+    },
+    {
+      "name": "2 가드 중 전환 차단",
+      "passed": true
+    },
+    {
+      "name": "2 가드 킥 시작",
+      "passed": true
+    },
+    {
+      "name": "2 점프와 공중 전환 차단",
+      "passed": true
+    },
+    {
+      "name": "2 구르기 시작",
+      "passed": true
+    },
+    {
+      "name": "3 프로필 적용",
+      "passed": true
+    },
+    {
+      "name": "3 같은 플레이어 위치 유지",
+      "passed": true
+    },
+    {
+      "name": "3 체력 유지",
+      "passed": true
+    },
+    {
+      "name": "3 카메라 값 유지",
+      "passed": true
+    },
+    {
+      "name": "3 메시와 애니메이션 골격 일치",
+      "passed": true
+    },
+    {
+      "name": "3 기본 공격 몽타주 골격",
+      "passed": true
+    },
+    {
+      "name": "3 기본 공격 몽타주 골격",
+      "passed": true
+    },
+    {
+      "name": "3 기본 공격 몽타주 골격",
+      "passed": true
+    },
+    {
+      "name": "3 가드 킥 몽타주 골격",
+      "passed": true
+    },
+    {
+      "name": "3 가드 킥 몽타주 골격",
+      "passed": true
+    },
+    {
+      "name": "3 대기 상태 계산",
+      "passed": true
+    },
+    {
+      "name": "3 키보드 이동",
+      "passed": true
+    },
+    {
+      "name": "3 이동 중 전환 차단",
+      "passed": true
+    },
+    {
+      "name": "3 기본 공격 시작",
+      "passed": true
+    },
+    {
+      "name": "3 공격 중 전환 차단",
+      "passed": true
+    },
+    {
+      "name": "3 가드 유지",
+      "passed": true
+    },
+    {
+      "name": "3 가드 중 전환 차단",
+      "passed": true
+    },
+    {
+      "name": "3 가드 킥 시작",
+      "passed": true
+    },
+    {
+      "name": "3 점프와 공중 전환 차단",
+      "passed": true
+    },
+    {
+      "name": "3 구르기 시작",
+      "passed": true
+    },
+    {
+      "name": "4 프로필 적용",
+      "passed": true
+    },
+    {
+      "name": "4 같은 플레이어 위치 유지",
+      "passed": true
+    },
+    {
+      "name": "4 체력 유지",
+      "passed": true
+    },
+    {
+      "name": "4 카메라 값 유지",
+      "passed": true
+    },
+    {
+      "name": "4 메시와 애니메이션 골격 일치",
+      "passed": true
+    },
+    {
+      "name": "4 기본 공격 몽타주 골격",
+      "passed": true
+    },
+    {
+      "name": "4 기본 공격 몽타주 골격",
+      "passed": true
+    },
+    {
+      "name": "4 기본 공격 몽타주 골격",
+      "passed": true
+    },
+    {
+      "name": "4 가드 킥 몽타주 골격",
+      "passed": true
+    },
+    {
+      "name": "4 가드 킥 몽타주 골격",
+      "passed": true
+    },
+    {
+      "name": "4 대기 상태 계산",
+      "passed": true
+    },
+    {
+      "name": "4 키보드 이동",
+      "passed": true
+    },
+    {
+      "name": "4 이동 중 전환 차단",
+      "passed": true
+    },
+    {
+      "name": "4 기본 공격 시작",
+      "passed": true
+    },
+    {
+      "name": "4 공격 중 전환 차단",
+      "passed": true
+    },
+    {
+      "name": "4 가드 유지",
+      "passed": true
+    },
+    {
+      "name": "4 가드 중 전환 차단",
+      "passed": true
+    },
+    {
+      "name": "4 가드 킥 시작",
+      "passed": true
+    },
+    {
+      "name": "4 점프와 공중 전환 차단",
+      "passed": true
+    },
+    {
+      "name": "4 구르기 시작",
+      "passed": true
+    },
+    {
+      "name": "5 캐릭터 패널 열림",
+      "passed": true
+    },
+    {
+      "name": "5 미리보기는 현재 선택을 바꾸지 않음",
+      "passed": true
+    },
+    {
+      "name": "5 서윤 탭과 4.5등신 선택",
+      "passed": true
+    },
+    {
+      "name": "5 미제공 서윤 체형 선택 차단",
+      "passed": true
+    },
+    {
+      "name": "5 준비 중 체형 선택 시 후보 유지",
+      "passed": true
+    },
+    {
+      "name": "5 취소 후 기존 체형 유지",
+      "passed": true
+    },
+    {
+      "name": "5 서윤 복귀",
+      "passed": true
+    },
+    {
+      "name": "5 F6 실제 키로 위드 순환 1",
+      "passed": true
+    },
+    {
+      "name": "5 키 전환은 선택 UI를 열지 않음",
+      "passed": true
+    },
+    {
+      "name": "5 F6 유지·자동 반복으로 추가 전환하지 않음",
+      "passed": true
+    },
+    {
+      "name": "5 F6 실제 키로 위드 순환 2",
+      "passed": true
+    },
+    {
+      "name": "5 키 전환은 선택 UI를 열지 않음",
+      "passed": true
+    },
+    {
+      "name": "5 F6 실제 키로 위드 순환 3",
+      "passed": true
+    },
+    {
+      "name": "5 키 전환은 선택 UI를 열지 않음",
+      "passed": true
+    },
+    {
+      "name": "5 F6 실제 키로 위드 순환 4",
+      "passed": true
+    },
+    {
+      "name": "5 키 전환은 선택 UI를 열지 않음",
+      "passed": true
+    },
+    {
+      "name": "5 F6 실제 키로 위드 순환 5",
+      "passed": true
+    },
+    {
+      "name": "5 키 전환은 선택 UI를 열지 않음",
+      "passed": true
+    },
+    {
+      "name": "5 F5 실제 키로 서윤 전환",
+      "passed": true
+    },
+    {
+      "name": "5 서윤 단일 체형은 현재 선택 유지",
+      "passed": true
+    },
+    {
+      "name": "5 캐릭터 패널 중 단축키 전환 차단",
+      "passed": true
+    },
+    {
+      "name": "5 도움말 중 단축키 전환 차단",
+      "passed": true
+    },
+    {
+      "name": "5 콘솔 중 단축키 전환 차단",
+      "passed": true
+    },
+    {
+      "name": "5 F1 도움말에 F5·F6 현재 매핑 반영",
+      "passed": true
+    },
+    {
+      "name": "5 단축키 선택값 저장",
+      "passed": true
+    }
+  ],
+  "conditions": {
+    "fps_limit": 60,
+    "offscreen": true
+  }
+}

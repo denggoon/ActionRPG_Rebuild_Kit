@@ -1,0 +1,12 @@
+{
+  "/Game/Characters/Seoyoon/SecondaryMotion/Seoyoon_SecondaryMotion/SkeletalMeshes/Seoyoon_SecondaryMotion": "/Game/Characters/Mannequins/Seoyoon_SecondaryMotion",
+  "/Game/Characters/With/Variants/V_3_5_Final/SK_With_3_5": "/Game/Characters/Mannequins/SK_With_3_5",
+  "/Game/Characters/With/Variants/V_4_0/SK_With_4_0": "/Game/Characters/Mannequins/SK_With_4_0",
+  "/Game/Characters/With/Variants/V_4_3/SK_With_4_3": "/Game/Characters/Mannequins/SK_With_4_3",
+  "/Game/Characters/With/Variants/V_4_5/SK_With_4_5": "/Game/Characters/Mannequins/SK_With_4_5",
+  "/Game/Characters/NPC/Ambient/Blacksmith/SK_Blacksmith_Resident": "/Game/Characters/Mannequins/SK_Blacksmith_Resident",
+  "/Game/Characters/NPC/Ambient/Guard/SK_Guard_Resident": "/Game/Characters/Mannequins/SK_Guard_Resident",
+  "/Game/Characters/NPC/Ambient/Market/SK_Market_Resident": "/Game/Characters/Mannequins/SK_Market_Resident",
+  "/Game/Characters/NPC/Ambient/Innkeeper/SK_Innkeeper_Resident": "/Game/Characters/Mannequins/SK_Innkeeper_Resident",
+  "/Game/Characters/NPC/Ambient/Child/SK_Child_Seated": "/Game/Characters/Mannequins/SK_Child_Seated"
+}

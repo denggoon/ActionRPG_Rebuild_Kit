@@ -1,0 +1,418 @@
+[
+  {
+    "path": "Manifest_DebugFiles_Win64.txt",
+    "sha256": "3735EFB5B9B14C57AF1D8B65BD03C24CB8FFD26AC7E245D96393A8ABC9B76175"
+  },
+  {
+    "path": "Manifest_NonUFSFiles_Win64.txt",
+    "sha256": "A80B4E0503E10AB3DBF8D198A64A877D36A64106A5DD08736263D2DAF7EC018D"
+  },
+  {
+    "path": "Manifest_UFSFiles_Win64.txt",
+    "sha256": "C24E9A74ACB84E50AB0B7670D7894CB59A7B8A23E6423BC11F7DCC32529C5935"
+  },
+  {
+    "path": "MMO.exe",
+    "sha256": "3CF18238A54D43003D95313B06061A5AB719AFD641692B35CA739C374A85F7AD"
+  },
+  {
+    "path": "NOTICES.txt",
+    "sha256": "BA49AE5586F817B36A2772269F71F899CB1F54B5F2720FAD951319EDD5E140B8"
+  },
+  {
+    "path": "Engine\\Binaries\\ThirdParty\\DbgHelp\\dbghelp.dll",
+    "sha256": "441A7CCEE2F854352366E783FCB79FE895D09AD4C577689319E1A664F296C4A3"
+  },
+  {
+    "path": "Engine\\Binaries\\ThirdParty\\MsQuic\\v220\\win64\\msquic.dll",
+    "sha256": "27C231D80310EA9005A6B0C17054F28887272723477E7292A7F9D63B6D1579EE"
+  },
+  {
+    "path": "Engine\\Binaries\\ThirdParty\\NVIDIA\\NVaftermath\\Win64\\GFSDK_Aftermath_Lib.x64.dll",
+    "sha256": "CE49BE4194706417CCDC57833AEC478FAA1E08646157688C879FE616D43ABD65"
+  },
+  {
+    "path": "Engine\\Binaries\\ThirdParty\\Ogg\\Win64\\VS2015\\libogg_64.dll",
+    "sha256": "C719A5F165E4AFE29E92A7EEE9762C2E9F301A177885AB1AB8D2C7F57D4A86BF"
+  },
+  {
+    "path": "Engine\\Binaries\\ThirdParty\\Vorbis\\Win64\\VS2015\\libvorbis_64.dll",
+    "sha256": "B8A3E31A6C2D401809BAE7AA0FD29F49C2114EECCFBA4DC5C7AC8EDDBD4B7A98"
+  },
+  {
+    "path": "Engine\\Binaries\\ThirdParty\\Vorbis\\Win64\\VS2015\\libvorbisfile_64.dll",
+    "sha256": "6D0E4395BC4D0EF501C3F7F7B4E63FA0CF2AB2CA80328560B7CB10E6D5A171CF"
+  },
+  {
+    "path": "Engine\\Binaries\\ThirdParty\\Vulkan\\Win64\\VkLayer_api_dump.dll",
+    "sha256": "583DB3D1ACD76363F0F67D9DA414DD147CA9FFAB4A47824027351B063FE66AEA"
+  },
+  {
+    "path": "Engine\\Binaries\\ThirdParty\\Vulkan\\Win64\\VkLayer_api_dump.json",
+    "sha256": "9E55221C225DCE4B5448BAC7DADB7E39FD216F51354DDE02E58F950F4A0DD80B"
+  },
+  {
+    "path": "Engine\\Binaries\\ThirdParty\\Vulkan\\Win64\\VkLayer_crash_diagnostic.dll",
+    "sha256": "8E080A40AC452C4B249B9060E2F4C208AF9159AFBA9E75E91D1C55D85E387D04"
+  },
+  {
+    "path": "Engine\\Binaries\\ThirdParty\\Vulkan\\Win64\\VkLayer_crash_diagnostic.json",
+    "sha256": "578BDE354874789671DEE1A96468C965619C9F3BA16CFA65F850E81A80674087"
+  },
+  {
+    "path": "Engine\\Binaries\\ThirdParty\\Vulkan\\Win64\\VkLayer_gfxreconstruct.dll",
+    "sha256": "780C4BCAE69A50E38181EDFD20A58780FA02539F4FF302C8C4A0E2899EE7A0CB"
+  },
+  {
+    "path": "Engine\\Binaries\\ThirdParty\\Vulkan\\Win64\\VkLayer_gfxreconstruct.json",
+    "sha256": "71D4E243A2AF74874F4F61378BDFE3753CB01CE5EB9B98400D83612BF882A815"
+  },
+  {
+    "path": "Engine\\Binaries\\ThirdParty\\Vulkan\\Win64\\VkLayer_khronos_profiles.dll",
+    "sha256": "9682F7F508855980B9C31147493C962D43A0798C4596870CD7C5DEE009859EA2"
+  },
+  {
+    "path": "Engine\\Binaries\\ThirdParty\\Vulkan\\Win64\\VkLayer_khronos_profiles.json",
+    "sha256": "6095C28691757E083A8C1BEF3C69CA76A8B5017E21ACAF55D1BC7E82221A0FBE"
+  },
+  {
+    "path": "Engine\\Binaries\\ThirdParty\\Vulkan\\Win64\\VkLayer_khronos_shader_object.dll",
+    "sha256": "7026DA236CECADD40B6A1723D0881349D9471592D98CABD60994F99DC2DB3E53"
+  },
+  {
+    "path": "Engine\\Binaries\\ThirdParty\\Vulkan\\Win64\\VkLayer_khronos_shader_object.json",
+    "sha256": "18ECAFC9A65E1B7AF8CD0E36DC936026CDB3AED333C4EA5A7C17D6D9465CFAF4"
+  },
+  {
+    "path": "Engine\\Binaries\\ThirdParty\\Vulkan\\Win64\\VkLayer_khronos_synchronization2.dll",
+    "sha256": "485EB9B7F0320BD1AF3AF03DBE3A052D6F5E9CDA14496BBE1A062D626D501EAE"
+  },
+  {
+    "path": "Engine\\Binaries\\ThirdParty\\Vulkan\\Win64\\VkLayer_khronos_synchronization2.json",
+    "sha256": "A1E980A24BE9A16A826B00C27D61B85EE0E2E17226DC9C4E8EEC031879E5F26A"
+  },
+  {
+    "path": "Engine\\Binaries\\ThirdParty\\Vulkan\\Win64\\VkLayer_khronos_validation.dll",
+    "sha256": "27FC6A4CA52244F18337A652DB638865ABD679F6E1D129BF4770FD3E6C4F1A60"
+  },
+  {
+    "path": "Engine\\Binaries\\ThirdParty\\Vulkan\\Win64\\VkLayer_khronos_validation.json",
+    "sha256": "5C464B84457776D92A674DE506F7B7A489294583A7D7609F78FCC52BC4406D09"
+  },
+  {
+    "path": "Engine\\Binaries\\ThirdParty\\Windows\\WinPixEventRuntime\\x64\\WinPixEventRuntime.dll",
+    "sha256": "F5F6F69210CC958B92285FF444E2EF48F5C46B4D6470B07960739DBCB6554B54"
+  },
+  {
+    "path": "Engine\\Binaries\\ThirdParty\\Windows\\XAudio2_9\\x64\\xaudio2_9redist.dll",
+    "sha256": "E6AE545B31A5453F1B1002D434CC802A6088CF05C5FAA414D7EBE00264161506"
+  },
+  {
+    "path": "Engine\\Config\\StagedBuild_MMO.ini",
+    "sha256": "F1945CD6C19E56B3C1C78943EF5EC18116907A4CA1EFC40A57D48AB1DB7ADFC5"
+  },
+  {
+    "path": "Engine\\Content\\Renderer\\TessellationTable.bin",
+    "sha256": "EDC4F3B628A139C5E185BBAECA661C95C1F427368D3B92892C5CFF36C56DD941"
+  },
+  {
+    "path": "Engine\\Content\\Slate\\Cursor\\invisible.cur",
+    "sha256": "FEF3980FA567E9C45D5D8DCAA432A2C1A3F3BB17FE67D7AB198164F56C142AA1"
+  },
+  {
+    "path": "Engine\\Content\\SlateDebug\\Fonts\\LastResort.tps",
+    "sha256": "0F775FA99D05E21D43D2D06D55982B23DCDCCDB512A9A5A07AFF674F212C41B8"
+  },
+  {
+    "path": "Engine\\Content\\SlateDebug\\Fonts\\LastResort.ttf",
+    "sha256": "FFF0F8DE0B868B964950FE97C9B60F893E9BC85A4F90B3629C5693DB058B97B9"
+  },
+  {
+    "path": "Engine\\Extras\\GPUDumpViewer\\GPUDumpViewer.html",
+    "sha256": "EB599B5171E99D7C2E35732ABF9525BAEB39B9C2AC86619522F307C57CC90384"
+  },
+  {
+    "path": "Engine\\Extras\\GPUDumpViewer\\OpenGPUDumpViewer.bat",
+    "sha256": "E8F7EF9C88697041BD87902B76E52558979CA866C7450B1DA108A94A027F441B"
+  },
+  {
+    "path": "Engine\\Extras\\GPUDumpViewer\\OpenGPUDumpViewer.sh",
+    "sha256": "1B222B5D5AAD6DD9B5B9F0A1C72D38635149540F2C7A368600EC76C1D304390A"
+  },
+  {
+    "path": "Engine\\Plugins\\NNE\\NNERuntimeORT\\Binaries\\ThirdParty\\Onnxruntime\\Win64\\onnxruntime.dll",
+    "sha256": "EACC4D935137D67AB0CC1B896472D1DE551DFC6545ED9AD74AB842400272E036"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-core-console-l1-1-0.dll",
+    "sha256": "62C5CC7F6AB3A31692318E15A3645A61788FE0818DD7F0188B9FB0B75CD4C638"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-core-console-l1-2-0.dll",
+    "sha256": "9D35912DF913CE1FDB4C97C42F89E5E5889680933C33FAC00ECEC015E5013B76"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-core-datetime-l1-1-0.dll",
+    "sha256": "2861A8D1EBA980AD88094AA5DC696BF4AAB90AA8EB74BC6A6BA1B277CE4E01EE"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-core-debug-l1-1-0.dll",
+    "sha256": "776C1E7939516BE273D30C00CF1E91127772489241C514BC973986D00E3FF7D0"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-core-errorhandling-l1-1-0.dll",
+    "sha256": "02612A6F33F777CDAAB37174B7F90BA81CFAFAB37B354A601258FEF4F5ADB2E2"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-core-fibers-l1-1-0.dll",
+    "sha256": "7EE4A0B547BC91368F38E0937189771F72AE75DB55A859F383C69E0BED0E9BEB"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-core-file-l1-1-0.dll",
+    "sha256": "DD563CE07CD2304D1007BE19B492D16B5FC36B84A602DFA4514F5B3E49A072A8"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-core-file-l1-2-0.dll",
+    "sha256": "0CA2FF8C2BFC96BD9F3009B552872F29D2B3F10AFF4529C129E65F2B9B11D6AF"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-core-file-l2-1-0.dll",
+    "sha256": "7A1186848E9AD3728E6212BB0CF61DCC990CD26D1BC048544922F27B68C852FE"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-core-handle-l1-1-0.dll",
+    "sha256": "CAA5ABA96F3377B29D987DB5E3D4795E2F0F20FE42E626B0134CDB3A5C7B0406"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-core-heap-l1-1-0.dll",
+    "sha256": "B5F8025E13A5E0242FCAA9E127EA87932F4FF416DC873F9DCC4C004067C164E3"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-core-interlocked-l1-1-0.dll",
+    "sha256": "97844E29076A5DC1A8009774818AFBF37E3F3D0E561C6D7682357AAABCFB58AA"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-core-libraryloader-l1-1-0.dll",
+    "sha256": "06EC578281BA6BA69E0B184D7E3D18D9D965EE1E4A68F9AE2D54824CB282D339"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-core-localization-l1-2-0.dll",
+    "sha256": "C24A067D31F96D9CFDE0B4A009BA9A021EDD526AC43AAEBFF2E4B341047A7668"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-core-memory-l1-1-0.dll",
+    "sha256": "E66987BD76783E752975595B35F82A3BE308515B638C12CAC2134B5FBDFAC935"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-core-namedpipe-l1-1-0.dll",
+    "sha256": "FB1C069D005B14FABB2B70BBD50E2F25889699FE2E1CB2372BCDF15D824B711B"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-core-processenvironment-l1-1-0.dll",
+    "sha256": "49B0C52F1F3088093A66679101699A4340EA88B2A8119309D7796880C292CD2B"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-core-processthreads-l1-1-0.dll",
+    "sha256": "53D3EA9E5F5D67EC714C66E84DDB85861B99D1F26884A43260F86CF49CD4303F"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-core-processthreads-l1-1-1.dll",
+    "sha256": "E5EA4FA5835F81AE9320118030BC79883D05437E7FBA9CAC66FBF0E9A62068AE"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-core-profile-l1-1-0.dll",
+    "sha256": "0BE3F0EDA61E60BB450FBC819FBCD92D13352F6FEEFBF380CA6AB0BBED0DBAFD"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-core-rtlsupport-l1-1-0.dll",
+    "sha256": "AF00418AA23790F12C3EE244ECE0FC54428E4BFEF0B36E7035C3A0B8ACFDCD06"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-core-string-l1-1-0.dll",
+    "sha256": "F9FDF2C489569345905504078D6C98B6AE1E09AE961CC2A5642C273C33BD0771"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-core-synch-l1-1-0.dll",
+    "sha256": "955FD06D8B2BD0C638F61ED887EB1BEC7A8034EA7657B22DF45B769ECFF168AE"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-core-synch-l1-2-0.dll",
+    "sha256": "15F49CECDBD61EE30041053F7652975450E0F1F8E141CAFA35C8A8D9A3BF84DD"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-core-sysinfo-l1-1-0.dll",
+    "sha256": "DD25C6BE46FB2F5E819931DE0D2CEDBCAEBD3752373D8CD04C10A89DA20BDF2C"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-core-timezone-l1-1-0.dll",
+    "sha256": "4FF2492A7142BBBE2297BB95D6249931B10B0327E20ECA5F6D4C7753C2B35F31"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-core-util-l1-1-0.dll",
+    "sha256": "C6E4D3C9912BA7D5B449DB02E92E361636669D9FD9952B2A4E7A45B38ACCE841"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-crt-conio-l1-1-0.dll",
+    "sha256": "D3E840DB2067920A86D1253D39900C56FE85F66BCD52657EA79D145EEE338396"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-crt-convert-l1-1-0.dll",
+    "sha256": "8B2F478171DB4A262E5B25DDEE8AEB2F4618A3D36D3F693A75F25EA4112928A2"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-crt-environment-l1-1-0.dll",
+    "sha256": "1825A169AF59935A9F311670E155B6DAC0FA3C7CE2D03B31C9CB481F2DEE174D"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-crt-filesystem-l1-1-0.dll",
+    "sha256": "17E8365B5A99D22C1FF7551C1147420F2100F74B661A88F80EA15F4132D71FB7"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-crt-heap-l1-1-0.dll",
+    "sha256": "2FA25875233EA1EB7CD75D62697DEEA9E5E484DD9B725BB8531E075B660BEB6E"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-crt-locale-l1-1-0.dll",
+    "sha256": "65668C21DB61B9E561E0054898FB46A8E0C854C1575366E85D437FCD03DA3199"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-crt-math-l1-1-0.dll",
+    "sha256": "B77DD35B56F9B2D97B54422F6FDA1AC480BEC72E377BFA84A929A8DFC1A04ED9"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-crt-multibyte-l1-1-0.dll",
+    "sha256": "541210044B9CF83A1F2FA11A1A4CFD05FB4F33AAD70CDFDFC71BA4503526D3C8"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-crt-private-l1-1-0.dll",
+    "sha256": "4EE990EFCD8D3EC43F65AB061855B4D4C8D6AA38D52D98670CA6C9E0B6599A55"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-crt-process-l1-1-0.dll",
+    "sha256": "0FB849747E1BE0A0E5EA4FE0BA3EF0698E07DB29C7B5F92838E98D94E6402A14"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-crt-runtime-l1-1-0.dll",
+    "sha256": "F8F6CBF7143802D4A765021E72BAD93B6F8C85353CB59117DFE956B51CE9E144"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-crt-stdio-l1-1-0.dll",
+    "sha256": "DC081ECD07DCBE182B9E5417ADDE8761D24A8C8127ACE9893241E8A087992458"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-crt-string-l1-1-0.dll",
+    "sha256": "7734DFFB137F1B29883AA947A7EE66CFF295B3C8EF7E01D0B4FAEE3FB31770B8"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-crt-time-l1-1-0.dll",
+    "sha256": "78FFC90200D201E424F5FB65AF3B65213869603DF8E042CD37B0AB95CBB4E644"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\api-ms-win-crt-utility-l1-1-0.dll",
+    "sha256": "F7A94D876CE24A6AB36B70AA47AD6F079746445A444A4582DFB46BC99A23FC27"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\concrt140.dll",
+    "sha256": "AA0120C8051FD75257CF88DD4C69516B7D010914F7B6278DF049C42EA81289C8"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\MMO.exe",
+    "sha256": "9A1E5E5F9C1C80A823BAECBA1B214C91F24CA73F550B93CE0D3FA49BA3A46C5A"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\MMO.pdb",
+    "sha256": "8CE3E42D658C3125C0AFD60BC6E0E6909C86151B10929DCFF5D749FE995C4FC1"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\msvcp140_1.dll",
+    "sha256": "4BB35C5C93EB3E4D92171B3A9AA8158535788DD235555631331D53963F1A1163"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\msvcp140_2.dll",
+    "sha256": "B5F272A5705D9EED2A2D7245638C48E26FF7A4D8CD9443547D33DBDAD6CDC81C"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\msvcp140_atomic_wait.dll",
+    "sha256": "9F00BC467D57454D88469F42CF46D17A8CE8116D5E6FCC425E9BC9844A882396"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\msvcp140_codecvt_ids.dll",
+    "sha256": "8E40E37A254A7EC963FCBFB3E7C9383F7F601275DF4AF6D1FD36A1D48A0A806B"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\msvcp140.dll",
+    "sha256": "814210D5E83EAD6E6EF69C4E089507CD63E6FFE0F3AEA2D928250BC8AFFC6CD3"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\tbb12.dll",
+    "sha256": "C489B6BD4DD2BE18D4F8778E3F86CAA7672EC8A206C9A54228B3BB60E2923F76"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\tbbmalloc.dll",
+    "sha256": "ACA208101BBA1E440E6FAE6580EEDD45508EC405C9674063BAF7CA23D29316BD"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\ucrtbase.dll",
+    "sha256": "EAA10E7CA6A2D45F9CF62F360F8CD1E98CAB09063D5102FA327F0E7E846A02F5"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\vccorlib140.dll",
+    "sha256": "023A9EBA269D8862F90075634DF7F3AC85A4EF6D07A1E21B5C294D1211E428E3"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\vcruntime140_1.dll",
+    "sha256": "25A9DE8866E3084B403FAB5DD550D8980DBCA6B046785A1C1B0FB3D4C751541C"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\vcruntime140_threads.dll",
+    "sha256": "4E7EB5B91EA4F32F838A5E3BB415C25E6151D1618BFABA7BB512A7692ACCB004"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\vcruntime140.dll",
+    "sha256": "6EF1D7591860859E7665DEA6BD95825DBB3DF516DE2E2223E341B2615FA151D3"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\X3DAudio1_7.dll",
+    "sha256": "06AB1497697DF042FB87CBA23929A95AD1D9B6704335A3C99EB90443AC574E70"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\XAPOFX1_5.dll",
+    "sha256": "4A190E74FCE063CEF205A5B9DC774DED80F7106A2A108282909FB963908AE833"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\XAudio2_7.dll",
+    "sha256": "BD0A6BEC775A55C1461EF8568E8092712E51C703D426A97AAD0BA61DACAF6E68"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\D3D12\\x64\\D3D12Core.dll",
+    "sha256": "F0CBDBA3043BC30E2A17DFD7D6C05E61C9C4098EB1D5EE8CCD2AB3F4696E8E20"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\D3D12\\x64\\d3d12SDKLayers.dll",
+    "sha256": "180A630861DC88D26DB517DA787009EDF75E4C83309B819814B84B86F8DB36C1"
+  },
+  {
+    "path": "MMO\\Binaries\\Win64\\DML\\x64\\DirectML.dll",
+    "sha256": "4E357E48C3FB00E5AC868F2B33BA5576873C013349E2CC1D7A9BE0071253AC62"
+  },
+  {
+    "path": "MMO\\Content\\Paks\\global.ucas",
+    "sha256": "3D56E7CB1F6E9B5C7BE0710C80BB7E96E9CAA1B771AF425C4F25044AA9FC29D2"
+  },
+  {
+    "path": "MMO\\Content\\Paks\\global.utoc",
+    "sha256": "7F1EEFD81C8778E6001C71B3877DFEFB9F4A61E2C76B7099BD1BF9B8C456F9D1"
+  },
+  {
+    "path": "MMO\\Content\\Paks\\MMO-Windows.pak",
+    "sha256": "15D2ADDE9C373E2F1CA866BCB53F16872741EA277094511E054722547385A324"
+  },
+  {
+    "path": "MMO\\Content\\Paks\\MMO-Windows.ucas",
+    "sha256": "6045C3E8B0A956912EEF892DF9F3A9DB0AB2615B15E896E42524A939DB666E17"
+  },
+  {
+    "path": "MMO\\Content\\Paks\\MMO-Windows.utoc",
+    "sha256": "0522BBEF7CF59027DC1D47C488C6B0508CE4E7F816383886899519AB2B311D6C"
+  }
+]

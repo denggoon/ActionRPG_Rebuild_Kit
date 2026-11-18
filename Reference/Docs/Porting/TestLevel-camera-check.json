@@ -1,0 +1,34 @@
+{
+  "mesh_yaw": -90.0,
+  "samples": {
+    "default": [
+      -550.0,
+      -550.0,
+      680.0
+    ],
+    "close_up": [
+      -158.47,
+      -158.47,
+      160.3
+    ],
+    "zoom_out": [
+      -880.05,
+      -880.05,
+      1117.92
+    ],
+    "orbit_90": [
+      550.03,
+      -550.03,
+      679.95
+    ],
+    "top_down": [
+      26.32,
+      -26.32,
+      1016.07
+    ]
+  },
+  "default_distance_cm": 1033.15,
+  "close_up_distance_cm": 275.54,
+  "zoom_out_distance_cm": 1672.94,
+  "passed": true
+}

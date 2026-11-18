@@ -1,0 +1,146 @@
+{
+  "effects": {
+    "error": null,
+    "held_combo_order": true,
+    "materials_ready": true,
+    "every_ground_swing_has_trail": true,
+    "ground_combo_has_no_impact": true,
+    "ordinary_jump_has_no_impact": true,
+    "single_air_impact_once": true,
+    "double_air_impact_once": true,
+    "air_trail_visible": true,
+    "bounded_geometry": true,
+    "cleaned_up": true,
+    "passed": true
+  },
+  "regression": {
+    "air": {
+      "single": {
+        "phases": [
+          "DESCENDING",
+          "LANDING_RECOVERY",
+          "RAISING",
+          "STRIKING"
+        ],
+        "all_phases": true,
+        "rises_while_raising": true,
+        "falls_while_striking": true,
+        "airborne_hover_seconds": 0,
+        "gravity_restored": true,
+        "horizontal_path_cm": 0.0,
+        "turns": true,
+        "recovery_seconds": 0.32817360758781433,
+        "recovered": true,
+        "jump_count": 1,
+        "passed": true
+      },
+      "double": {
+        "phases": [
+          "DESCENDING",
+          "LANDING_RECOVERY",
+          "RAISING",
+          "STRIKING"
+        ],
+        "all_phases": true,
+        "rises_while_raising": true,
+        "falls_while_striking": true,
+        "airborne_hover_seconds": 0,
+        "gravity_restored": true,
+        "horizontal_path_cm": 0.0,
+        "turns": true,
+        "recovery_seconds": 0.34167100116610527,
+        "recovered": true,
+        "jump_count": 2,
+        "passed": true
+      },
+      "error": null,
+      "passed": true
+    },
+    "held_attack": {
+      "stages": [
+        1,
+        2,
+        3,
+        1,
+        2,
+        3
+      ],
+      "held_repeats": true,
+      "weapon_kept": true,
+      "release_stops": true,
+      "passed": true
+    },
+    "combo_cycle": {
+      "stages": [
+        1,
+        2,
+        3,
+        1,
+        2,
+        3,
+        1
+      ],
+      "cycles": true,
+      "weapon_kept": true,
+      "ends_without_input": true,
+      "passed": true
+    },
+    "advance": {
+      "advance_cm": {
+        "1": 90.00000296626425,
+        "2": 109.99999640352394,
+        "3": 180.0000010052827
+      },
+      "advance_distances": true,
+      "left_click_starts_attack": true,
+      "combo_123": true,
+      "turn_input_works": true,
+      "wall_travel_cm": 39.992211409088576,
+      "wall_blocks_advance": true,
+      "weapon_dismissed": true,
+      "no_popup": true,
+      "error": null,
+      "passed": true
+    },
+    "combat": {
+      "combo_stages": [
+        1,
+        2,
+        3
+      ],
+      "combo_123": true,
+      "locked_speed": 561.1148253000546,
+      "attack_path_cm": 379.9995325016867,
+      "input_movement_blocked": true,
+      "turns_while_attacking": true,
+      "weapon_shown": true,
+      "weapon_hidden_after": true,
+      "movement_cancel": true,
+      "no_attack_popup": true,
+      "jump_blocked": true,
+      "air_attack_accepted": true,
+      "error": null,
+      "passed": true
+    },
+    "locomotion": {
+      "states": [
+        "Fall",
+        "GroundMovement",
+        "JumpStart",
+        "Landing"
+      ],
+      "animation_class": "ABP_SeoyoonLocomotion_C",
+      "idle_walk_run": true,
+      "jump_start_fall_landing": true,
+      "double_jump": true,
+      "fall_to_jump_start": true,
+      "landed": true,
+      "root_motion_disabled": true,
+      "method": "PIE에서 조이스틱 입력과 RequestJump를 호출하고 실제 AnimInstance 상태를 매 프레임 기록",
+      "error": null,
+      "passed": true
+    },
+    "passed": true
+  },
+  "passed": true
+}

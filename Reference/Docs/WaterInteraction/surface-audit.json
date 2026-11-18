@@ -1,0 +1,428 @@
+[
+  {
+    "actor": "SM_WaterMill_House",
+    "component": "/Game/Levels/MainSet14_MMO.MainSet14_MMO:PersistentLevel.SM_WaterMill_House_3.StaticMeshComponent0",
+    "mesh": "/Game/StylizedProvencal/Meshes/SM_WaterMill_House.SM_WaterMill_House",
+    "materials": [
+      "/Game/StylizedProvencal/Materials/MI_WoodenMeshes.MI_WoodenMeshes",
+      "/Game/StylizedProvencal/Materials/MI_Atlas.MI_Atlas",
+      "/Game/StylizedProvencal/Materials/MI_Windows.MI_Windows",
+      "/Game/StylizedProvencal/Materials/MI_House_Walls_VertexPaint.MI_House_Walls_VertexPaint",
+      "/Game/StylizedProvencal/Materials/MI_RoofTile_VertexPaint.MI_RoofTile_VertexPaint",
+      "/Game/StylizedProvencal/Materials/MI_RoofTile_Meshes_VertexPaint.MI_RoofTile_Meshes_VertexPaint",
+      "/Game/StylizedProvencal/Materials/MI_Rocks_Bricks.MI_Rocks_Bricks"
+    ],
+    "location": "<Struct 'Vector' (0x000001C6FA406D60) {x: -820.000000, y: -2060.000000, z: 210.000000}>",
+    "rotation": "<Struct 'Rotator' (0x000001C6FA406D60) {pitch: 0.000000, yaw: 170.000458, roll: -0.000000}>",
+    "scale": "<Struct 'Vector' (0x000001C6FA406D60) {x: 1.000000, y: 1.000000, z: 1.000000}>",
+    "origin": "<Struct 'Vector' (0x000001C70AC86A40) {x: -820.000050, y: -2059.999929, z: 699.735352}>",
+    "extent": "<Struct 'Vector' (0x000001C6FA4D1BE0) {x: 766.455458, y: 1010.573262, z: 579.474976}>",
+    "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+    "profile": "BlockAll"
+  },
+  {
+    "actor": "SM_WaterMill_House2",
+    "component": "/Game/Levels/MainSet14_MMO.MainSet14_MMO:PersistentLevel.SM_WaterMill_House2_12.StaticMeshComponent0",
+    "mesh": "/Game/StylizedProvencal/Meshes/SM_WaterMill_House.SM_WaterMill_House",
+    "materials": [
+      "/Game/StylizedProvencal/Materials/MI_WoodenMeshes.MI_WoodenMeshes",
+      "/Game/StylizedProvencal/Materials/MI_Atlas.MI_Atlas",
+      "/Game/StylizedProvencal/Materials/MI_Windows.MI_Windows",
+      "/Game/StylizedProvencal/Materials/MI_House_Walls_VertexPaint.MI_House_Walls_VertexPaint",
+      "/Game/StylizedProvencal/Materials/MI_RoofTile_VertexPaint.MI_RoofTile_VertexPaint",
+      "/Game/StylizedProvencal/Materials/MI_RoofTile_Meshes_VertexPaint.MI_RoofTile_Meshes_VertexPaint",
+      "/Game/StylizedProvencal/Materials/MI_Rocks_Bricks.MI_Rocks_Bricks"
+    ],
+    "location": "<Struct 'Vector' (0x000001C70AC86A40) {x: 12838.182617, y: -7971.676270, z: 1222.053833}>",
+    "rotation": "<Struct 'Rotator' (0x000001C70AC86A40) {pitch: 0.000000, yaw: -66.300980, roll: 0.000000}>",
+    "scale": "<Struct 'Vector' (0x000001C70AC86A40) {x: 1.000000, y: 1.000000, z: 1.000000}>",
+    "origin": "<Struct 'Vector' (0x000001C6FA4077B0) {x: 12838.182586, y: -7971.676350, z: 1711.789185}>",
+    "extent": "<Struct 'Vector' (0x000001C6FA406D60) {x: 1087.885332, y: 933.278267, z: 579.474976}>",
+    "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+    "profile": "BlockAll"
+  },
+  {
+    "actor": "SM_WaterMill_House3",
+    "component": "/Game/Levels/MainSet14_MMO.MainSet14_MMO:PersistentLevel.SM_WaterMill_House3_13.StaticMeshComponent0",
+    "mesh": "/Game/StylizedProvencal/Meshes/SM_WaterMill_House.SM_WaterMill_House",
+    "materials": [
+      "/Game/StylizedProvencal/Materials/MI_WoodenMeshes.MI_WoodenMeshes",
+      "/Game/StylizedProvencal/Materials/MI_Atlas.MI_Atlas",
+      "/Game/StylizedProvencal/Materials/MI_Windows.MI_Windows",
+      "/Game/StylizedProvencal/Materials/MI_House_Walls_VertexPaint.MI_House_Walls_VertexPaint",
+      "/Game/StylizedProvencal/Materials/MI_RoofTile_VertexPaint.MI_RoofTile_VertexPaint",
+      "/Game/StylizedProvencal/Materials/MI_RoofTile_Meshes_VertexPaint.MI_RoofTile_Meshes_VertexPaint",
+      "/Game/StylizedProvencal/Materials/MI_Rocks_Bricks.MI_Rocks_Bricks"
+    ],
+    "location": "<Struct 'Vector' (0x000001C6FA4077B0) {x: 15115.503906, y: -8097.048828, z: 1222.053833}>",
+    "rotation": "<Struct 'Rotator' (0x000001C6FA4077B0) {pitch: 0.000000, yaw: 8.338190, roll: -0.000000}>",
+    "scale": "<Struct 'Vector' (0x000001C6FA4077B0) {x: 1.000000, y: 1.000000, z: 1.000000}>",
+    "origin": "<Struct 'Vector' (0x000001C70AC86A40) {x: 15115.503975, y: -8097.048880, z: 1711.789185}>",
+    "extent": "<Struct 'Vector' (0x000001C6FA42D190) {x: 743.042006, y: 997.164688, z: 579.474976}>",
+    "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+    "profile": "BlockAll"
+  },
+  {
+    "actor": "SM_WaterMill_House4",
+    "component": "/Game/Levels/MainSet14_MMO.MainSet14_MMO:PersistentLevel.SM_WaterMill_House4_14.StaticMeshComponent0",
+    "mesh": "/Game/StylizedProvencal/Meshes/SM_WaterMill_House.SM_WaterMill_House",
+    "materials": [
+      "/Game/StylizedProvencal/Materials/MI_WoodenMeshes.MI_WoodenMeshes",
+      "/Game/StylizedProvencal/Materials/MI_Atlas.MI_Atlas",
+      "/Game/StylizedProvencal/Materials/MI_Windows.MI_Windows",
+      "/Game/StylizedProvencal/Materials/MI_House_Walls_VertexPaint.MI_House_Walls_VertexPaint",
+      "/Game/StylizedProvencal/Materials/MI_RoofTile_VertexPaint.MI_RoofTile_VertexPaint",
+      "/Game/StylizedProvencal/Materials/MI_RoofTile_Meshes_VertexPaint.MI_RoofTile_Meshes_VertexPaint",
+      "/Game/StylizedProvencal/Materials/MI_Rocks_Bricks.MI_Rocks_Bricks"
+    ],
+    "location": "<Struct 'Vector' (0x000001C6FA42D190) {x: 16322.100586, y: -8392.633789, z: 1222.053833}>",
+    "rotation": "<Struct 'Rotator' (0x000001C6FA42D190) {pitch: 0.000000, yaw: 3.164270, roll: -0.000000}>",
+    "scale": "<Struct 'Vector' (0x000001C6FA42D190) {x: 1.000000, y: 1.000000, z: 1.000000}>",
+    "origin": "<Struct 'Vector' (0x000001C6FA4077B0) {x: 16322.100650, y: -8392.633847, z: 1711.789185}>",
+    "extent": "<Struct 'Vector' (0x000001C6FA42D780) {x: 666.215729, y: 950.090779, z: 579.474976}>",
+    "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+    "profile": "BlockAll"
+  },
+  {
+    "actor": "SM_WaterMill_House5",
+    "component": "/Game/Levels/MainSet14_MMO.MainSet14_MMO:PersistentLevel.SM_WaterMill_House5_15.StaticMeshComponent0",
+    "mesh": "/Game/StylizedProvencal/Meshes/SM_WaterMill_House.SM_WaterMill_House",
+    "materials": [
+      "/Game/StylizedProvencal/Materials/MI_WoodenMeshes.MI_WoodenMeshes",
+      "/Game/StylizedProvencal/Materials/MI_Atlas.MI_Atlas",
+      "/Game/StylizedProvencal/Materials/MI_Windows.MI_Windows",
+      "/Game/StylizedProvencal/Materials/MI_House_Walls_VertexPaint.MI_House_Walls_VertexPaint",
+      "/Game/StylizedProvencal/Materials/MI_RoofTile_VertexPaint.MI_RoofTile_VertexPaint",
+      "/Game/StylizedProvencal/Materials/MI_RoofTile_Meshes_VertexPaint.MI_RoofTile_Meshes_VertexPaint",
+      "/Game/StylizedProvencal/Materials/MI_Rocks_Bricks.MI_Rocks_Bricks"
+    ],
+    "location": "<Struct 'Vector' (0x000001C6FA42D780) {x: 17601.187500, y: -8296.457031, z: 1222.053833}>",
+    "rotation": "<Struct 'Rotator' (0x000001C6FA42D780) {pitch: 0.000000, yaw: 77.802887, roll: -0.000000}>",
+    "scale": "<Struct 'Vector' (0x000001C6FA42D780) {x: 1.000000, y: 1.000000, z: 1.000000}>",
+    "origin": "<Struct 'Vector' (0x000001C6FA42D730) {x: 17601.187573, y: -8296.456984, z: 1711.789185}>",
+    "extent": "<Struct 'Vector' (0x000001C6FA42D190) {x: 1027.002645, y: 796.432767, z: 579.474976}>",
+    "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+    "profile": "BlockAll"
+  },
+  {
+    "actor": "SM_WaterMill_House6",
+    "component": "/Game/Levels/MainSet14_MMO.MainSet14_MMO:PersistentLevel.SM_WaterMill_House6_16.StaticMeshComponent0",
+    "mesh": "/Game/StylizedProvencal/Meshes/SM_WaterMill_House.SM_WaterMill_House",
+    "materials": [
+      "/Game/StylizedProvencal/Materials/MI_WoodenMeshes.MI_WoodenMeshes",
+      "/Game/StylizedProvencal/Materials/MI_Atlas.MI_Atlas",
+      "/Game/StylizedProvencal/Materials/MI_Windows.MI_Windows",
+      "/Game/StylizedProvencal/Materials/MI_House_Walls_VertexPaint.MI_House_Walls_VertexPaint",
+      "/Game/StylizedProvencal/Materials/MI_RoofTile_VertexPaint.MI_RoofTile_VertexPaint",
+      "/Game/StylizedProvencal/Materials/MI_RoofTile_Meshes_VertexPaint.MI_RoofTile_Meshes_VertexPaint",
+      "/Game/StylizedProvencal/Materials/MI_Rocks_Bricks.MI_Rocks_Bricks"
+    ],
+    "location": "<Struct 'Vector' (0x000001C6FA42D730) {x: 9424.344727, y: -10862.336914, z: 1222.053833}>",
+    "rotation": "<Struct 'Rotator' (0x000001C6FA42D730) {pitch: 0.000000, yaw: -47.220810, roll: 0.000000}>",
+    "scale": "<Struct 'Vector' (0x000001C6FA42D730) {x: 1.000000, y: 1.000000, z: 1.000000}>",
+    "origin": "<Struct 'Vector' (0x000001C6FA42D6E0) {x: 9424.344723, y: -10862.337000, z: 1711.789185}>",
+    "extent": "<Struct 'Vector' (0x000001C6FA42D780) {x: 1092.113312, y: 1075.620937, z: 579.474976}>",
+    "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+    "profile": "BlockAll"
+  },
+  {
+    "actor": "BP_RiverSpline",
+    "component": "/Game/Levels/MainSet14_MMO.MainSet14_MMO:PersistentLevel.BP_RiverSpline_2.NODE_AddSplineMeshComponent-1",
+    "mesh": "/Game/StylizedProvencal/Meshes/SM_RiverPlane.SM_RiverPlane",
+    "materials": [
+      "/Game/StylizedProvencal/Materials/MI_Water_01.MI_Water_01"
+    ],
+    "location": "<Struct 'Vector' (0x000001C6FA42D780) {x: -1840.637573, y: 821.448975, z: 432.494080}>",
+    "rotation": "<Struct 'Rotator' (0x000001C6FA42D780) {pitch: -0.000000, yaw: -90.424866, roll: -0.000000}>",
+    "scale": "<Struct 'Vector' (0x000001C6FA42D780) {x: 3.383920, y: 11.230705, z: 3.303781}>",
+    "origin": "<Struct 'Vector' (0x000001C6FA42D690) {x: -1408.618446, y: 16402.881442, z: 379.618284}>",
+    "extent": "<Struct 'Vector' (0x000001C6FA42D730) {x: 1760.808165, y: 2335.517941, z: 0.599520}>",
+    "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+    "profile": "NoCollision"
+  },
+  {
+    "actor": "BP_RiverSpline",
+    "component": "/Game/Levels/MainSet14_MMO.MainSet14_MMO:PersistentLevel.BP_RiverSpline_2.NODE_AddSplineMeshComponent-1_0",
+    "mesh": "/Game/StylizedProvencal/Meshes/SM_RiverPlane.SM_RiverPlane",
+    "materials": [
+      "/Game/StylizedProvencal/Materials/MI_Water_01.MI_Water_01"
+    ],
+    "location": "<Struct 'Vector' (0x000001C6FA42D730) {x: -1840.637573, y: 821.448975, z: 432.494080}>",
+    "rotation": "<Struct 'Rotator' (0x000001C6FA42D730) {pitch: -0.000000, yaw: -90.424866, roll: -0.000000}>",
+    "scale": "<Struct 'Vector' (0x000001C6FA42D730) {x: 3.383920, y: 11.230705, z: 3.303781}>",
+    "origin": "<Struct 'Vector' (0x000001C6FA42D780) {x: -153.275232, y: 12672.934141, z: 384.217682}>",
+    "extent": "<Struct 'Vector' (0x000001C6FA42D6E0) {x: 1789.686165, y: 1480.682126, z: 3.999879}>",
+    "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+    "profile": "NoCollision"
+  },
+  {
+    "actor": "BP_RiverSpline",
+    "component": "/Game/Levels/MainSet14_MMO.MainSet14_MMO:PersistentLevel.BP_RiverSpline_2.NODE_AddSplineMeshComponent-1_1",
+    "mesh": "/Game/StylizedProvencal/Meshes/SM_RiverPlane.SM_RiverPlane",
+    "materials": [
+      "/Game/StylizedProvencal/Materials/MI_Water_01.MI_Water_01"
+    ],
+    "location": "<Struct 'Vector' (0x000001C6FA42D6E0) {x: -1840.637573, y: 821.448975, z: 432.494080}>",
+    "rotation": "<Struct 'Rotator' (0x000001C6FA42D6E0) {pitch: -0.000000, yaw: -90.424866, roll: -0.000000}>",
+    "scale": "<Struct 'Vector' (0x000001C6FA42D6E0) {x: 3.383920, y: 11.230705, z: 3.303781}>",
+    "origin": "<Struct 'Vector' (0x000001C6FA42D730) {x: 322.852815, y: 9042.280791, z: 403.194245}>",
+    "extent": "<Struct 'Vector' (0x000001C6FA42D690) {x: 1340.276220, y: 2196.434330, z: 14.976684}>",
+    "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+    "profile": "NoCollision"
+  },
+  {
+    "actor": "BP_RiverSpline",
+    "component": "/Game/Levels/MainSet14_MMO.MainSet14_MMO:PersistentLevel.BP_RiverSpline_2.NODE_AddSplineMeshComponent-1_10",
+    "mesh": "/Game/StylizedProvencal/Meshes/SM_RiverPlane.SM_RiverPlane",
+    "materials": [
+      "/Game/StylizedProvencal/Materials/MI_Water_01.MI_Water_01"
+    ],
+    "location": "<Struct 'Vector' (0x000001C6FA42D690) {x: -1840.637573, y: 821.448975, z: 432.494080}>",
+    "rotation": "<Struct 'Rotator' (0x000001C6FA42D690) {pitch: -0.000000, yaw: -90.424866, roll: -0.000000}>",
+    "scale": "<Struct 'Vector' (0x000001C6FA42D690) {x: 3.383920, y: 11.230705, z: 3.303781}>",
+    "origin": "<Struct 'Vector' (0x000001C6FA42D6E0) {x: -1935.191681, y: -2676.837270, z: 43.838198}>",
+    "extent": "<Struct 'Vector' (0x000001C6FA42D780) {x: 1236.985946, y: 377.386810, z: 5.447199}>",
+    "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+    "profile": "NoCollision"
+  },
+  {
+    "actor": "BP_RiverSpline",
+    "component": "/Game/Levels/MainSet14_MMO.MainSet14_MMO:PersistentLevel.BP_RiverSpline_2.NODE_AddSplineMeshComponent-1_11",
+    "mesh": "/Game/StylizedProvencal/Meshes/SM_RiverPlane.SM_RiverPlane",
+    "materials": [
+      "/Game/StylizedProvencal/Materials/MI_Water_01.MI_Water_01"
+    ],
+    "location": "<Struct 'Vector' (0x000001C6FA42D780) {x: -1840.637573, y: 821.448975, z: 432.494080}>",
+    "rotation": "<Struct 'Rotator' (0x000001C6FA42D780) {pitch: -0.000000, yaw: -90.424866, roll: -0.000000}>",
+    "scale": "<Struct 'Vector' (0x000001C6FA42D780) {x: 3.383920, y: 11.230705, z: 3.303781}>",
+    "origin": "<Struct 'Vector' (0x000001C6FA42D690) {x: -2239.913241, y: -3546.669297, z: 37.987504}>",
+    "extent": "<Struct 'Vector' (0x000001C6FA42D730) {x: 1308.933973, y: 579.372041, z: 0.403495}>",
+    "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+    "profile": "NoCollision"
+  },
+  {
+    "actor": "BP_RiverSpline",
+    "component": "/Game/Levels/MainSet14_MMO.MainSet14_MMO:PersistentLevel.BP_RiverSpline_2.NODE_AddSplineMeshComponent-1_12",
+    "mesh": "/Game/StylizedProvencal/Meshes/SM_RiverPlane.SM_RiverPlane",
+    "materials": [
+      "/Game/StylizedProvencal/Materials/MI_Water_01.MI_Water_01"
+    ],
+    "location": "<Struct 'Vector' (0x000001C6FA42D730) {x: -1840.637573, y: 821.448975, z: 432.494080}>",
+    "rotation": "<Struct 'Rotator' (0x000001C6FA42D730) {pitch: -0.000000, yaw: -90.424866, roll: -0.000000}>",
+    "scale": "<Struct 'Vector' (0x000001C6FA42D730) {x: 3.383920, y: 11.230705, z: 3.303781}>",
+    "origin": "<Struct 'Vector' (0x000001C6FA42D780) {x: -2078.217094, y: -4685.644484, z: 39.616395}>",
+    "extent": "<Struct 'Vector' (0x000001C6FA42D6E0) {x: 1470.930131, y: 611.243856, z: 1.225395}>",
+    "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+    "profile": "NoCollision"
+  },
+  {
+    "actor": "BP_RiverSpline",
+    "component": "/Game/Levels/MainSet14_MMO.MainSet14_MMO:PersistentLevel.BP_RiverSpline_2.NODE_AddSplineMeshComponent-1_13",
+    "mesh": "/Game/StylizedProvencal/Meshes/SM_RiverPlane.SM_RiverPlane",
+    "materials": [
+      "/Game/StylizedProvencal/Materials/MI_Water_01.MI_Water_01"
+    ],
+    "location": "<Struct 'Vector' (0x000001C6FA42D6E0) {x: -1840.637573, y: 821.448975, z: 432.494080}>",
+    "rotation": "<Struct 'Rotator' (0x000001C6FA42D6E0) {pitch: -0.000000, yaw: -90.424866, roll: -0.000000}>",
+    "scale": "<Struct 'Vector' (0x000001C6FA42D6E0) {x: 3.383920, y: 11.230705, z: 3.303781}>",
+    "origin": "<Struct 'Vector' (0x000001C6FA42D730) {x: -1238.246352, y: -5881.446939, z: 21.848261}>",
+    "extent": "<Struct 'Vector' (0x000001C6FA42D690) {x: 1592.865355, y: 737.608609, z: 16.542739}>",
+    "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+    "profile": "NoCollision"
+  },
+  {
+    "actor": "BP_RiverSpline",
+    "component": "/Game/Levels/MainSet14_MMO.MainSet14_MMO:PersistentLevel.BP_RiverSpline_2.NODE_AddSplineMeshComponent-1_14",
+    "mesh": "/Game/StylizedProvencal/Meshes/SM_RiverPlane.SM_RiverPlane",
+    "materials": [
+      "/Game/StylizedProvencal/Materials/MI_Water_01.MI_Water_01"
+    ],
+    "location": "<Struct 'Vector' (0x000001C6FA42D690) {x: -1840.637573, y: 821.448975, z: 432.494080}>",
+    "rotation": "<Struct 'Rotator' (0x000001C6FA42D690) {pitch: -0.000000, yaw: -90.424866, roll: -0.000000}>",
+    "scale": "<Struct 'Vector' (0x000001C6FA42D690) {x: 3.383920, y: 11.230705, z: 3.303781}>",
+    "origin": "<Struct 'Vector' (0x000001C6FA42D6E0) {x: -465.417091, y: -7268.384652, z: -13.954772}>",
+    "extent": "<Struct 'Vector' (0x000001C6FA42D780) {x: 1421.579415, y: 778.076373, z: 19.260295}>",
+    "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+    "profile": "NoCollision"
+  },
+  {
+    "actor": "BP_RiverSpline",
+    "component": "/Game/Levels/MainSet14_MMO.MainSet14_MMO:PersistentLevel.BP_RiverSpline_2.NODE_AddSplineMeshComponent-1_15",
+    "mesh": "/Game/StylizedProvencal/Meshes/SM_RiverPlane.SM_RiverPlane",
+    "materials": [
+      "/Game/StylizedProvencal/Materials/MI_Water_01.MI_Water_01"
+    ],
+    "location": "<Struct 'Vector' (0x000001C6FA42D780) {x: -1840.637573, y: 821.448975, z: 432.494080}>",
+    "rotation": "<Struct 'Rotator' (0x000001C6FA42D780) {pitch: -0.000000, yaw: -90.424866, roll: -0.000000}>",
+    "scale": "<Struct 'Vector' (0x000001C6FA42D780) {x: 3.383920, y: 11.230705, z: 3.303781}>",
+    "origin": "<Struct 'Vector' (0x000001C6FA42D690) {x: -296.881873, y: -9567.203881, z: 13.109115}>",
+    "extent": "<Struct 'Vector' (0x000001C6FA42D730) {x: 1251.490268, y: 1555.977857, z: 44.897783}>",
+    "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+    "profile": "NoCollision"
+  },
+  {
+    "actor": "BP_RiverSpline",
+    "component": "/Game/Levels/MainSet14_MMO.MainSet14_MMO:PersistentLevel.BP_RiverSpline_2.NODE_AddSplineMeshComponent-1_16",
+    "mesh": "/Game/StylizedProvencal/Meshes/SM_RiverPlane.SM_RiverPlane",
+    "materials": [
+      "/Game/StylizedProvencal/Materials/MI_Water_01.MI_Water_01"
+    ],
+    "location": "<Struct 'Vector' (0x000001C6FA42D730) {x: -1840.637573, y: 821.448975, z: 432.494080}>",
+    "rotation": "<Struct 'Rotator' (0x000001C6FA42D730) {pitch: -0.000000, yaw: -90.424866, roll: -0.000000}>",
+    "scale": "<Struct 'Vector' (0x000001C6FA42D730) {x: 3.383920, y: 11.230705, z: 3.303781}>",
+    "origin": "<Struct 'Vector' (0x000001C6FA42D780) {x: -346.542845, y: -12266.243237, z: 27.485764}>",
+    "extent": "<Struct 'Vector' (0x000001C6FA42D6E0) {x: 1219.420559, y: 1163.309973, z: 30.784964}>",
+    "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+    "profile": "NoCollision"
+  },
+  {
+    "actor": "BP_RiverSpline",
+    "component": "/Game/Levels/MainSet14_MMO.MainSet14_MMO:PersistentLevel.BP_RiverSpline_2.NODE_AddSplineMeshComponent-1_17",
+    "mesh": "/Game/StylizedProvencal/Meshes/SM_RiverPlane.SM_RiverPlane",
+    "materials": [
+      "/Game/StylizedProvencal/Materials/MI_Water_01.MI_Water_01"
+    ],
+    "location": "<Struct 'Vector' (0x000001C6FA42D6E0) {x: -1840.637573, y: 821.448975, z: 432.494080}>",
+    "rotation": "<Struct 'Rotator' (0x000001C6FA42D6E0) {pitch: -0.000000, yaw: -90.424866, roll: -0.000000}>",
+    "scale": "<Struct 'Vector' (0x000001C6FA42D6E0) {x: 3.383920, y: 11.230705, z: 3.303781}>",
+    "origin": "<Struct 'Vector' (0x000001C6FA42D730) {x: -116.469346, y: -14460.785857, z: 11.401003}>",
+    "extent": "<Struct 'Vector' (0x000001C6FA42D690) {x: 1293.414994, y: 1070.808256, z: 15.397750}>",
+    "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+    "profile": "NoCollision"
+  },
+  {
+    "actor": "BP_RiverSpline",
+    "component": "/Game/Levels/MainSet14_MMO.MainSet14_MMO:PersistentLevel.BP_RiverSpline_2.NODE_AddSplineMeshComponent-1_2",
+    "mesh": "/Game/StylizedProvencal/Meshes/SM_RiverPlane.SM_RiverPlane",
+    "materials": [
+      "/Game/StylizedProvencal/Materials/MI_Water_01.MI_Water_01"
+    ],
+    "location": "<Struct 'Vector' (0x000001C6FA42D690) {x: -1840.637573, y: 821.448975, z: 432.494080}>",
+    "rotation": "<Struct 'Rotator' (0x000001C6FA42D690) {pitch: -0.000000, yaw: -90.424866, roll: -0.000000}>",
+    "scale": "<Struct 'Vector' (0x000001C6FA42D690) {x: 3.383920, y: 11.230705, z: 3.303781}>",
+    "origin": "<Struct 'Vector' (0x000001C6FA42D6E0) {x: -425.948464, y: 5046.655461, z: 410.780822}>",
+    "extent": "<Struct 'Vector' (0x000001C6FA42D780) {x: 1657.053350, y: 1862.055120, z: 7.611605}>",
+    "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+    "profile": "NoCollision"
+  },
+  {
+    "actor": "BP_RiverSpline",
+    "component": "/Game/Levels/MainSet14_MMO.MainSet14_MMO:PersistentLevel.BP_RiverSpline_2.NODE_AddSplineMeshComponent-1_3",
+    "mesh": "/Game/StylizedProvencal/Meshes/SM_RiverPlane.SM_RiverPlane",
+    "materials": [
+      "/Game/StylizedProvencal/Materials/MI_Water_01.MI_Water_01"
+    ],
+    "location": "<Struct 'Vector' (0x000001C6FA42D780) {x: -1840.637573, y: 821.448975, z: 432.494080}>",
+    "rotation": "<Struct 'Rotator' (0x000001C6FA42D780) {pitch: -0.000000, yaw: -90.424866, roll: -0.000000}>",
+    "scale": "<Struct 'Vector' (0x000001C6FA42D780) {x: 3.383920, y: 11.230705, z: 3.303781}>",
+    "origin": "<Struct 'Vector' (0x000001C6FA42D690) {x: -1054.791012, y: 2815.110653, z: 419.905029}>",
+    "extent": "<Struct 'Vector' (0x000001C6FA42D730) {x: 1215.740572, y: 451.704979, z: 16.426728}>",
+    "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+    "profile": "NoCollision"
+  },
+  {
+    "actor": "BP_RiverSpline",
+    "component": "/Game/Levels/MainSet14_MMO.MainSet14_MMO:PersistentLevel.BP_RiverSpline_2.NODE_AddSplineMeshComponent-1_4",
+    "mesh": "/Game/StylizedProvencal/Meshes/SM_RiverPlane.SM_RiverPlane",
+    "materials": [
+      "/Game/StylizedProvencal/Materials/MI_Water_01.MI_Water_01"
+    ],
+    "location": "<Struct 'Vector' (0x000001C6FA42D730) {x: -1840.637573, y: 821.448975, z: 432.494080}>",
+    "rotation": "<Struct 'Rotator' (0x000001C6FA42D730) {pitch: -0.000000, yaw: -90.424866, roll: -0.000000}>",
+    "scale": "<Struct 'Vector' (0x000001C6FA42D730) {x: 3.383920, y: 11.230705, z: 3.303781}>",
+    "origin": "<Struct 'Vector' (0x000001C6FA42D780) {x: -1459.368392, y: 2157.681513, z: 437.622789}>",
+    "extent": "<Struct 'Vector' (0x000001C6FA42D6E0) {x: 1407.518634, y: 344.750169, z: 1.291033}>",
+    "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+    "profile": "NoCollision"
+  },
+  {
+    "actor": "BP_RiverSpline",
+    "component": "/Game/Levels/MainSet14_MMO.MainSet14_MMO:PersistentLevel.BP_RiverSpline_2.NODE_AddSplineMeshComponent-1_5",
+    "mesh": "/Game/StylizedProvencal/Meshes/SM_RiverPlane.SM_RiverPlane",
+    "materials": [
+      "/Game/StylizedProvencal/Materials/MI_Water_01.MI_Water_01"
+    ],
+    "location": "<Struct 'Vector' (0x000001C6FA42D6E0) {x: -1840.637573, y: 821.448975, z: 432.494080}>",
+    "rotation": "<Struct 'Rotator' (0x000001C6FA42D6E0) {pitch: -0.000000, yaw: -90.424866, roll: -0.000000}>",
+    "scale": "<Struct 'Vector' (0x000001C6FA42D6E0) {x: 3.383920, y: 11.230705, z: 3.303781}>",
+    "origin": "<Struct 'Vector' (0x000001C6FA42D730) {x: -1811.634858, y: 1555.550381, z: 434.412888}>",
+    "extent": "<Struct 'Vector' (0x000001C6FA42D690) {x: 1167.152125, y: 388.955628, z: 1.918869}>",
+    "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+    "profile": "NoCollision"
+  },
+  {
+    "actor": "BP_RiverSpline",
+    "component": "/Game/Levels/MainSet14_MMO.MainSet14_MMO:PersistentLevel.BP_RiverSpline_2.NODE_AddSplineMeshComponent-1_6",
+    "mesh": "/Game/StylizedProvencal/Meshes/SM_RiverPlane.SM_RiverPlane",
+    "materials": [
+      "/Game/StylizedProvencal/Materials/MI_Water_01.MI_Water_01"
+    ],
+    "location": "<Struct 'Vector' (0x000001C6FA42D690) {x: -1840.637573, y: 821.448975, z: 432.494080}>",
+    "rotation": "<Struct 'Rotator' (0x000001C6FA42D690) {pitch: -0.000000, yaw: -90.424866, roll: -0.000000}>",
+    "scale": "<Struct 'Vector' (0x000001C6FA42D690) {x: 3.383920, y: 11.230705, z: 3.303781}>",
+    "origin": "<Struct 'Vector' (0x000001C6FA42D6E0) {x: -1871.595852, y: 761.862001, z: 429.846644}>",
+    "extent": "<Struct 'Vector' (0x000001C6FA42D780) {x: 1143.649127, y: 438.317289, z: 13.035761}>",
+    "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+    "profile": "NoCollision"
+  },
+  {
+    "actor": "BP_RiverSpline",
+    "component": "/Game/Levels/MainSet14_MMO.MainSet14_MMO:PersistentLevel.BP_RiverSpline_2.NODE_AddSplineMeshComponent-1_7",
+    "mesh": "/Game/StylizedProvencal/Meshes/SM_RiverPlane.SM_RiverPlane",
+    "materials": [
+      "/Game/StylizedProvencal/Materials/MI_Water_01.MI_Water_01"
+    ],
+    "location": "<Struct 'Vector' (0x000001C6FA42D780) {x: -1840.637573, y: 821.448975, z: 432.494080}>",
+    "rotation": "<Struct 'Rotator' (0x000001C6FA42D780) {pitch: -0.000000, yaw: -90.424866, roll: -0.000000}>",
+    "scale": "<Struct 'Vector' (0x000001C6FA42D780) {x: 3.383920, y: 11.230705, z: 3.303781}>",
+    "origin": "<Struct 'Vector' (0x000001C6FA42D690) {x: -1868.117354, y: 119.551202, z: 275.469208}>",
+    "extent": "<Struct 'Vector' (0x000001C6FA42D730) {x: 1149.924464, y: 223.430771, z: 141.341674}>",
+    "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+    "profile": "NoCollision"
+  },
+  {
+    "actor": "BP_RiverSpline",
+    "component": "/Game/Levels/MainSet14_MMO.MainSet14_MMO:PersistentLevel.BP_RiverSpline_2.NODE_AddSplineMeshComponent-1_8",
+    "mesh": "/Game/StylizedProvencal/Meshes/SM_RiverPlane.SM_RiverPlane",
+    "materials": [
+      "/Game/StylizedProvencal/Materials/MI_Water_01.MI_Water_01"
+    ],
+    "location": "<Struct 'Vector' (0x000001C6FA42D730) {x: -1840.637573, y: 821.448975, z: 432.494080}>",
+    "rotation": "<Struct 'Rotator' (0x000001C6FA42D730) {pitch: -0.000000, yaw: -90.424866, roll: -0.000000}>",
+    "scale": "<Struct 'Vector' (0x000001C6FA42D730) {x: 3.383920, y: 11.230705, z: 3.303781}>",
+    "origin": "<Struct 'Vector' (0x000001C6FA42D780) {x: -1869.460242, y: -338.401967, z: 114.430057}>",
+    "extent": "<Struct 'Vector' (0x000001C6FA42D6E0) {x: 1148.098781, y: 252.580966, z: 19.697478}>",
+    "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+    "profile": "NoCollision"
+  },
+  {
+    "actor": "BP_RiverSpline",
+    "component": "/Game/Levels/MainSet14_MMO.MainSet14_MMO:PersistentLevel.BP_RiverSpline_2.NODE_AddSplineMeshComponent-1_9",
+    "mesh": "/Game/StylizedProvencal/Meshes/SM_RiverPlane.SM_RiverPlane",
+    "materials": [
+      "/Game/StylizedProvencal/Materials/MI_Water_01.MI_Water_01"
+    ],
+    "location": "<Struct 'Vector' (0x000001C6FA42D6E0) {x: -1840.637573, y: 821.448975, z: 432.494080}>",
+    "rotation": "<Struct 'Rotator' (0x000001C6FA42D6E0) {pitch: -0.000000, yaw: -90.424866, roll: -0.000000}>",
+    "scale": "<Struct 'Vector' (0x000001C6FA42D6E0) {x: 3.383920, y: 11.230705, z: 3.303781}>",
+    "origin": "<Struct 'Vector' (0x000001C6FA42D730) {x: -1855.646901, y: -1450.036541, z: 72.008988}>",
+    "extent": "<Struct 'Vector' (0x000001C6FA42D690) {x: 1174.158606, y: 879.709762, z: 22.723591}>",
+    "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+    "profile": "NoCollision"
+  },
+  {
+    "actor": "BP_WaterMill_Wheel",
+    "component": "/Game/Levels/MainSet14_MMO.MainSet14_MMO:PersistentLevel.BP_WaterMill_Wheel.SM_WaterMill_Wheel",
+    "mesh": "/Game/StylizedProvencal/Meshes/SM_WaterMill_Wheel.SM_WaterMill_Wheel",
+    "materials": [
+      "/Game/StylizedProvencal/Materials/MI_WaterMill_Wheel.MI_WaterMill_Wheel"
+    ],
+    "location": "<Struct 'Vector' (0x000001C6FA42D730) {x: -1027.263550, y: -1458.620972, z: 400.000000}>",
+    "rotation": "<Struct 'Rotator' (0x000001C6FA42D730) {pitch: 0.000000, yaw: 166.190903, roll: -0.000000}>",
+    "scale": "<Struct 'Vector' (0x000001C6FA42D730) {x: 1.000000, y: 1.000000, z: 1.000000}>",
+    "origin": "<Struct 'Vector' (0x000001C6FA42D780) {x: -1239.828105, y: -1406.374415, z: 400.000061}>",
+    "extent": "<Struct 'Vector' (0x000001C6FA42D6E0) {x: 301.028668, y: 412.161324, z: 366.307251}>",
+    "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+    "profile": "BlockAllDynamic"
+  }
+]

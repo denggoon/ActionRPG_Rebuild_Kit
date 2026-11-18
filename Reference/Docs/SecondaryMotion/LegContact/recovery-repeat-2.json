@@ -1,0 +1,27 @@
+{
+  "error": null,
+  "sample_count": 1871,
+  "finite": true,
+  "hair_below_root_idle": true,
+  "max_segment_length": 21.628823029740783,
+  "bounded_chain": true,
+  "attack_stages": [
+    1,
+    2,
+    3
+  ],
+  "air_attack": true,
+  "idle_hair_range_cm": [
+    0.3324260887306991,
+    0.3184067137826787,
+    0.11198564854339565
+  ],
+  "robe_recovery_difference_cm": [
+    4.806623532816992,
+    1.0525508981129628,
+    5.149653938647199,
+    1.0406979863455095
+  ],
+  "robe_shape_recovers": true,
+  "passed": true
+}

@@ -1,0 +1,48 @@
+{
+  "map": "/Game/Levels/MainSet14_MMO",
+  "actor_count": 1669,
+  "starts": [
+    {
+      "name": "PlayerStart",
+      "location": [
+        -3959.276479690846,
+        -7590.0,
+        352.4371080893946
+      ]
+    }
+  ],
+  "training": [
+    {
+      "name": "TrainingDummy_1",
+      "location": [
+        -3559.276479690845,
+        -7590.0,
+        65.69755743842666
+      ]
+    },
+    {
+      "name": "TrainingDummy_2",
+      "location": [
+        -3499.276479690845,
+        -7370.0,
+        65.69755743842666
+      ]
+    },
+    {
+      "name": "TrainingDummy_3",
+      "location": [
+        -3499.276479690845,
+        -7150.0,
+        65.69755743842666
+      ]
+    }
+  ],
+  "game_dependencies": 625,
+  "missing": [],
+  "plugin_dependencies": [],
+  "source_files_unchanged": 557,
+  "reused_files_unchanged": 301,
+  "black_streaming_entry_absent": true,
+  "lift_gates": 0,
+  "open_arch_preserved": true
+}

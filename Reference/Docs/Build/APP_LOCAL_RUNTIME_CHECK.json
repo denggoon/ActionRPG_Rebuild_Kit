@@ -1,0 +1,14 @@
+[
+  {
+    "name": "VCRUNTIME140.dll",
+    "path": "D:\\Portfolio\\UnrealProjects\\MMO\\Saved\\QuestPackage\\Windows\\MMO\\Binaries\\Win64\\VCRUNTIME140.dll"
+  },
+  {
+    "name": "VCRUNTIME140_1.dll",
+    "path": "D:\\Portfolio\\UnrealProjects\\MMO\\Saved\\QuestPackage\\Windows\\MMO\\Binaries\\Win64\\VCRUNTIME140_1.dll"
+  },
+  {
+    "name": "MSVCP140.dll",
+    "path": "D:\\Portfolio\\UnrealProjects\\MMO\\Saved\\QuestPackage\\Windows\\MMO\\Binaries\\Win64\\MSVCP140.dll"
+  }
+]

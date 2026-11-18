@@ -1,0 +1,11 @@
+{
+  "native_class": "/Script/MMO.CharacterLocomotionAnimInstance",
+  "abp_class": "/Game/Characters/Seoyoon/Locomotion/ABP_SeoyoonLocomotion.ABP_SeoyoonLocomotion_C",
+  "profile": "D:\\Portfolio\\UnrealProjects\\MMO\\Scripts\\AnimationProfiles\\Seoyoon.json",
+  "passed": true,
+  "method": "기존 ABP의 클래스 참조가 새 공통 클래스에 연결되는지 검증하고 ABP와 캐릭터 BP를 저장",
+  "editor_build": "성공",
+  "windows_game_build": "성공",
+  "play_passed": true,
+  "play_log": "Saved/Logs/CharacterNamingPlay.log"
+}

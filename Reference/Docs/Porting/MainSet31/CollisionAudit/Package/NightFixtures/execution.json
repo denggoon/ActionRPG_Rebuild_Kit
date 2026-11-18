@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "note": "동일한 쿠킹 에셋에서 야간 조명을 검사했으며 이후 변경은 이동 검증 경로 추가뿐이다.",
+  "containers": {
+    "global.ucas": "d04945c82e76a8f667766cd19f5cc39f16efc7d1bfb79cf203b8ce5ba8b9ed76",
+    "global.utoc": "3597a44d37f39ad4e3b14136da2b4a97d12f7acc9f7a1c35dfa3598a49cc5d53",
+    "MMO-Windows.pak": "ab7b3368aa97219c2f9859f64a4f119ca2ed42cf80031836b078d37e0419fc20",
+    "MMO-Windows.ucas": "ae169efc1d8c80f339f90367d315ed6992ca8e98282075d49437ce8ce691129e",
+    "MMO-Windows.utoc": "69263a09426370c9abcb7f7c23fdef03556db3dd6e4fdda91a3c680072ed3f48"
+  }
+}

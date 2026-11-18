@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "executable_sha256": "0B3F2A0E0749740285060045D3B40E637CB869215AFE8244DCEEF2A613930B9A",
+  "geometry_preserved": true,
+  "checks": {
+    "AmbientNpcs": {
+      "passed": true,
+      "checks": 196,
+      "npcs": 12
+    },
+    "ConsoleInput": {
+      "passed": true,
+      "checks": 19
+    },
+    "EnhancedInput": {
+      "passed": true,
+      "checks": 36
+    }
+  },
+  "captures": [
+    {
+      "name": "Idle",
+      "sha256": "81B6E496ED5A4946D1DBFBC75B302E83F61D39619CA0D1DB434942B0A42D50B5"
+    },
+    {
+      "name": "Waving",
+      "sha256": "1EA68F417104352BEA3AFDFDA155DB6B3B0094607C43483B331747FFA98E092A"
+    },
+    {
+      "name": "Acknowledging",
+      "sha256": "FABF7A8FA08BC8F12D3C8DE308807ECB842E6456BA87F960C6E6CC3C707D505C"
+    }
+  ]
+}

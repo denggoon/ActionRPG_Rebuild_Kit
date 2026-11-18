@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "roles": {
+    "Child": {
+      "Left": {
+        "shin_range_degrees": 43.88276283282462,
+        "shin_min_degrees": -13.95438843763918,
+        "shin_max_degrees": 29.928374395185436,
+        "knee_pivot_error_cm": 1.6269186203556673e-05,
+        "ankle_relative_angle_change_degrees": 0.025864359977804834
+      },
+      "Right": {
+        "shin_range_degrees": 43.99997413998299,
+        "shin_min_degrees": -13.999988204867675,
+        "shin_max_degrees": 29.999985935115316,
+        "knee_pivot_error_cm": 2.0308915281090552e-05,
+        "ankle_relative_angle_change_degrees": 0.02394641728798837
+      }
+    },
+    "Blacksmith": {
+      "nod_peak_degrees": 10.845320712285604,
+      "start_head_error_degrees": 4.182619578303746e-06,
+      "end_head_error_degrees": 4.182619578303746e-06,
+      "spine_error_degrees": 3.4150945850063755e-06
+    },
+    "Guard": {
+      "nod_peak_degrees": 10.845321198656375,
+      "start_head_error_degrees": 2.9575586669421963e-06,
+      "end_head_error_degrees": 2.9575586669421963e-06,
+      "spine_error_degrees": 3.4150945850063755e-06
+    },
+    "Market": {
+      "nod_peak_degrees": 10.845319716407959,
+      "start_head_error_degrees": 2.9575586669421963e-06,
+      "end_head_error_degrees": 2.9575586669421963e-06,
+      "spine_error_degrees": 3.818191820832845e-06
+    },
+    "Innkeeper": {
+      "nod_peak_degrees": 10.845319491460426,
+      "start_head_error_degrees": 4.829673078902933e-06,
+      "end_head_error_degrees": 4.829673078902933e-06,
+      "spine_error_degrees": 4.829673078902933e-06
+    }
+  }
+}

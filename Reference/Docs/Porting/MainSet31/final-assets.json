@@ -1,0 +1,649 @@
+{
+  "preserved_source_placements": 1807,
+  "placement_differences": [],
+  "texture_guid_repairs": [
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Castle_midle/castle-corner-turret-tri_Import0002_BaseColor",
+      "previous": "9810996C48089EFC1A7F63B7C51968C3",
+      "new": "56CCD13D4A7828E5838F409FE6E730FD"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Castle_midle/castle-corner-turret-tri_Import0002_Metallic",
+      "previous": "B78A8FB5484B1AA3E59B898CDA8FE56D",
+      "new": "B05543D9426F363A0E65439A6B65517D"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Castle_midle/castle-corner-turret-tri_Import0002_Roughness",
+      "previous": "45E9B63B447BA6E6DEED3B971964324B",
+      "new": "C3A7C404443D2179FBD3CCB76A2130BA"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_140026/Stone_Well_10k_Import0001_BaseColor",
+      "previous": "80655A234EC0F6A6E698E389C3CD24CE",
+      "new": "C06660734E214A791B035698F6D70FC0"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_142612/Rocky-Mountain-8K-Texture_Import0005_BaseColor",
+      "previous": "4CB08C0E474CE254E71AA698B435F54B",
+      "new": "72142D43478C34465E59A7AB5F311AD4"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_171933/castle-wall-panel-quad_Import0001_BaseColor",
+      "previous": "6A6444C346A6FF31FF6EF59603A7F3A2",
+      "new": "39997B1849F6B779E4086595F850898E"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_171933/castle-wall-panel-quad_Import0001_Metallic",
+      "previous": "214346874658447D91AC14A075C262DD",
+      "new": "B144942A43B28A315110B49A3361197E"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261001_171933/castle-wall-panel-quad_Import0001_Roughness",
+      "previous": "0B59409B4CCA02ECFD2F93A4E2362B12",
+      "new": "3926C8BC4B37C1F0B6D039A7052C8447"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261012_175628/blue-roof-townhouse-8k_Import0004_BaseColor",
+      "previous": "84DEBCB64CF718A2529E8BBE82307A9A",
+      "new": "26AFD8704EA3FBFDC3E1CC857E94E046"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261012_175628/blue-roof-townhouse-8k_Import0004_Metallic",
+      "previous": "CF668018493EBFCD8175B2BD66C107C5",
+      "new": "94865BA64E131B98034CA5AA02282F79"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261012_175628/blue-roof-townhouse-8k_Import0004_Normal",
+      "previous": "E20CC10F44441D7BD354518074BACB45",
+      "new": "AB0815274217076B91CE4E8D3FC029D4"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261012_175628/blue-roof-townhouse-8k_Import0004_Roughness",
+      "previous": "857E02374F9B809BBAF08AA72B2E6BFD",
+      "new": "658D24B844F536D44D6DB883F25BEA99"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261015_131219/GirlCharacter_NeatHair_Import0005_BaseColor",
+      "previous": "1D407AEC46D86CBD930C6697EC1B7091",
+      "new": "70A45FEE4CD1DDC29C6ADB82478D0E1C"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261015_131219/GirlCharacter_NeatHair_Import0005_Metallic",
+      "previous": "33D315284957C80D26084C8A0792FF1A",
+      "new": "41A148E647B7A239A42FCF9DE43F978C"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261015_131219/GirlCharacter_NeatHair_Import0005_Normal",
+      "previous": "B889532940438E8D0B3B1EB1D1EFB8D2",
+      "new": "14DEBE944BF1D28E26DCADAE0358A035"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Import_20261015_131219/GirlCharacter_NeatHair_Import0005_Roughness",
+      "previous": "EA1E13364DE062AD3A4177B7BC5FAFE8",
+      "new": "EA9409924B2049CE3CEC0AA7E79A68FB"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_Fireplace/brazier_remesh_25k_Import0008_BaseColor",
+      "previous": "8036910740C92B7B7354E1B992DBBD0D",
+      "new": "F46CF0164F945BFFA99ADBAD72D3ABB2"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_Fireplace/brazier_remesh_25k_Import0008_Metallic",
+      "previous": "2A586700406BAECF76FA4B9635EE6F1B",
+      "new": "6998630D474E53CA41FDFB8B51605AA8"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_Fireplace/brazier_remesh_25k_Import0008_Roughness",
+      "previous": "4DB63EA849A2F670C28DF4AE797C5A7D",
+      "new": "9E7672084839EB66B5A8F4A0D5973824"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_Pocket/burlap_sack_remesh_20k_Import0005_BaseColor",
+      "previous": "2223F2C64F17EBE0EFF9478A6ACAE3D5",
+      "new": "AE181C0648A636479DC442B60BEE23C7"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_Pocket/burlap_sack_remesh_20k_Import0005_Metallic",
+      "previous": "05AEE1714D3EA7130406908A7370330C",
+      "new": "6DA3D04A463D19759C2EE1ADA67E04DA"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_Pocket/burlap_sack_remesh_20k_Import0005_Roughness",
+      "previous": "72CC520E42878A3D057EDE8069F6F73B",
+      "new": "CC2C4E274A5C748BAD1A7ABD8B810C71"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_axewood/chopping_axe_remesh_25k_Import0010_BaseColor",
+      "previous": "9CCABC5F40C28965C9D9DD9B5F09C4B0",
+      "new": "848D0CAD4FBA96CE8A14E8B16F33EA4D"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_axewood/chopping_axe_remesh_25k_Import0010_Metallic",
+      "previous": "DB38E0434F1F82053BAD17849E6E465C",
+      "new": "10B2744E4ED2A7C418384BB76CD25FDF"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_axewood/chopping_axe_remesh_25k_Import0010_Roughness",
+      "previous": "DEFACC2847405F8E5E2648AD539AD148",
+      "new": "03588BD4448803554AE0159A7AAD2B51"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_banner/medieval_banner_remesh_20k_Import0001_BaseColor",
+      "previous": "F464C8984F6EAED301D575B50C5D772A",
+      "new": "A1A9667145140F76110CA09FAB61977C"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_banner/medieval_banner_remesh_20k_Import0001_Metallic",
+      "previous": "0FDF0C1F40F077147CBB8AB2B85B82C7",
+      "new": "11E7F3C640BFC5D8A93BDA97462BDDF0"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_banner/medieval_banner_remesh_20k_Import0001_Roughness",
+      "previous": "B9A4D7584ADF23FD485DBF99DCB66622",
+      "new": "07A71644469629E59704F19DF0C9940F"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_banner_stand/standing_banner_remesh_20k_Import0009_BaseColor",
+      "previous": "FB6EFE2D4FB70C6CC801CF88891E4310",
+      "new": "395561A945986333E9611080AEEADAC9"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_banner_stand/standing_banner_remesh_20k_Import0009_Metallic",
+      "previous": "E51D021D4CC233A026816E95C3CAC6A1",
+      "new": "F54B206F414159EA7672FB9A4B9E956A"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_banner_stand/standing_banner_remesh_20k_Import0009_Roughness",
+      "previous": "1B0C46364FD24A8E0B6CD0833954BBC4",
+      "new": "8B26D7BC4D4199E917DEA08735561530"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_bench_double/bench_double_remesh_20k_Import0010_BaseColor",
+      "previous": "CA6270C849A8F3A77F500C90F8BA64B7",
+      "new": "237F6447477998FA40107A92F02C7C31"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_bench_double/bench_double_remesh_20k_Import0010_Metallic",
+      "previous": "12C8F6FF4F9FF2CB115ABCA220615383",
+      "new": "A2090B204FD430321DD37E81CC1F46B8"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_bench_double/bench_double_remesh_20k_Import0010_Roughness",
+      "previous": "1DE205DF4B49A850B00CC9ACC49BF993",
+      "new": "CB346CC741BC6E2356BA3EBA52F85D00"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_bench_single/bench_single_remesh_15k_Import0011_BaseColor",
+      "previous": "997662724712B4631C983195348081B9",
+      "new": "B3AD244C473D096304F1EB8DDC824EE6"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_bench_single/bench_single_remesh_15k_Import0011_Metallic",
+      "previous": "0CEEE3CD462E687130E58A94C63A6AA1",
+      "new": "0805585D4F9C14A7E3F7E9B6873F1EB7"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_bench_single/bench_single_remesh_15k_Import0011_Roughness",
+      "previous": "4158E0014DC3ADF6DB9EA786E2B64EC3",
+      "new": "1E01FEC64223EC86EFD7A9A3F2DDBF0C"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_cart01/medieval_cart_remesh_30k_Import0009_BaseColor",
+      "previous": "1114234A4935C5B4D7B124A5BF13A544",
+      "new": "25E9E28E439DF11A15B98B8E7ACFFF75"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_cart01/medieval_cart_remesh_30k_Import0009_Metallic",
+      "previous": "55A39D804A50E6D77D589394283FBAC2",
+      "new": "6EA2E1484CE45FEA66EE3DA2B4CE17F0"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_cart01/medieval_cart_remesh_30k_Import0009_Roughness",
+      "previous": "CBF18ED543A3FCA68DF1F3AA13061E49",
+      "new": "BA35A91846E261EB5EF3B18291FF6B67"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_firewood/firewood_rack_remesh_30k_Import0003_BaseColor",
+      "previous": "4EDA3E324D3B27BDD363E8B9CFCF3192",
+      "new": "A64484E045AC7A234D782AA3AD0EEA14"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_firewood/firewood_rack_remesh_30k_Import0003_Metallic",
+      "previous": "8AED147D43E4F4C72D89DCBA8DD05338",
+      "new": "6C347811453D4AC9C62B8684C0F89318"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_firewood/firewood_rack_remesh_30k_Import0003_Roughness",
+      "previous": "44A3CDC342738CDF1EAF5FB55B446DFE",
+      "new": "4589CAC14AB556E964A137BCAF33DE8B"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_flowerbox/flowerbox_remesh_35k_Import0002_BaseColor",
+      "previous": "BD23831641F9F7FA7778509E6A955EDF",
+      "new": "A901AC134EC01BF3ED5E53AFB39A2848"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_flowerbox/flowerbox_remesh_35k_Import0002_Metallic",
+      "previous": "FB06C91C461FC0A8719419948E491622",
+      "new": "5805599D48B3EBFE53FDF5866B34AB00"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_flowerbox/flowerbox_remesh_35k_Import0002_Roughness",
+      "previous": "763F1C7A4E010CCA2A8B1DB859764D80",
+      "new": "3AD939F24CDB343B060A0FA6A8C51E2F"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_notice/medieval_wooden_notice_board_quad_5k_Import0003_BaseColor",
+      "previous": "AA3DBE84407EDD940F200695FEE51A5B",
+      "new": "F1673A2C4F7F45F484E2E0968EED8E6E"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_notice/medieval_wooden_notice_board_quad_5k_Import0003_Metallic",
+      "previous": "63DA37A8482BF36A5A2761BAF4E94904",
+      "new": "3DB307A34ABA69458B51B293ADC80D23"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_notice/medieval_wooden_notice_board_quad_5k_Import0003_Roughness",
+      "previous": "798D807442862EF5F050F18536064E10",
+      "new": "86012F0B4846942AEA490D8A2B5022B1"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_signpost/medieval_wooden_signpost_remesh_quad_Import0001_BaseColor",
+      "previous": "A89AA59E4EB5B425717875BAEEC38F0C",
+      "new": "D8E4C35640DC1DD99588DF9B5053A681"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_signpost/medieval_wooden_signpost_remesh_quad_Import0001_Metallic",
+      "previous": "FC5726EF4BD451FF25A1FE820FB2681A",
+      "new": "5B95E7B84B95888FB512C899E6B1BBD4"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_signpost/medieval_wooden_signpost_remesh_quad_Import0001_Roughness",
+      "previous": "1F0BDEE1478C24E3B14BB6BE4EA1479F",
+      "new": "12AF15284077664FDFBADEB4E3FB9829"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_streetlamp/medieval_wooden_street_lamp_quad_5k_Import0002_BaseColor",
+      "previous": "52CAB5474C4184E0691EBDB425CFE4CE",
+      "new": "DB96A70E476FCB2B47D9A3A2913CFD83"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_streetlamp/medieval_wooden_street_lamp_quad_5k_Import0002_Metallic",
+      "previous": "537400374F5AD985CDFEE6B8D7E8B37D",
+      "new": "90A500234A864A43D7BB948FC1E7B8F8"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_streetlamp/medieval_wooden_street_lamp_quad_5k_Import0002_Roughness",
+      "previous": "7C3E6B0A4592FDC291BF4BBBF970DE54",
+      "new": "46D81F1444D5B678B6E51E9BDE47F752"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_tent02/market_props_remesh_60k_Import0008_BaseColor",
+      "previous": "C7E19F87450955244864A5B730064B93",
+      "new": "44171CE84AF793D1DD84189E06422DE2"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_tent02/market_props_remesh_60k_Import0008_Metallic",
+      "previous": "81A7FC42418B2AC97B4196B9C91CB831",
+      "new": "1503AE0F44DF1737B9F944B9EAD1976D"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_tent02/market_props_remesh_60k_Import0008_Roughness",
+      "previous": "B0B5A6FF497F75296F5A308A25F427E1",
+      "new": "4239893F42097D780A4E9E80A5B2C5EA"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_wood/stacked_logs_remesh_30k_Import0011_BaseColor",
+      "previous": "BA6D5B954109008F40475699FB113423",
+      "new": "07AF33B24C816DBF509B97866B0DF9C2"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_wood/stacked_logs_remesh_30k_Import0011_Metallic",
+      "previous": "85DB8EDB4DB16C2D7AB63980FCE4F12C",
+      "new": "55FAE31D4FFA97C0A7D4EAA9748CD0E8"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_wood/stacked_logs_remesh_30k_Import0011_Roughness",
+      "previous": "59724844468385AA3EF74CBBE7B5784B",
+      "new": "048FCA6A4D3622FE28234683C1C239EF"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_wooden_barrel/wooden_barrel_remesh_20k_Import0004_BaseColor",
+      "previous": "CAE6F2A74467F106305084B6CA09DFB8",
+      "new": "F2BA7A8D443B616B99956EA83CC12423"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_wooden_barrel/wooden_barrel_remesh_20k_Import0004_Metallic",
+      "previous": "5F092B2F41E85E7F50F2078B67876B85",
+      "new": "3A2CCFB547BA166EAC0BE08DC4CBDCF0"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/Prop_wooden_barrel/wooden_barrel_remesh_20k_Import0004_Roughness",
+      "previous": "7A516EE944A4BA196A147E8A826AF785",
+      "new": "E69694774C589FF55AB1259E0CB961B2"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/castle-gateA/Meshy_Model_Import0004_BaseColor",
+      "previous": "EF0E993849DFCC7CCB1E2F8A4C29E3DE",
+      "new": "9FE5170B471175E5C2ECF79626AC8F7B"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/castle-gateA/Meshy_Model_Import0004_Metallic",
+      "previous": "62DBE6864BB15E5DBA346AB5944169DF",
+      "new": "70DBD2CF482A1433712E038A5B21E115"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/castle-gateA/Meshy_Model_Import0004_Normal",
+      "previous": "D1991A4C421576463DA21EA413DC06E6",
+      "new": "B2D10D604D63562BDF51228160802030"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/castle-gateA/Meshy_Model_Import0004_Roughness",
+      "previous": "EE9934244284379E600F468EC783B72E",
+      "new": "46F0042A43FC5AF68A62C2965EE52859"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/castle-gate_new/Castle_Wall_4K_30k_Quad_Import0007_BaseColor",
+      "previous": "8C3A7CCA471E751EB3F5E8AAA32E5487",
+      "new": "8A45146D4E386FA9D97CEABCA072738C"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/castle-gate_new/Castle_Wall_4K_30k_Quad_Import0007_Metallic",
+      "previous": "1B316FF449F75EFFA2A73385FE10444C",
+      "new": "9ED5D0E9444F7ADA7BE1A898E1CAC2AA"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/castle-gate_new/Castle_Wall_4K_30k_Quad_Import0007_Roughness",
+      "previous": "450B9FDF412D2C743A5EABADEA6BCD9C",
+      "new": "ADD7EB0E4EECAFA4784542B15AAAAA82"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/chr_blacksmith/blacksmith_60k_Import0001_BaseColor",
+      "previous": "CDC65895453272CC344005BEF4B19F1D",
+      "new": "9B9C88F44AEFD67808D13DA60BB0B9BF"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/chr_blacksmith/blacksmith_60k_Import0001_Metallic",
+      "previous": "377B7601474A5C7E495CAA9BF7FB3D0F",
+      "new": "5DAC253F4A77AA4F10A7E280480E84AB"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/chr_blacksmith/blacksmith_60k_Import0001_Roughness",
+      "previous": "E149E0814A8FAB33858C708994FA9BF5",
+      "new": "F15493F64E71BD0031CF90BCB99499DB"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/chr_guard/Medieval_Knight_Remesh_60k_Import0002_BaseColor",
+      "previous": "BC960D35439E61242EA35E99FE1B0B9A",
+      "new": "F8C1F01E42475B62E97EED991F51D1AC"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/chr_guard/Medieval_Knight_Remesh_60k_Import0002_Metallic",
+      "previous": "7A9423104B6F580ABC8CE09F57F8D504",
+      "new": "1D9775CF45BF5DF806C69589FAC0A349"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/chr_guard/Medieval_Knight_Remesh_60k_Import0002_Roughness",
+      "previous": "CAD9FB6B46ACC218AD6A11AB0EC6FF0F",
+      "new": "176FDC3D4EDE3EEEC3C1898118B0276F"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/chr_innkeeper/innkeeper_quad_100k_Import0001_BaseColor",
+      "previous": "0201450A4BB6501E754EEB99029A6CDC",
+      "new": "E4B579C6470E6F522F694FA3A072841C"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/chr_innkeeper/innkeeper_quad_100k_Import0001_Metallic",
+      "previous": "D533F9624857F5A906B322AF23D32BCC",
+      "new": "72E1FEBA405533D5F9AF55A9E4D1487F"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/chr_innkeeper/innkeeper_quad_100k_Import0001_Roughness",
+      "previous": "1CF321184C0EB08A246DBDBCF75AC971",
+      "new": "154BF2334CECD346E97B06BD326853D2"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/chr_market/village_girl_remesh_60k_Import0004_BaseColor",
+      "previous": "ABA093A14042CC746B90A698382FE032",
+      "new": "7F47EDF4414595FC254AF7A5E32099F4"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/chr_market/village_girl_remesh_60k_Import0004_Metallic",
+      "previous": "1D0A38F042403ECEF80C83B15736D655",
+      "new": "722FCD864B1C589F57A56093E82605F2"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/chr_market/village_girl_remesh_60k_Import0004_Roughness",
+      "previous": "9C6AD23348B3D5033AAAB485186539CC",
+      "new": "EDB04D64499F3DE82AA39899539AC823"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_00/Azure_Dome_Manor_50k_Import0003_BaseColor",
+      "previous": "5C0E283941ECEBB52F28959DB622AF3A",
+      "new": "705B78794AA53FC9B0F048BB7C23B760"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_00/Azure_Dome_Manor_50k_Import0003_Metallic",
+      "previous": "774517064C3723B8C206468E9230EC78",
+      "new": "E4E193114D6CAB03F04C458A951B427D"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_00/Azure_Dome_Manor_50k_Import0003_Roughness",
+      "previous": "33963E784EEED8ECDA85759CCAA8A700",
+      "new": "9516AA1646EF3925F576B7ABC5E33C82"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_01/blue-roof-house-3d_Import0001_BaseColor",
+      "previous": "B188782A44C55E3F003917983C097BF0",
+      "new": "AAA1FD454156F6217034E0BBBCDE8D44"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_01/blue-roof-house-3d_Import0001_Metallic",
+      "previous": "A8E38FA84BD12345EB9889939DF47250",
+      "new": "3B0CD3584F099C21E8A296B3D7A1F8E6"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_01/blue-roof-house-3d_Import0001_Normal",
+      "previous": "D671CC7941E053AAD3AD29804DB618B7",
+      "new": "CE64C8DD48254AA4346A51844D0682C4"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_01/blue-roof-house-3d_Import0001_Roughness",
+      "previous": "5FE1DEB24AB7451BF27529B3BDF3862B",
+      "new": "A325A1C448011A2D2D8402A0CAE8B594"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_02/Wooden_Market_Stall_10k_Import0002_BaseColor",
+      "previous": "0FDBF5A849FCDF3CDA2CC0A68CCC05E7",
+      "new": "CEA6BDFE490BC1AF06AF6B90FA10A031"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_02/Wooden_Market_Stall_10k_Import0002_Metallic",
+      "previous": "E0716F154DC7ED1ED376C1A9BFC3D0E2",
+      "new": "0DBC5A7844FCDC4151D8E9A0050B1BF2"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_02/Wooden_Market_Stall_10k_Import0002_Roughness",
+      "previous": "CA3B3EAC4584280C83B8E2B6DD5044BC",
+      "new": "A6CA983B462335576628F4A6E60A3E34"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_03/cottage_vibrant_50k_Import0005_BaseColor",
+      "previous": "62A10C304E6D5FF15AB4279A0222027D",
+      "new": "D202BD1E480313AE2F3BBF99818F7F89"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_03/cottage_vibrant_50k_Import0005_Metallic",
+      "previous": "2D401CD44907241DA85B3FB3D29E89CB",
+      "new": "F98C637B4D7C0613D40E3A8F4D42D4CF"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_03/cottage_vibrant_50k_Import0005_Roughness",
+      "previous": "F0E2E0C04F1C09C403C83392682B8646",
+      "new": "2AF37A4446E91EA7E6BE1F8E9D499B01"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_04/blacksmith_4k_70k_Import0006_BaseColor",
+      "previous": "4BC6908C42BEB68027354390A81C2959",
+      "new": "7C267C594A0FA5EF6C2D05B3B64A271C"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_04/blacksmith_4k_70k_Import0006_Metallic",
+      "previous": "8F38DE164192FF9B8F35259404006844",
+      "new": "95E0B4384E52478DAC6675864D151D6E"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_04/blacksmith_4k_70k_Import0006_Roughness",
+      "previous": "346911BE49EBECC7080DDAB52A85493D",
+      "new": "E053BA614BA2A68C0AE062849718CF68"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_05/market_stall_remesh_70k_Import0001_BaseColor",
+      "previous": "61053A444D6812DB065BD1A94DBEC5DA",
+      "new": "E620DDF94AE1293A036155928AEAF9B4"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_05/market_stall_remesh_70k_Import0001_Metallic",
+      "previous": "7F2BFD6240B97682A283DA86016EC488",
+      "new": "2F308D1B478A19BC6891F69D5DEFC8AA"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_05/market_stall_remesh_70k_Import0001_Roughness",
+      "previous": "2C084AEE4FA01839B289A58CBA9F4BFE",
+      "new": "9B40AA3647A8A1A678B7129DC4C7DA4E"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_06/weapon_market_stall_remesh_70k_Import0002_BaseColor",
+      "previous": "C4B0CFA84CAC0E89289D2CAB894F80EF",
+      "new": "FE5DC3724DF4F23AA6332086219368FC"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_06/weapon_market_stall_remesh_70k_Import0002_Metallic",
+      "previous": "394B8C4B440D676AEC14D3907DAF0C24",
+      "new": "AB2A2D324AB37DBA3028B18C1C111438"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_06/weapon_market_stall_remesh_70k_Import0002_Roughness",
+      "previous": "AB8781C3403E42F50558A0AB38374BF6",
+      "new": "002CA3EC4E4CAFAF271CA599F5165F56"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_07/medieval_tavern_remesh_70k_Import0003_BaseColor",
+      "previous": "C8AA062A45A21DE64E7340BD5FDC97EB",
+      "new": "820F4FFD44D5D83216468E87C9075223"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_07/medieval_tavern_remesh_70k_Import0003_Metallic",
+      "previous": "446B6D9B49AF2319BE54A9999C2D3226",
+      "new": "54AC4A2C4DDAF89C50864C8944EACD31"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_07/medieval_tavern_remesh_70k_Import0003_Roughness",
+      "previous": "4F3EA3E842CB2A0E4197DFA27A06B642",
+      "new": "E5CD9EB742E1592388A159BFB73F470B"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_guard_post/guard_post_remesh_35k_Import0006_BaseColor",
+      "previous": "17284EE0427EC14316F7CA8D82D50458",
+      "new": "C0ABCB194CA934E26B5760955A2933E3"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_guard_post/guard_post_remesh_35k_Import0006_Metallic",
+      "previous": "149F610D491689B92708C4A1421708CD",
+      "new": "141F402A40248F6DB33FDA905EBF4359"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_guard_post/guard_post_remesh_35k_Import0006_Roughness",
+      "previous": "9B4F833842E9AB6E82E42085B6163613",
+      "new": "AECDB397408F66E5D0F54C828622DE18"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_tent01/tent-canopy-frame-lowpoly_Import0003_BaseColor",
+      "previous": "6A989D604885325AFB24C38C90E9B28E",
+      "new": "A496CE83489E955C91DF429915B30B46"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_tent01/tent-canopy-frame-lowpoly_Import0003_Metallic",
+      "previous": "B48815A64D8C161424D107BB26356FD1",
+      "new": "0DECFE1740D4FCBCBE9000BC4C1C98EC"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_tent01/tent-canopy-frame-lowpoly_Import0003_Roughness",
+      "previous": "402B6C9B4850F70163A534902EA29DC8",
+      "new": "0F8472034DA0A05523F86DAF5F71697E"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_tent02/pavilion_tent_remesh_30k_Import0006_BaseColor",
+      "previous": "AED59EF34F545BE0F9C236BAD4671C88",
+      "new": "834D59314BCAFA4A7DC55ABAF361AD98"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_tent02/pavilion_tent_remesh_30k_Import0006_Metallic",
+      "previous": "8BA4D7DF4CE8B9383E10A58F0887DC87",
+      "new": "08F1441D4DCBDB84451C2BA5CC495782"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_tent02/pavilion_tent_remesh_30k_Import0006_Roughness",
+      "previous": "D5D823244CC472C14C89219F6EBD153B",
+      "new": "729DDE7F477684A7E98160A5AD73E9F1"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_tower01/fortress-tower-3d_Import0002_BaseColor",
+      "previous": "9A7BE909403A7E2B926A8BBE69AC47E4",
+      "new": "2D33700543BDE9F7210BBD828572A357"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_tower01/fortress-tower-3d_Import0002_Metallic",
+      "previous": "4FA318BC4F0692CAF200B69DF67FC6E6",
+      "new": "C275868A4EFC059D51098891102374BE"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_tower01/fortress-tower-3d_Import0002_Normal",
+      "previous": "EE5997F14BD71590122F158DDBD16573",
+      "new": "F6D9C3924964BFB15B08DA8901FA630D"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_tower01/fortress-tower-3d_Import0002_Roughness",
+      "previous": "787671D84B3B47EB728E998DD5C95437",
+      "new": "1F7AE6454D5C35008095A393214C31ED"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_tower02/corner-watchtower-3d_Import0005_BaseColor",
+      "previous": "FF73897F4FFE8C7B4B63A080F9F414BD",
+      "new": "D88350A94752EB524B38EEB38AFD4106"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_tower02/corner-watchtower-3d_Import0005_Metallic",
+      "previous": "49AE1DCE4FA00583EE8B1F920AC12D35",
+      "new": "A08A07CC4F13CE5184ECF7AFBFBAB0B6"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_tower02/corner-watchtower-3d_Import0005_Normal",
+      "previous": "2B2C382544C0DB8BF8A5CAA9B366FF55",
+      "new": "9646F10A4A4D51F899A2C8838D625B0F"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/house_tower02/corner-watchtower-3d_Import0005_Roughness",
+      "previous": "92EFB24C40B62168381288870D26EA2A",
+      "new": "118701824CF1A42E3C8271BA2DB22580"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/prop_chain_fence/chain_fence_remesh_6k_Import0007_BaseColor",
+      "previous": "1829E0BA4B0E4A7AE77230A5E4F1465E",
+      "new": "B93D038943291B013E46439C87CFBD73"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/prop_chain_fence/chain_fence_remesh_6k_Import0007_Metallic",
+      "previous": "FD860D994D1387D7B5DF91BAD0AAAE6A",
+      "new": "2F1DA9464DD1D47E7379FEA51815A48E"
+    },
+    {
+      "path": "/Game/Backgrounds/MainSet31/MeshyImports/prop_chain_fence/chain_fence_remesh_6k_Import0007_Roughness",
+      "previous": "14FC35FD4946514C8D36CAA08925F5AF",
+      "new": "29B588BC4CC135CFC7245FAA8B4A5351"
+    }
+  ],
+  "tree_shapes": 8,
+  "map_image_baked": true,
+  "both_level_tree_profiles_preserved": true
+}

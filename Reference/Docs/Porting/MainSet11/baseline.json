@@ -1,0 +1,111 @@
+{
+  "map": "/Game/Levels/MainSet08_MMO.MainSet08_MMO",
+  "placements": [
+    {
+      "name": "PlayerStart_0",
+      "label": "PlayerStart",
+      "class": "/Script/Engine.PlayerStart",
+      "location": [
+        -3959.276479690846,
+        -7590.0,
+        352.4371080893946
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "TrainingDummyActor_0",
+      "label": "TrainingDummy_1",
+      "class": "/Script/MMO.TrainingDummyActor",
+      "location": [
+        -3559.276479690846,
+        -7590.0,
+        65.69755743842666
+      ],
+      "rotation": [
+        0.0,
+        180.0,
+        -0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "TrainingDummyActor_1",
+      "label": "TrainingDummy_2",
+      "class": "/Script/MMO.TrainingDummyActor",
+      "location": [
+        -3499.276479690846,
+        -7370.0,
+        65.69755743842666
+      ],
+      "rotation": [
+        0.0,
+        180.0,
+        -0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "TrainingDummyActor_2",
+      "label": "TrainingDummy_3",
+      "class": "/Script/MMO.TrainingDummyActor",
+      "location": [
+        -3499.276479690846,
+        -7150.0,
+        65.69755743842666
+      ],
+      "rotation": [
+        0.0,
+        180.0,
+        -0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "ProximityLiftGate_0",
+      "label": "자동 승강 성문",
+      "class": "/Script/MMO.ProximityLiftGate",
+      "location": [
+        -8425.0,
+        -3555.0,
+        528.0
+      ],
+      "rotation": [
+        0.0,
+        -40.19461444910758,
+        0.0
+      ],
+      "scale": [
+        10.25,
+        8.0,
+        10.25
+      ],
+      "settings": {
+        "_liftHeight": 260.0,
+        "_openDistance": 450.0,
+        "_closeDistance": 650.0,
+        "_travelTime": 0.8500000238418579
+      }
+    }
+  ]
+}

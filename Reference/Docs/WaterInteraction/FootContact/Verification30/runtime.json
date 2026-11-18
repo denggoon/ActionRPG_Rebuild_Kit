@@ -1,0 +1,131 @@
+{
+	"passed": true,
+	"checks": [
+		{
+			"passed": true,
+			"label": "실제 수면 데이터·설정·풀 검사"
+		},
+		{
+			"passed": true,
+			"label": "수면 설정의 새 버전 저장·불러오기"
+		},
+		{
+			"passed": true,
+			"label": "수면 사용 토글의 정수 검증"
+		},
+		{
+			"passed": true,
+			"label": "캐릭터 반응 토글의 정수 검증"
+		},
+		{
+			"passed": true,
+			"label": "이전 버전 4의 물 설정을 보존하고 깊이·동작 기본값 보충"
+		},
+		{
+			"passed": true,
+			"label": "이전 버전 3의 TOD·색상·날씨를 보존하고 수면 기본값 보충"
+		},
+		{
+			"passed": true,
+			"label": "기존 항목이 누락된 이전 파일 거부"
+		},
+		{
+			"passed": true,
+			"label": "수면 예시 촬영 카메라 적용"
+		},
+		{
+			"passed": true,
+			"label": "수면 강수 설정 적용"
+		},
+		{
+			"passed": true,
+			"label": "걸을 수 있는 물에서 발 접촉 판정"
+		},
+		{
+			"passed": true,
+			"label": "실제 비 상태에서 수면 반응 발생"
+		},
+		{
+			"passed": true,
+			"label": "실제 눈 상태에서 옅은 수면 접촉 발생"
+		},
+		{
+			"passed": true,
+			"label": "실제 발 접촉 알림에 따른 발걸음 물튀김"
+		},
+		{
+			"passed": true,
+			"label": "실제 이동 모션의 발 접촉 알림으로 수면 반응 발생"
+		},
+		{
+			"passed": true,
+			"label": "최종 발 포즈 위치와 수면 효과 위치 일치·알림 지연 50ms 이하"
+		},
+		{
+			"passed": true,
+			"label": "실제 점프 도약 시 물튀김"
+		},
+		{
+			"passed": true,
+			"label": "실제 하강·수면 재접촉 시 큰 물튀김"
+		},
+		{
+			"passed": true,
+			"label": "실제 물 위에서 회피 동작 시작"
+		},
+		{
+			"passed": true,
+			"label": "회피 상태 변화에 따른 물튀김"
+		},
+		{
+			"passed": true,
+			"label": "실제 물 위에서 공격 동작 시작"
+		},
+		{
+			"passed": true,
+			"label": "공격 시작에 따른 작은 수면 교란"
+		},
+		{
+			"passed": true,
+			"label": "물 밖의 원래 육지에서 수면 접촉 제외"
+		},
+		{
+			"passed": true,
+			"label": "지붕·다리 아래에서 강수 수면 반응 제외"
+		},
+		{
+			"passed": true,
+			"label": "물 위의 다리에서는 발걸음 물 반응 제외"
+		},
+		{
+			"passed": true,
+			"label": "전체 효과 끄기가 남은 물방울과 접촉 상태 정리"
+		},
+		{
+			"passed": true,
+			"label": "날씨 패널에 수면·캐릭터 반응 토글 표시"
+		}
+	],
+	"emissions":
+	{
+		"0": 82,
+		"1": 27,
+		"2": 2,
+		"3": 1,
+		"4": 1,
+		"5": 1,
+		"6": 1
+	},
+	"foot_contacts": [
+		{
+			"foot": "X=-1229.981 Y=-5993.888 Z=-54.210",
+			"surface": "X=-1229.981 Y=-5993.888 Z=20.713",
+			"depth_cm": 74.923194885253906,
+			"leg_length_cm": 117.33821868896484,
+			"notify_delay_seconds": 4.4604530557990074e-07,
+			"side": 1
+		}
+	],
+	"foot_notify_count": 2,
+	"walkable_ground": "X=-1517.522 Y=-6001.292 Z=-9.105"
+}

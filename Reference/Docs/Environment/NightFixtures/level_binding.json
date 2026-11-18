@@ -1,0 +1,107 @@
+{
+  "lights": 9,
+  "emissive_meshes": 8,
+  "house_meshes": 1,
+  "house_panes": 14,
+  "fixtures": [
+    {
+      "key": "StreetLamp",
+      "owner": "medieval_wooden_street_lamp_quad_5k_Import0002",
+      "light": "TOD_Fixture_StreetLamp_StaticMeshActor_58_0",
+      "location": [
+        -10428.6813994318,
+        -5159.928145918087,
+        342.8471217853895
+      ],
+      "material": "/Game/Environment/TOD/Fixtures/MI_TODFixture_StreetLamp"
+    },
+    {
+      "key": "StreetLamp",
+      "owner": "medieval_wooden_street_lamp_quad_5k_Import3",
+      "light": "TOD_Fixture_StreetLamp_StaticMeshActor_95_0",
+      "location": [
+        -11368.34350028925,
+        -5110.718878044339,
+        410.1202403172573
+      ],
+      "material": "/Game/Environment/TOD/Fixtures/MI_TODFixture_StreetLamp"
+    },
+    {
+      "key": "StreetLamp",
+      "owner": "medieval_wooden_street_lamp_quad_5k_Import4",
+      "light": "TOD_Fixture_StreetLamp_StaticMeshActor_168_0",
+      "location": [
+        -11927.662373050094,
+        -5916.003193222415,
+        410.1202458226897
+      ],
+      "material": "/Game/Environment/TOD/Fixtures/MI_TODFixture_StreetLamp"
+    },
+    {
+      "key": "GuardLamp",
+      "owner": "guard_post_remesh_35k_Import0006",
+      "light": "TOD_Fixture_GuardLamp_StaticMeshActor_151_0",
+      "location": [
+        -9134.324703332146,
+        -3853.875620158732,
+        319.20441397577025
+      ],
+      "material": "/Game/Environment/TOD/Fixtures/MI_TODFixture_GuardLamp"
+    },
+    {
+      "key": "GuardLamp",
+      "owner": "guard_post_remesh_35k_Import7",
+      "light": "TOD_Fixture_GuardLamp_StaticMeshActor_152_0",
+      "location": [
+        -5974.86043477706,
+        -9779.44242497827,
+        381.59468635342614
+      ],
+      "material": "/Game/Environment/TOD/Fixtures/MI_TODFixture_GuardLamp"
+    },
+    {
+      "key": "TavernLamp",
+      "owner": "medieval_tavern_remesh_70k_Import0003",
+      "light": "TOD_Fixture_TavernLamp_StaticMeshActor_87_0",
+      "location": [
+        -13973.5166757296,
+        -8892.702772377448,
+        722.391721208646
+      ],
+      "material": "/Game/Environment/TOD/Fixtures/MI_TODFixture_TavernLamp"
+    },
+    {
+      "key": "TavernLamp",
+      "owner": "medieval_tavern_remesh_70k_Import0003",
+      "light": "TOD_Fixture_TavernLamp_StaticMeshActor_87_1",
+      "location": [
+        -13648.154029014087,
+        -8991.819728327224,
+        737.6675401811815
+      ],
+      "material": "/Game/Environment/TOD/Fixtures/MI_TODFixture_TavernLamp"
+    },
+    {
+      "key": "Brazier",
+      "owner": "brazier_remesh_25k_Import0008",
+      "light": "TOD_Fixture_Brazier_StaticMeshActor_164_0",
+      "location": [
+        -8530.501718512778,
+        -4449.239357711663,
+        159.6094151172658
+      ],
+      "material": "/Game/Environment/TOD/Fixtures/MI_TODFixture_Brazier"
+    },
+    {
+      "key": "Brazier",
+      "owner": "brazier_remesh_25k_Import9",
+      "light": "TOD_Fixture_Brazier_StaticMeshActor_166_0",
+      "location": [
+        -11796.065924109877,
+        -7061.735838878937,
+        286.6581502013929
+      ],
+      "material": "/Game/Environment/TOD/Fixtures/MI_TODFixture_Brazier"
+    }
+  ]
+}

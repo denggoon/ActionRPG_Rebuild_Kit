@@ -1,0 +1,13 @@
+{
+  "initial_hud": "{\r\n\t\"nodes\": 224,\r\n\t\"joystick_dragging\": false,\r\n\t\"joystick_x\": 0,\r\n\t\"joystick_y\": 0,\r\n\t\"joystick_bounds\": [\r\n\t\t118.08818054199219,\r\n\t\t865.55718994140625,\r\n\t\t301.01058959960938,\r\n\t\t1048.4796142578125\r\n\t],\r\n\t\"minimap_bounds\": [\r\n\t\t47.873016357421875,\r\n\t\t564.30401611328125,\r\n\t\t350.28924560546875,\r\n\t\t837.6417236328125\r\n\t],\r\n\t\"chat_bounds\": [\r\n\t\t47.873016357421875,\r\n\t\t1076.394775390625,\r\n\t\t652.7054443359375,\r\n\t\t1327.6328125\r\n\t],\r\n\t\"buttons\": 36,\r\n\t\"portrait\": false,\r\n\t\"PopupLayer\": false,\r\n\t\"QuestPanel/Rows\": true,\r\n\t\"PartyPanel/Members\": true,\r\n\t\"ItemBar/SetPopup\": false,\r\n\t\"BossPreview\": false,\r\n\t\"health\": \"3 / 3\",\r\n\t\"set\": \"SET 1\",\r\n\t\"chat\": \"<gold>[길드]</> 레이시스: 5분 뒤 집합!\\n<gold>[전체]</> 황금서약에 오신 것을 환영합니다.\\n<gold>[시스템]</> 채팅 미리보기입니다.\",\r\n\t\"design_width\": 2340,\r\n\t\"design_height\": 972.26605224609375\r\n}",
+  "t_enabled": true,
+  "cel_slots": 54,
+  "second_t_style": "<TestLevelLookStyle.MABINOGI_MOBILE: 2>",
+  "t_restored": true,
+  "popup_open": "{\r\n\t\"nodes\": 224,\r\n\t\"joystick_dragging\": false,\r\n\t\"joystick_x\": 0,\r\n\t\"joystick_y\": 0,\r\n\t\"joystick_bounds\": [\r\n\t\t118.08818054199219,\r\n\t\t865.55718994140625,\r\n\t\t301.01058959960938,\r\n\t\t1048.4796142578125\r\n\t],\r\n\t\"minimap_bounds\": [\r\n\t\t47.873016357421875,\r\n\t\t564.30401611328125,\r\n\t\t350.28924560546875,\r\n\t\t837.6417236328125\r\n\t],\r\n\t\"chat_bounds\": [\r\n\t\t47.873016357421875,\r\n\t\t1076.394775390625,\r\n\t\t652.7054443359375,\r\n\t\t1327.6328125\r\n\t],\r\n\t\"buttons\": 36,\r\n\t\"portrait\": false,\r\n\t\"PopupLayer\": true,\r\n\t\"QuestPanel/Rows\": true,\r\n\t\"PartyPanel/Members\": true,\r\n\t\"ItemBar/SetPopup\": false,\r\n\t\"BossPreview\": false,\r\n\t\"health\": \"3 / 3\",\r\n\t\"set\": \"SET 1\",\r\n\t\"chat\": \"<gold>[길드]</> 레이시스: 5분 뒤 집합!\\n<gold>[전체]</> 황금서약에 오신 것을 환영합니다.\\n<gold>[시스템]</> 채팅 미리보기입니다.\",\r\n\t\"design_width\": 2340,\r\n\t\"design_height\": 972.26605224609375\r\n}",
+  "t_after_ui": true,
+  "pitch_before": 43.18358612060547,
+  "pitch_down_drag": 43.68994903564453,
+  "pitch_up_drag": 43.18358612060547,
+  "passed": true
+}

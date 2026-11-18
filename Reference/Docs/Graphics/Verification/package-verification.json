@@ -1,0 +1,322 @@
+{
+  "passed": true,
+  "executable_sha256": "5992199688807086CC5261392A7851EF443B06BB80AC25B349705C5D6C6290B1",
+  "checks": {
+    "GraphicsSettings": {
+      "passed": true,
+      "checks": 65,
+      "results": [
+        {
+          "label": "원본 · 레벨 기본 기존 색 보정 수치 보존",
+          "passed": true
+        },
+        {
+          "label": "원본 · 레벨 기본 기존 PC·표면·배경 재질 보존",
+          "passed": true
+        },
+        {
+          "label": "원본 · 레벨 기본 원본에서 옵션·수치로 재현",
+          "passed": true
+        },
+        {
+          "label": "젤다풍 기존 색 보정 수치 보존",
+          "passed": true
+        },
+        {
+          "label": "젤다풍 기존 PC·표면·배경 재질 보존",
+          "passed": true
+        },
+        {
+          "label": "젤다풍 원본에서 옵션·수치로 재현",
+          "passed": true
+        },
+        {
+          "label": "마비노기 모바일풍 기존 색 보정 수치 보존",
+          "passed": true
+        },
+        {
+          "label": "마비노기 모바일풍 기존 PC·표면·배경 재질 보존",
+          "passed": true
+        },
+        {
+          "label": "마비노기 모바일풍 원본에서 옵션·수치로 재현",
+          "passed": true
+        },
+        {
+          "label": "트오세풍 기존 색 보정 수치 보존",
+          "passed": true
+        },
+        {
+          "label": "트오세풍 기존 PC·표면·배경 재질 보존",
+          "passed": true
+        },
+        {
+          "label": "트오세풍 원본에서 옵션·수치로 재현",
+          "passed": true
+        },
+        {
+          "label": "네 스타일의 기본값과 범위",
+          "passed": true
+        },
+        {
+          "label": "마비노기 기존 실제 채도 기본값 유지",
+          "passed": true
+        },
+        {
+          "label": "마비노기 기존 명암 범위 유지",
+          "passed": true
+        },
+        {
+          "label": "트오세 기존 명암 단계 유지",
+          "passed": true
+        },
+        {
+          "label": "젤다풍 실행 중 전용 재질 연결",
+          "passed": true
+        },
+        {
+          "label": "캐릭터 채도 매개변수 실제 전달",
+          "passed": true
+        },
+        {
+          "label": "마비노기 모바일풍 실행 중 전용 재질 연결",
+          "passed": true
+        },
+        {
+          "label": "캐릭터 채도 매개변수 실제 전달",
+          "passed": true
+        },
+        {
+          "label": "트오세풍 실행 중 전용 재질 연결",
+          "passed": true
+        },
+        {
+          "label": "캐릭터 채도 매개변수 실제 전달",
+          "passed": true
+        },
+        {
+          "label": "원본 · 레벨 기본 전환 후 세부값 보존",
+          "passed": true
+        },
+        {
+          "label": "카메라에 밝기 보정 적용",
+          "passed": true
+        },
+        {
+          "label": "젤다풍 전환 후 세부값 보존",
+          "passed": true
+        },
+        {
+          "label": "카메라에 밝기 보정 적용",
+          "passed": true
+        },
+        {
+          "label": "마비노기 모바일풍 전환 후 세부값 보존",
+          "passed": true
+        },
+        {
+          "label": "카메라에 밝기 보정 적용",
+          "passed": true
+        },
+        {
+          "label": "트오세풍 전환 후 세부값 보존",
+          "passed": true
+        },
+        {
+          "label": "카메라에 밝기 보정 적용",
+          "passed": true
+        },
+        {
+          "label": "선명도 추가가 음수 상속 기본값에도 적용",
+          "passed": true
+        },
+        {
+          "label": "배경 카툰 매개변수 실제 전달",
+          "passed": true
+        },
+        {
+          "label": "A 선택 시 화면과 수치 기본값 복원",
+          "passed": true
+        },
+        {
+          "label": "B 복귀 시 스타일과 세부값 복원",
+          "passed": true
+        },
+        {
+          "label": "A에서 수정 시 B 자동 전환",
+          "passed": true
+        },
+        {
+          "label": "A에서 수정해도 다른 스타일 B 값 보존",
+          "passed": true
+        },
+        {
+          "label": "B 전체 초기화",
+          "passed": true
+        },
+        {
+          "label": "초기화 되돌리기",
+          "passed": true
+        },
+        {
+          "label": "네 스타일 JSON 내보내기",
+          "passed": true
+        },
+        {
+          "label": "JSON 불러오기 후 B 적용",
+          "passed": true
+        },
+        {
+          "label": "불러오기 되돌리기",
+          "passed": true
+        },
+        {
+          "label": "누락된 항목 거부",
+          "passed": true
+        },
+        {
+          "label": "지원하지 않는 항목 거부",
+          "passed": true
+        },
+        {
+          "label": "범위 밖 값 거부",
+          "passed": true
+        },
+        {
+          "label": "잘못된 선택값 거부",
+          "passed": true
+        },
+        {
+          "label": "다른 종류 파일 거부와 현재값 보존",
+          "passed": true
+        },
+        {
+          "label": "원본 스타일의 전용 셰이더 항목 비활성화",
+          "passed": true
+        },
+        {
+          "label": "원본에서 PC 카툰만 활성화",
+          "passed": true
+        },
+        {
+          "label": "PC 조정값과 배경 효과 끄기 독립",
+          "passed": true
+        },
+        {
+          "label": "이름 있는 사용자 프리셋 저장과 목록 추가",
+          "passed": true
+        },
+        {
+          "label": "사용자 프리셋 편집이 저장본을 즉시 덮어쓰지 않음",
+          "passed": true
+        },
+        {
+          "label": "사용자 프리셋을 왕복해도 편집 중인 값 유지",
+          "passed": true
+        },
+        {
+          "label": "선택한 사용자 프리셋 덮어쓰기",
+          "passed": true
+        },
+        {
+          "label": "중복 이름으로 새 저장 거부",
+          "passed": true
+        },
+        {
+          "label": "사용자 프리셋 이름 변경",
+          "passed": true
+        },
+        {
+          "label": "사용자 프리셋과 작업값 내보내기",
+          "passed": true
+        },
+        {
+          "label": "재실행용 저장 형식으로 사용자 프리셋 복원",
+          "passed": true
+        },
+        {
+          "label": "삭제 후 현재 화면 유지",
+          "passed": true
+        },
+        {
+          "label": "사용자 프리셋 삭제 되돌리기",
+          "passed": true
+        },
+        {
+          "label": "B 초기화가 사용자 프리셋 목록 보존",
+          "passed": true
+        },
+        {
+          "label": "버전 1의 배율을 실제 채도·대비로 이관",
+          "passed": true
+        },
+        {
+          "label": "버전 2의 숨겨진 색·배경·지형 수치를 모두 이관",
+          "passed": true
+        },
+        {
+          "label": "이전 사용자 프리셋 이름·편집값·작업값 이관",
+          "passed": true
+        },
+        {
+          "label": "프리셋이 숨겨진 배율 대신 실제 수치를 표시",
+          "passed": true
+        },
+        {
+          "label": "스타일 이름은 프리셋에만 사용",
+          "passed": true
+        }
+      ]
+    },
+    "ConsoleInput": {
+      "passed": true,
+      "checks": 19
+    },
+    "EnhancedInput": {
+      "passed": true,
+      "checks": 36
+    },
+    "PresetUI": {
+      "passed": true,
+      "checks": 9,
+      "results": [
+        {
+          "label": "수채화 선택과 테두리 집중도에 맞는 입력 형식 유지",
+          "passed": true
+        },
+        {
+          "label": "이름 입력 팝업으로 저장",
+          "passed": true
+        },
+        {
+          "label": "저장 직후 드롭다운 추가와 선택",
+          "passed": true
+        },
+        {
+          "label": "덮어쓰기 팝업으로 저장본 갱신",
+          "passed": true
+        },
+        {
+          "label": "이름 변경 팝업과 드롭다운 동기화",
+          "passed": true
+        },
+        {
+          "label": "삭제 팝업으로 목록 제거",
+          "passed": true
+        },
+        {
+          "label": "삭제 되돌리기 후 드롭다운 복원",
+          "passed": true
+        },
+        {
+          "label": "중복 이름 입력 시 목록 보존",
+          "passed": true
+        },
+        {
+          "label": "팝업 종료 후 텍스트 입력 포커스 해제",
+          "passed": true
+        }
+      ]
+    }
+  }
+}

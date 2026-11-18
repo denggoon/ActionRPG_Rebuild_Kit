@@ -1,0 +1,137 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "실행 기본값은 게임 입력",
+      "passed": true
+    },
+    {
+      "name": "네이티브 F5 중복 실행 경로 차단",
+      "passed": true
+    },
+    {
+      "name": "검수용 위드 적용",
+      "passed": true
+    },
+    {
+      "name": "게임 F5는 서윤으로 전환",
+      "passed": true
+    },
+    {
+      "name": "게임 F5는 화면 표시 모드를 바꾸지 않음",
+      "passed": true
+    },
+    {
+      "name": "게임 F2는 아트풍만 순환",
+      "passed": true
+    },
+    {
+      "name": "게임 F3는 카메라만 순환",
+      "passed": true
+    },
+    {
+      "name": "게임 F6는 위드 체형 전환",
+      "passed": true
+    },
+    {
+      "name": "F12로 언리얼 모드와 상태 표시 진입",
+      "passed": true
+    },
+    {
+      "name": "F12 유지 반복으로 다시 전환하지 않음",
+      "passed": true
+    },
+    {
+      "name": "언리얼 F5는 셰이더 복잡도",
+      "passed": true
+    },
+    {
+      "name": "언리얼 F5는 캐릭터를 바꾸지 않음",
+      "passed": true
+    },
+    {
+      "name": "언리얼 F6는 위드 체형을 순환하지 않음",
+      "passed": true
+    },
+    {
+      "name": "언리얼 F7 F8 F10 게임 기능 차단",
+      "passed": true
+    },
+    {
+      "name": "언리얼 F2는 무조명이며 아트풍 유지",
+      "passed": true
+    },
+    {
+      "name": "언리얼 F3는 조명이며 카메라 유지",
+      "passed": true
+    },
+    {
+      "name": "언리얼 F1은 와이어프레임이며 도움말을 열지 않음",
+      "passed": true
+    },
+    {
+      "name": "언리얼 F4는 디테일 조명",
+      "passed": true
+    },
+    {
+      "name": "언리얼 F9는 스크린샷 요청",
+      "passed": true
+    },
+    {
+      "name": "언리얼 모드에서도 WASD 이동 유지",
+      "passed": true
+    },
+    {
+      "name": "F12로 게임 모드와 진입 전 화면 복원",
+      "passed": true
+    },
+    {
+      "name": "모드 변경 전 누른 F5는 놓기 전까지 재실행 차단",
+      "passed": true
+    },
+    {
+      "name": "복귀 후 새 F5 입력은 체형만 변경",
+      "passed": true
+    },
+    {
+      "name": "모드 왕복에서 아트풍 카메라 체력 유지",
+      "passed": true
+    },
+    {
+      "name": "캐릭터 패널에서 F12 차단",
+      "passed": true
+    },
+    {
+      "name": "도움말에서 F12 차단",
+      "passed": true
+    },
+    {
+      "name": "카메라 설정에서 F12 차단",
+      "passed": true
+    },
+    {
+      "name": "문자 입력 중 F12 차단",
+      "passed": true
+    },
+    {
+      "name": "콘솔 중 F12와 F5 화면 변경 차단",
+      "passed": true
+    },
+    {
+      "name": "촬영 모드 중 F12 차단",
+      "passed": true
+    },
+    {
+      "name": "일시정지 중 F12 차단",
+      "passed": true
+    },
+    {
+      "name": "도움말에 F12 입력 모드 안내",
+      "passed": true
+    }
+  ],
+  "conditions": {
+    "fps_limit": 60,
+    "offscreen": true
+  }
+}

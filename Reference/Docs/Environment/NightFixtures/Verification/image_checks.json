@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "sample_step": 3,
+  "results": [
+    {
+      "fixture": "StreetLamp",
+      "passed": true,
+      "warm_increase_samples": 2632,
+      "light_increase_samples": 19165
+    },
+    {
+      "fixture": "GuardLamp",
+      "passed": true,
+      "warm_increase_samples": 2417,
+      "light_increase_samples": 46686
+    },
+    {
+      "fixture": "TavernLamp",
+      "passed": true,
+      "warm_increase_samples": 3329,
+      "light_increase_samples": 73337
+    },
+    {
+      "fixture": "Brazier",
+      "passed": true,
+      "warm_increase_samples": 4993,
+      "light_increase_samples": 67941
+    }
+  ]
+}
