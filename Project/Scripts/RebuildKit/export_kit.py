@@ -168,6 +168,7 @@ def generate(output, archive=None, expected=None, engine_root=None, stage_only=F
             copy(source, source.relative_to(ROOT / 'Scripts/RebuildKit/Portable'))
     for name in ['PROJECT_REBUILD_PROMPT.md', 'FEATURE_MATRIX.md', 'RESOURCE_CONTRACTS.md']:
         copy(ROOT / 'Docs/RebuildKit' / name, Path(name))
+    copy(ROOT / 'Docs/RebuildKit/START_HERE.md', Path('README.md'))
     copy(ROOT / 'Docs/RebuildKit/scene-contract.json', Path('Specification/scene-contract.json'))
     copy(ROOT / 'Docs/RebuildKit/player-defaults.json', Path('Specification/player-defaults.json'))
     copy(ROOT / 'Docs/Explanations/content.json', Path('Specification/implementation-explanations.json'))

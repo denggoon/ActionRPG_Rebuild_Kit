@@ -1,7 +1,7 @@
 {
   "format": "MMO_REBUILD_KIT",
   "version": 1,
-  "generated_at": "2026-11-18T17:14:32.113185+09:00",
+  "generated_at": "2026-11-19T10:16:03.252674+09:00",
   "engine": "5.8",
   "source_commit": "715df9ba48acd2bf091168009d8c01ea2269d1fd",
   "source_dirty": true,
@@ -18,7 +18,7 @@
     "all_features": false
   },
   "included_assets": 566,
-  "payload_bytes": 374919439,
+  "payload_bytes": 374930404,
   "external_requirements": [
     "Windows",
     "Unreal Engine 5.8",
@@ -2409,8 +2409,8 @@
       "bytes": 1740
     },
     "Project/Scripts/RebuildKit/export_kit.py": {
-      "sha256": "e51bf07a17615cbf436df82b5ba00a79178c79a8a392dae1f40d537c83b13b4f",
-      "bytes": 20073
+      "sha256": "ba36e37852181ff5c850779f283fd4a3d0c2edd9d4b3aad52862670a2029b1b3",
+      "bytes": 20141
     },
     "Project/Scripts/RebuildKit/import_mock_meshes.py": {
       "sha256": "44e28012f06e3b0c7ddc11e1106dc6e816ba194ba903b451c3598f8d05a61eb0",
@@ -5889,8 +5889,8 @@
       "bytes": 5418
     },
     "Reference/Docs/RebuildKit/README.md": {
-      "sha256": "17ae83929e63506285c274251a96750ac5e71eedaf960be1cae686295413200f",
-      "bytes": 9363
+      "sha256": "0e5b3eaafebf8e9b4274fb5c5649226ce58dcd8233654f1018e810ddaa8bdab2",
+      "bytes": 9544
     },
     "Reference/Docs/RebuildKit/RESOURCE_CONTRACTS.md": {
       "sha256": "b3305d057dcd351d225463dfeda9a03feb92d85656b8b3e7fd3979da5bcba133",
@@ -8667,6 +8667,14 @@
     "Specification/asset-selection.json": {
       "sha256": "18391c592e6c636df1e1bbefe719917a3db42b360f835d64ffe9421491aee42b",
       "bytes": 610278
+    },
+    "README.md": {
+      "sha256": "3967b133193e798457857452312d8952b9433d97bd4643531fbd6a79b39c96d7",
+      "bytes": 5358
+    },
+    "Reference/Docs/RebuildKit/START_HERE.md": {
+      "sha256": "3967b133193e798457857452312d8952b9433d97bd4643531fbd6a79b39c96d7",
+      "bytes": 5358
     }
   },
   "restore_signature": "f3919c6fb7733ba4839c341addf41f19cc3515972862fe8171b1e51c5ee3e59d"
