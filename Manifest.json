@@ -18,7 +18,7 @@
     "all_features": false
   },
   "included_assets": 566,
-  "payload_bytes": 374930404,
+  "payload_bytes": 374934308,
   "external_requirements": [
     "Windows",
     "Unreal Engine 5.8",
@@ -8669,12 +8669,12 @@
       "bytes": 610278
     },
     "README.md": {
-      "sha256": "3967b133193e798457857452312d8952b9433d97bd4643531fbd6a79b39c96d7",
-      "bytes": 5358
+      "sha256": "7e22a8c42622bd758d2d4d3630226433b18fde29247274b0d151e9378dc651b9",
+      "bytes": 7310
     },
     "Reference/Docs/RebuildKit/START_HERE.md": {
-      "sha256": "3967b133193e798457857452312d8952b9433d97bd4643531fbd6a79b39c96d7",
-      "bytes": 5358
+      "sha256": "7e22a8c42622bd758d2d4d3630226433b18fde29247274b0d151e9378dc651b9",
+      "bytes": 7310
     }
   },
   "restore_signature": "f3919c6fb7733ba4839c341addf41f19cc3515972862fe8171b1e51c5ee3e59d"

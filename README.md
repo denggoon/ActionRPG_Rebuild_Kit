@@ -14,6 +14,21 @@
 2. 키트 루트의 `PROJECT_REBUILD_PROMPT.md`를 열어 본문 전체를 새 채팅에 붙여넣으세요. UE 5.8을 다른 위치에 설치했다면 실제 경로도 함께 알려주세요. 프롬프트가 참조하는 소스, 설정, 에셋을 사용하므로 폴더 구조를 유지하세요.
 3. 작업이 중단되면 같은 작업 폴더를 새 채팅에서 열고, 시작 프롬프트와 함께 `PROJECT_STATE.md`를 읽고 이어가도록 요청하세요. 이 파일은 에이전트가 완료 단계, 실패한 검사, 로그 위치를 기록하는 데 사용합니다.
 
+### 권장 에이전트와 추론 수준
+
+**처음부터 빌드·패키징·기능 확인까지 한 에이전트에 맡긴다면 Codex의 GPT-6.2 Astra와 `High`를 권장합니다.** 외부 PC에서는 설치 경로와 SDK부터 언리얼 C++ 모듈, 에셋 참조, 패키지 실행 결과까지 함께 확인해야 할 수 있습니다. 모델 이름과 설정은 계정 및 클라이언트에서 제공하는 항목을 기준으로 선택하세요. [Codex 모델 안내](https://learn.chatgpt.com/docs/models)
+
+| 상황 | Codex | Claude Code |
+| --- | --- | --- |
+| 새 PC에서 처음부터 기능 검증까지 진행 | **GPT-6.2 Astra · `High`** | **Claude Opus 5.5 · `high`** |
+| 비용을 아끼며 첫 빌드와 시험장 생성 진행 | GPT-6.2 Sol · `High` | Claude Sonnet 5.5 · `high` |
+| 이미 성공한 빌드 재실행 또는 비교할 로그가 명확한 작업 | GPT-6.2 Sol · `Medium` | Claude Sonnet 5.5 · `medium` |
+| 원인을 찾기 어려운 패키징 실패나 여러 모듈에 걸친 에셋 참조 오류 | GPT-6.2 Astra · `Extra High` (`xhigh`) | Claude Opus 5.5 · `xhigh` |
+
+Codex 앱에서는 모델과 추론 수준을 선택하고, Codex CLI에서는 `/model`에서 조정하세요. Claude Code에서는 `/model`로 모델을 선택하고 `/effort high`로 시작하세요. 높은 단계는 특정 오류의 로그와 재현 절차를 확보한 뒤 해당 진단에 쓰면 비용과 대기 시간을 줄일 수 있습니다. [Codex 모델 설정](https://learn.chatgpt.com/docs/models) · [Claude Code 모델과 추론 설정](https://code.claude.com/docs/en/model-config)
+
+다른 에이전트를 사용할 때도 Windows의 키트 폴더를 읽고 편집하며, 로컬 PowerShell과 UE 5.8 빌드 도구를 실행해 결과를 확인할 수 있어야 합니다. 위 설정은 이 키트의 작업 범위에 맞춘 시작값입니다. 재현 결과는 실제 빌드와 기능 검사 기록으로 판단하세요.
+
 ## 3. 직접 빌드하고 실행하기
 
 ### 받은 파일 확인
