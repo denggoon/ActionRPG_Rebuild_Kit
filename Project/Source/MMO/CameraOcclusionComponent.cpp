@@ -32,7 +32,7 @@ namespace
 			&& !mesh->IsA<UInstancedStaticMeshComponent>() && mesh->IsVisible()
 			&& !mesh->ComponentHasTag(TEXT("CameraOcclusionIgnore"))
 			&& !mesh->GetOwner()->ActorHasTag(TEXT("CameraOcclusionIgnore"))
-			&& mesh->Bounds.BoxExtent.Z > 25;
+			&& (mesh->Bounds.BoxExtent.Z > 25 || mesh->ComponentHasTag(TEXT("CameraOcclusionThinSurface")));
 	}
 }
 

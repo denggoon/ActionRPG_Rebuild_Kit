@@ -1,6 +1,0 @@
-{
-  "passed": true,
-  "map": "/Game/Levels/RebuildSandbox",
-  "npc_variants": 5,
-  "scope": "시험장 생성·에셋 연결. 실제 기능 통과 여부는 별도 실행 검사로 확인한다."
-}

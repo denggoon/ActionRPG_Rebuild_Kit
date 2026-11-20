@@ -1,4 +1,4 @@
-﻿// 버전 5에서 내보낸 나머지 카메라 값은 폐기 옵션과 분리해 보존한다.
+// 버전 5에서 내보낸 나머지 카메라 값은 폐기 옵션과 분리해 보존한다.
 FCameraSettingsPreset::Save(path, initial, error);
 FFileHelper::LoadFileToString(json, *path);
 FJsonSerializer::Deserialize(TJsonReaderFactory<>::Create(json), root);

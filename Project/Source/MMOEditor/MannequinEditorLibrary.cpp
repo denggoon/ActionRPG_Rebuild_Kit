@@ -1,5 +1,6 @@
 #include "MannequinEditorLibrary.h"
 #include "Animation/AnimationAsset.h"
+#include "Animation/Skeleton.h"
 #include "AssetRegistry/AssetRegistryModule.h"
 #include "BoneWeights.h"
 #include "Dom/JsonObject.h"
@@ -9,6 +10,7 @@
 #include "MeshDescription.h"
 #include "Misc/FileHelper.h"
 #include "Misc/Paths.h"
+#include "PhysicsEngine/PhysicsAsset.h"
 #include "Rendering/SkeletalMeshLODModel.h"
 #include "Rendering/SkeletalMeshModel.h"
 #include "SkeletalMeshAttributes.h"
@@ -22,11 +24,19 @@ bool UMannequinEditorLibrary::BuildMannequin(TSoftObjectPtr<USkeletalMesh> const
 {
 	TObjectPtr<USkeletalMesh> const original = source.LoadSynchronous();
 	TObjectPtr<UMaterialInterface> const surface = material.LoadSynchronous();
-	if (!IsValid(original) || !IsValid(surface))
+	if (!IsValid(original) || !IsValid(surface) || !IsValid(original->GetSkeleton()))
 	{
 		return false;
 	}
-	auto const& skeleton = original->GetRefSkeleton();
+	return BuildFromRig(original->GetRefSkeleton(), *original->GetSkeleton(), original->GetPhysicsAsset(),
+		original->GetImportedBounds(), original->GetMeshOnlySocketList(), path, *surface, color, robe);
+}
+
+bool UMannequinEditorLibrary::BuildFromRig(FReferenceSkeleton const& skeleton, USkeleton& animationSkeleton,
+	TObjectPtr<UPhysicsAsset> const physics, FBoxSphereBounds const& bounds,
+	TArray<TObjectPtr<USkeletalMeshSocket>> const& sockets, FString const& path,
+	UMaterialInterface& surface, FLinearColor const color, bool const robe)
+{
 	auto const& pose = skeleton.GetRawRefBonePose();
 	TArray<FTransform> frames;
 	FMeshDescription description;
@@ -52,7 +62,6 @@ bool UMannequinEditorLibrary::BuildMannequin(TSoftObjectPtr<USkeletalMesh> const
 	auto signs = attributes.GetVertexInstanceBinormalSigns();
 	auto uvs = attributes.GetVertexInstanceUVs();
 	uvs.SetNumChannels(1);
-	auto const bounds = original->GetImportedBounds();
 	auto const extent = bounds.BoxExtent;
 	auto const unit = extent.Z * .1;
 
@@ -129,7 +138,7 @@ bool UMannequinEditorLibrary::BuildMannequin(TSoftObjectPtr<USkeletalMesh> const
 	};
 	if (robe)
 	{
-#include "SeoyoonMannequinParts.inl"
+#include "FemaleMannequinParts.inl"
 	}
 	else
 	{
@@ -139,16 +148,16 @@ bool UMannequinEditorLibrary::BuildMannequin(TSoftObjectPtr<USkeletalMesh> const
 	auto const existing = MakeWeakObjectPtr(FindObject<USkeletalMesh>(package, *FPackageName::GetShortName(path)));
 	TObjectPtr<USkeletalMesh> const mesh = existing.IsValid() ? existing.Get()
 		: NewObject<USkeletalMesh>(package, *FPackageName::GetShortName(path), RF_Public | RF_Standalone);
-	mesh->SetSkeleton(original->GetSkeleton());
+	mesh->SetSkeleton(&animationSkeleton);
 	mesh->SetRefSkeleton(skeleton);
-	mesh->SetPhysicsAsset(original->GetPhysicsAsset());
+	mesh->SetPhysicsAsset(physics);
 	if (!existing.IsValid())
 	{
-		for (auto const& socket : original->GetMeshOnlySocketList())
+		for (auto const& socket : sockets)
 		{
 			mesh->GetMeshOnlySocketList().Add(DuplicateObject(socket.Get(), mesh.Get()));
 		}
-		mesh->GetMaterials().Add(FSkeletalMaterial(surface, true, false, slot, slot));
+		mesh->GetMaterials().Add(FSkeletalMaterial(&surface, true, false, slot, slot));
 		auto& lod = mesh->AddLODInfo();
 		lod.BuildSettings.bRecomputeTangents = true;
 		mesh->GetImportedModel()->LODModels.Add(new FSkeletalMeshLODModel());
@@ -158,7 +167,7 @@ bool UMannequinEditorLibrary::BuildMannequin(TSoftObjectPtr<USkeletalMesh> const
 		lod->BuildSettings.bRecomputeNormals = false;
 		lod->BuildSettings.bRecomputeTangents = false;
 	}
-	mesh->SetImportedBounds(original->GetImportedBounds());
+	mesh->SetImportedBounds(bounds);
 	mesh->SetHasVertexColors(true);
 	mesh->SetVertexColorGuid(FGuid::NewGuid());
 	mesh->CreateMeshDescription(0, MoveTemp(description));

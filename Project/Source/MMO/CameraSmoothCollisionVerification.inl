@@ -1,4 +1,4 @@
-﻿// 자동 거리 적분과 실제 충돌을 나누어 프레임 의존성과 안전 예외를 확인한다.
+// 자동 거리 적분과 실제 충돌을 나누어 프레임 의존성과 안전 예외를 확인한다.
 TArray<TSharedPtr<FJsonValue>> motionSamples;
 TArray<double> frameResults;
 for (int32 const fps : {30,60,120})

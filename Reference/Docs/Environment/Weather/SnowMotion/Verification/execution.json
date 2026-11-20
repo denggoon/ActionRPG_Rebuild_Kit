@@ -1,9 +1,0 @@
-{
-  "passed": true,
-  "date": "2026-10-27T15:45:58",
-  "executable_sha256": "78550DB204E25452768438D19C4E48188E569C0501E2B72C5DF23F25F3787D62",
-  "gpu_checks": 18,
-  "max_error_cm": 0.011131548731373694,
-  "movement_stages": 7,
-  "captures": 7
-}

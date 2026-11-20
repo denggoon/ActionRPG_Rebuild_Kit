@@ -33,7 +33,7 @@ int32 UPlayerAppearanceComponent::GetBodyProfile(FName const family,int32 const 
 	auto const asset=TEXT("DA_Player_")+family.ToString()+TEXT("_")+suffixes[body];
 	return _profiles.IndexOfByPredicate([&asset,family,body](auto const& profile)
 	{
-		return !profile.IsNull() && (profile.GetAssetName()==asset || (family==TEXT("Seoyoon") && body==3 && profile.GetAssetName()==TEXT("DA_Player_Seoyoon")));
+		return !profile.IsNull() && (profile.GetAssetName()==asset || (family==TEXT("Female") && body==3 && profile.GetAssetName()==TEXT("DA_Player_Female")));
 	});
 }
 
@@ -43,7 +43,7 @@ FName UPlayerAppearanceComponent::GetFamily(int32 const index) const
 	{
 		return NAME_None;
 	}
-	return _profiles[index].GetAssetName().StartsWith(TEXT("DA_Player_With")) ? FName(TEXT("With")) : FName(TEXT("Seoyoon"));
+	return _profiles[index].GetAssetName().StartsWith(TEXT("DA_Player_Male")) ? FName(TEXT("Male")) : FName(TEXT("Female"));
 }
 
 FString UPlayerAppearanceComponent::GetProfileLabel(int32 const index) const
@@ -58,7 +58,7 @@ FString UPlayerAppearanceComponent::GetProfileLabel(int32 const index) const
 	{
 		if (GetBodyProfile(family,body)==index)
 		{
-			return (family==TEXT("With") ? TEXT("위드 · ") : TEXT("서윤 · "))+ratios[body];
+			return (family==TEXT("Male") ? TEXT("남성 · ") : TEXT("여성 · "))+ratios[body];
 		}
 	}
 	return TEXT("선택 없음");
@@ -110,9 +110,9 @@ bool UPlayerAppearanceComponent::CycleFamily(FName const family)
 UPlayerAppearanceComponent::UPlayerAppearanceComponent()
 {
 	PrimaryComponentTick.bCanEverTick = false;
-	for (auto const& id : {TEXT("Seoyoon"),TEXT("With_3_5"),TEXT("With_4_0"),TEXT("With_4_3"),TEXT("With_4_5")})
+	for (auto const& id : {TEXT("Female"),TEXT("Male_3_5"),TEXT("Male_4_0"),TEXT("Male_4_3"),TEXT("Male_4_5")})
 	{
-		_profiles.Add(TSoftObjectPtr<UPlayerCharacterProfile>(FSoftObjectPath(FString::Printf(TEXT("/Game/Characters/With/Profiles/DA_Player_%s.DA_Player_%s"),id,id))));
+		_profiles.Add(TSoftObjectPtr<UPlayerCharacterProfile>(FSoftObjectPath(FString::Printf(TEXT("/Game/Characters/Male/Profiles/DA_Player_%s.DA_Player_%s"),id,id))));
 	}
 }
 
@@ -125,6 +125,10 @@ void UPlayerAppearanceComponent::BeginPlay()
 {
 	Super::BeginPlay();
 	_character = Cast<ATestLevelCharacter>(GetOwner());
+	if (_character.IsValid() && UMannequinAppearanceSubsystem::IsMannequinOnly())
+	{
+		RegisterMannequinMaterials(*_character.Get());
+	}
 	int32 saved = 0;
 	GConfig->GetInt(TEXT("PlayerAppearance"),TEXT("Profile"),saved,GGameUserSettingsIni);
 	FString savedId;
@@ -323,6 +327,10 @@ bool UPlayerAppearanceComponent::ApplyPrepared(int32 const index, FString& error
 		presentation->SetCharacterSettings(*profile->_attacks);
 	}
 	auto const mannequinOnly = UMannequinAppearanceSubsystem::IsMannequinOnly();
+	if (mannequinOnly)
+	{
+		RegisterMannequinMaterials(character);
+	}
 	for (int32 slot=0; !mannequinOnly && slot<profile->_materials.Num(); ++slot)
 	{
 		auto const& materials = profile->_materials[slot];
@@ -349,4 +357,28 @@ bool UPlayerAppearanceComponent::ApplyPrepared(int32 const index, FString& error
 	}
 	UE_LOG(LogTemp,Display,TEXT("플레이어 표현 전환: %s"),*profile->_id.ToString());
 	return true;
+}
+
+void UPlayerAppearanceComponent::RegisterMannequinMaterials(ATestLevelCharacter& character)
+{
+	TObjectPtr<USkeletalMeshComponent> const mesh = character.GetMesh();
+	if (!IsValid(mesh) || mesh->GetNumMaterials() == 0)
+	{
+		return;
+	}
+	TObjectPtr<UMaterialInterface> const styled = LoadObject<UMaterialInterface>(nullptr, TEXT("/Game/Characters/Mannequins/M_MannequinCel.M_MannequinCel"), nullptr, LOAD_NoWarn);
+	TObjectPtr<UMaterialInterface> const mobile = LoadObject<UMaterialInterface>(nullptr, TEXT("/Game/Characters/Mannequins/M_MannequinMobile.M_MannequinMobile"), nullptr, LOAD_NoWarn);
+	TObjectPtr<UMaterialInterface> const painted = LoadObject<UMaterialInterface>(nullptr, TEXT("/Game/Characters/Mannequins/M_MannequinPainted.M_MannequinPainted"), nullptr, LOAD_NoWarn);
+	TObjectPtr<UMaterialInterface> const original = mesh->GetMaterial(0);
+	if (IsValid(original) && IsValid(styled) && IsValid(mobile) && IsValid(painted))
+	{
+		FTestLevelCelBinding binding;
+		binding._mesh = mesh;
+		binding._slot = 0;
+		binding._original = original;
+		binding._stylized = styled;
+		binding._mabinogi = mobile;
+		binding._treeOfSavior = painted;
+		character._celBindings.Add(binding);
+	}
 }

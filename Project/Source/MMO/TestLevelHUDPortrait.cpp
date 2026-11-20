@@ -161,7 +161,7 @@ void UTestLevelHUDWidget::InitializePortraitHud()
 	backgroundSlot->SetOffsets(FMargin(0));
 	backgroundSlot->SetZOrder(-5);
 	makeButton(TEXT("Items"),TEXT("···"),TEXT("PortraitItems"),*_portraitLayer);
-	makeButton(TEXT("Chat"),TEXT("[길드] 레이시스: 5분 뒤 집합!   ∧"),TEXT("PortraitChat"),*_portraitLayer);
+	makeButton(TEXT("Chat"),TEXT("[길드] 파티원 1 — 5분 뒤 집합!   ∧"),TEXT("PortraitChat"),*_portraitLayer);
 	makeButton(TEXT("CloseChat"),TEXT("채팅 접기"),TEXT("PortraitChat"),*_portraitLayer);
 	makeButton(TEXT("Camera"),TEXT("카메라 설정"),TEXT("ToggleCameraSettings"),*menu);
 	makeButton(TEXT("Graphics"),TEXT("그래픽 설정"),TEXT("PortraitGraphics"),*menu);

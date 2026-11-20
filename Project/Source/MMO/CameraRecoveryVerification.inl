@@ -1,4 +1,4 @@
-﻿// 실제 충돌체를 사용해 최소 거리와 자동 대처의 종속 관계를 검사한다.
+// 실제 충돌체를 사용해 최소 거리와 자동 대처의 종속 관계를 검사한다.
 component->Restore();
 component->_fadeEnabled = 0;
 component->_fadeTrigger = 0;

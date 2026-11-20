@@ -1,9 +1,0 @@
-{
-  "passed": true,
-  "date": "2026-11-03T12:20:19",
-  "executable_sha256": "0711F80A7B721310E93B6B63474E723FC76A0B710E1E9CC4926FF16237E68877",
-  "checks": 80,
-  "captures": 5,
-  "map_size_cm": 42718,
-  "markers": 15
-}

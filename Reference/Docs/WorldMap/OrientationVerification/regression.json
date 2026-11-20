@@ -1,7 +1,0 @@
-{
-  "passed": true,
-  "executable_sha256": "3A04295CC8D83FC6DCAB266C54797EFEEEB4212BAF13184A34D0D386C46E0DE5",
-  "map_checks": 50,
-  "camera_checks": 40,
-  "input_method": "완성된 화면 히트 테스트 경로를 거쳐 마우스·터치 전달"
-}

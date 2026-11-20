@@ -1,4 +1,4 @@
-﻿#include "CameraSettingsWidget.h"
+#include "CameraSettingsWidget.h"
 #include "CameraSettingsPreset.h"
 #include "TestLevelCharacter.h"
 #include "Blueprint/WidgetTree.h"

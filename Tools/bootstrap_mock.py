@@ -9,6 +9,7 @@ project = Path(unreal.Paths.project_dir()).resolve()
 kit = project.parent
 assert (kit / 'Manifest.json').is_file(), '원본 프로젝트에서는 실행할 수 없습니다.'
 assert not (project / 'Content/Levels/MainSet31_MMO.umap').exists(), '원본 레벨이 있는 프로젝트에서는 중단합니다.'
+light = json.loads((kit / 'Manifest.json').read_text(encoding='utf-8')).get('format') == 'MMO_REBUILD_KIT_LIGHT'
 level = unreal.get_editor_subsystem(unreal.LevelEditorSubsystem)
 editor = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
 if unreal.EditorAssetLibrary.does_asset_exist('/Game/Levels/RebuildSandbox'):
@@ -51,6 +52,22 @@ def material(name, color, sky=False):
     return value
 
 
+def occlusion_material(name, color):
+    path = '/Game/Rebuild/' + name
+    value = unreal.load_asset(path)
+    if not value:
+        # 검증된 가림 마스크를 복제하고 목업 재질의 색상만 교체한다.
+        value = assets.duplicate_asset('/Game/Camera/Occlusion/M_OcclusionTest', path)
+        assert value
+        tint = editing.create_material_expression(value, unreal.MaterialExpressionConstant3Vector)
+        tint.set_editor_property('constant', unreal.LinearColor(*color, 1))
+        assert editing.connect_material_property(tint, '', unreal.MaterialProperty.MP_BASE_COLOR)
+        editing.recompile_material(value)
+        assert assets.save_loaded_asset(value)
+    assert value.get_editor_property('blend_mode') == unreal.BlendMode.BLEND_MASKED
+    return value
+
+
 def mesh(label, position, scale, shape='Cube', mat=None, collision=True):
     actor = editor.spawn_actor_from_class(unreal.StaticMeshActor, unreal.Vector(*position))
     actor.set_actor_label(label)
@@ -65,13 +82,15 @@ def mesh(label, position, scale, shape='Cube', mat=None, collision=True):
 
 
 ground_mat = material('M_MockGround', (.16,.28,.09))
-wall_mat = material('M_MockWall', (.25,.24,.22))
+wall_mat = occlusion_material('M_MockWallOcclusion', (.25,.24,.22))
 water_mat = unreal.load_asset('/Game/UI/Maps/M_MapWater') or material('M_MockWater', (.02,.25,.4))
 mesh('시험 지형', (0,0,-100), (160,160,1), mat=ground_mat)
 mesh('계단', (1200,0,-20), (5,4,.6), mat=wall_mat)
-mesh('가림 시험 벽', (800,-600,150), (.4,12,4), mat=wall_mat)
-leaves = material('M_MockLeaves', (.06,.2,.04))
+wall = mesh('가림 시험 벽', (800,-600,150), (.4,12,4), mat=wall_mat)
+wall.tags = ['RebuildOcclusionWall']
+leaves = occlusion_material('M_MockLeavesOcclusion', (.06,.2,.04))
 tree = mesh('나무 가림 시험', (600,1000,350), (6,6,6), 'Sphere', leaves)
+tree.tags = ['RebuildOcclusionTree']
 # 하늘과 같은 엔진 구체를 나무로 등록하면 하늘까지 가림 대상으로 잡힌다.
 tree_mesh = unreal.load_asset('/Game/Rebuild/SM_TreeMock')
 if not tree_mesh:
@@ -80,9 +99,12 @@ if not tree_mesh:
 tree.static_mesh_component.set_static_mesh(tree_mesh)
 tree.static_mesh_component.component_tags = ['CameraSilhouetteTree']
 assert unreal.TreeSilhouetteEditorLibrary.bake_tree_profile()
-mesh('지붕 차단 시험', (-1600,0,350), (10,10,.3), mat=wall_mat)
-for x in [-2100,-1100]:
-    mesh('지붕 기둥', (x,0,100), (.5,.5,4), mat=wall_mat)
+roof = mesh('지붕 차단 시험', (-1600,0,350), (10,10,.3), mat=wall_mat)
+roof.tags = ['RebuildOcclusionRoof']
+roof.static_mesh_component.component_tags = ['CameraOcclusionThinSurface']
+for index, x in enumerate((-2100, -1100), 1):
+    column = mesh('지붕 기둥', (x,0,100), (.5,.5,4), mat=wall_mat)
+    column.tags = ['RebuildOcclusionColumn' + str(index)]
 water = mesh('수면 시험', (0,1600,30), (18,14,1), 'Plane', water_mat, False)
 water.tags = ['WaterSurface']
 mesh('발목 깊이 시험 바닥', (-500,1300,-5), (7,5,.3), mat=ground_mat)
@@ -96,14 +118,21 @@ for index in range(3):
 
 scene = json.loads((kit / 'Specification/scene-contract.json').read_text(encoding='utf-8'))
 unique = {}
+residents = []
 tod_record = None
 for row in scene:
     if row['class'].endswith('.TimeOfDayController'):
         tod_record = row
     elif row.get('mesh'):
+        if row['class'].endswith('.AmbientNpcActor'):
+            residents.append(row)
         unique.setdefault((row['mesh'], row['properties'].get('_seated', False)), row)
-for index, row in enumerate(unique.values()):
-    actor = editor.spawn_actor_from_class(unreal.AmbientNpcActor, unreal.Vector(-700-index*260,700,0))
+for index, row in enumerate(residents if light else unique.values()):
+    if light:
+        position = unreal.Vector(-700 - (index % 6) * 580, 700 + (index // 6) * 650, 0)
+    else:
+        position = unreal.Vector(-700 - index * 260, 700, 0)
+    actor = editor.spawn_actor_from_class(unreal.AmbientNpcActor, position)
     actor.set_actor_label('재구축 주민 ' + str(index+1))
     component = actor.get_component_by_class(unreal.SkeletalMeshComponent)
     component.set_skeletal_mesh_asset(unreal.load_asset(row['mesh']))
@@ -148,8 +177,27 @@ assert unreal.WeatherEditorLibrary.build_water_surface_data('/Game/Environment/W
 def chunk(kind, payload):
     return struct.pack('!I',len(payload)) + kind + payload + struct.pack('!I',zlib.crc32(kind+payload)&0xffffffff)
 
-pixels = b''.join(b'\x00'+bytes((40,90,45))*256 for _ in range(256))
-png = b'\x89PNG\r\n\x1a\n'+chunk(b'IHDR',struct.pack('!2I5B',256,256,8,2,0,0,0))+chunk(b'IDAT',zlib.compress(pixels))+chunk(b'IEND',b'')
+size = 2048 if light else 256
+ground_color = bytes((40, 90, 45))
+map_rows = [bytearray(ground_color * size) for _ in range(size)]
+if light:
+    # 원형 지도에서 실제 이동 위치와 시험 시설을 함께 볼 수 있게 그린다.
+    def stamp(center, half, color):
+        left = int((center[1] - half[1] + 8000) * size / 16000)
+        right = int((center[1] + half[1] + 8000) * size / 16000)
+        top = int((8000 - center[0] - half[0]) * size / 16000)
+        bottom = int((8000 - center[0] + half[0]) * size / 16000)
+        fill = bytes(color) * (right - left)
+        for row in map_rows[top:bottom]:
+            row[left * 3:right * 3] = fill
+
+    stamp((-650, 300), (2000, 135), (137, 124, 88))
+    stamp((0, 1600), (900, 700), (48, 110, 142))
+    stamp((-1600, 0), (500, 500), (143, 137, 120))
+    stamp((800, -600), (50, 600), (107, 108, 106))
+    stamp((600, 1000), (170, 170), (26, 60, 35))
+pixels = b''.join(b'\x00' + row for row in map_rows)
+png = b'\x89PNG\r\n\x1a\n'+chunk(b'IHDR',struct.pack('!2I5B',size,size,8,2,0,0,0))+chunk(b'IDAT',zlib.compress(pixels))+chunk(b'IEND',b'')
 image = project / 'Saved/RebuildMap.png'
 image.parent.mkdir(parents=True, exist_ok=True)
 image.write_bytes(png)
@@ -170,6 +218,7 @@ map_data.set_editor_property('_minimapMaterial', unreal.load_asset('/Game/UI/Map
 assets.save_loaded_asset(map_data)
 assert level.save_current_level()
 report = {'passed': True, 'map': '/Game/Levels/RebuildSandbox', 'npc_variants': len(unique),
+          'npc_count': len(residents) if light else len(unique),
           'scope': '시험장 생성·에셋 연결. 실제 기능 통과 여부는 별도 실행 검사로 확인한다.'}
 (project / 'Saved/RebuildBootstrap.json').write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding='utf-8')
 print('REBUILD_BOOTSTRAP_COMPLETE')

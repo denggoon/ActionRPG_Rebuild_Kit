@@ -1,4 +1,4 @@
-﻿#include "InputHelpWidget.h"
+#include "InputHelpWidget.h"
 #include "Blueprint/WidgetTree.h"
 #include "Components/CanvasPanel.h"
 #include "Engine/Font.h"
@@ -68,7 +68,7 @@ void UInputHelpWidget::RefreshBindings()
 		{TEXT("Target"), TEXT("주목")}, {TEXT("PreviousTarget"), TEXT("이전")}, {TEXT("NextTarget"), TEXT("다음")},
 		{TEXT("JumpOrQuickStep"), TEXT("점프 / 퀵스텝")}, {TEXT("Guard"), TEXT("가드 유지 · 공격 시 킥")}, {TEXT("Dodge"), TEXT("구르기")},
 		{TEXT("Style"), TEXT("화풍")}, {TEXT("CameraPreset"), TEXT("카메라")}, {TEXT("ResetPosition"), TEXT("위치 복원")},
-		{TEXT("Mannequin"), TEXT("마네킹")}, {TEXT("SeoyoonBody"), TEXT("서윤 체형")}, {TEXT("WithBody"), TEXT("위드 체형")},
+		{TEXT("Mannequin"), TEXT("마네킹")}, {TEXT("FemaleBody"), TEXT("여성 체형")}, {TEXT("MaleBody"), TEXT("남성 체형")},
 		{TEXT("ScreenshotMode"), TEXT("UI 숨김")}, {TEXT("ScreenshotCapture"), TEXT("촬영")}, {TEXT("ScreenshotExit"), TEXT("복귀")},
 		{TEXT("ToggleOrientation"), TEXT("가로·세로")}, {TEXT("WorldMap"), TEXT("월드맵")}
 	};
@@ -89,7 +89,7 @@ void UInputHelpWidget::RefreshBindings()
 			}
 			auto const idle = name.StartsWith(TEXT("Idle"));
 			auto const caption = idle ? TEXT("대기 ") + name.RightChop(4) : captions.FindRef(name);
-			auto const tab = idle || name == TEXT("ResetPosition") || name==TEXT("Mannequin") || name==TEXT("SeoyoonBody") || name==TEXT("WithBody") ? 2 : name.StartsWith(TEXT("Screenshot")) || name == TEXT("ToggleOrientation") || name == TEXT("Style") || name == TEXT("CameraPreset") ? 1 : 0;
+			auto const tab = idle || name == TEXT("ResetPosition") || name==TEXT("Mannequin") || name==TEXT("FemaleBody") || name==TEXT("MaleBody") ? 2 : name.StartsWith(TEXT("Screenshot")) || name == TEXT("ToggleOrientation") || name == TEXT("Style") || name == TEXT("CameraPreset") ? 1 : 0;
 			_bindings.Add({mapping.Key, name, caption, tab});
 		}
 	}
@@ -360,8 +360,8 @@ int32 UInputHelpWidget::NativePaint(FPaintArgs const& args, FGeometry const& geo
 		}
 		groups.Append({{TEXT("ResetPosition")}, {TEXT("Console")}});
 		titles.Append({TEXT("시작 위치로 복원"), TEXT("개발 콘솔 열기")});
-		groups.Append({{TEXT("SeoyoonBody")},{TEXT("WithBody")}});
-		titles.Append({TEXT("서윤 체형 순환 · 현재 4.5등신"),TEXT("위드 체형 순환 · 마지막 다음은 처음")});
+		groups.Append({{TEXT("FemaleBody")},{TEXT("MaleBody")}});
+		titles.Append({TEXT("여성 체형 순환 · 현재 4.5등신"),TEXT("남성 체형 순환 · 마지막 다음은 처음")});
 		groups.Add({TEXT("Mannequin")});
 		titles.Add(TEXT("원본 / 마네킹 외형 전환 · 게임 입력"));
 		groups.Add({TEXT("InputMode")});

@@ -1,5 +1,6 @@
 #include "AmbientNpcVerificationComponent.h"
 #include "AmbientNpcActor.h"
+#include "MannequinAppearanceSubsystem.h"
 #include "TestLevelCharacter.h"
 #include "Animation/AnimInstance.h"
 #include "Animation/AnimMontage.h"
@@ -14,6 +15,7 @@
 #include "Materials/Material.h"
 #include "MaterialShared.h"
 #include "Engine/Texture.h"
+#include "Engine/SkeletalMesh.h"
 #include "Camera/CameraActor.h"
 #include "Camera/CameraComponent.h"
 #include "GameFramework/PlayerController.h"
@@ -87,10 +89,20 @@ void UAmbientNpcVerificationComponent::Update()
 				Record(compiled, TEXT("패키지 재질 셰이더 포함"));
 				TArray<TObjectPtr<UTexture>> textures;
 				material->GetUsedTextures(MutableView(textures));
-				Record(!textures.IsEmpty() && textures.ContainsByPredicate([](TObjectPtr<UTexture> const texture)
+				auto const usesTexture = textures.ContainsByPredicate([](TObjectPtr<UTexture> const texture)
 				{
 					return IsValid(texture) && texture->GetSurfaceWidth() > 4 && texture->GetSurfaceHeight() > 4;
-				}), TEXT("패키지 재질의 텍스처 포함"));
+				});
+				if (UMannequinAppearanceSubsystem::IsMannequinOnly())
+				{
+					TObjectPtr<USkeletalMesh> const mesh = npc->_mesh->GetSkeletalMeshAsset();
+					Record(IsValid(mesh) && mesh->GetHasVertexColors() &&
+						material->GetPathName().StartsWith(TEXT("/Game/Characters/Mannequins/")), TEXT("패키지 마네킹 재질과 꼭짓점 색 포함"));
+				}
+				else
+				{
+					Record(usesTexture, TEXT("패키지 재질의 텍스처 포함"));
+				}
 			}
 		}
 		_captureRole = NAME_None;

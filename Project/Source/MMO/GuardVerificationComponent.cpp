@@ -1,4 +1,4 @@
-﻿#include "GuardVerificationComponent.h"
+#include "GuardVerificationComponent.h"
 #include "TestLevelCharacter.h"
 #include "CharacterGuardComponent.h"
 #include "CharacterGuardSettings.h"

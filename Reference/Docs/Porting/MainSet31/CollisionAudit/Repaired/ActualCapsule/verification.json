@@ -1,8 +1,0 @@
-{
-  "passed": true,
-  "radius_cm": 48,
-  "half_height_cm": 138,
-  "old_clear_new_blocked_village_points": 0,
-  "new_blockers": [],
-  "note": "지면 위 정지 캡슐 비교다. 성문 바닥 단차는 실제 CharacterMovement 경로 검사로 판단한다."
-}

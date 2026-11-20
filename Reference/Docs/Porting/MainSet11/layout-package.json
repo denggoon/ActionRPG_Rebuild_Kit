@@ -1,7 +1,0 @@
-{
-  "map": "/Game/Levels/MainSet11_MMO",
-  "map_sha256": "20B6C51CCAE10B6625AD66A158A59128FABA8DC6B76411F7AFA2754DC3173944",
-  "build": "LayoutRefreshPackage.log",
-  "startup_passed": true,
-  "deployment_files": 104
-}

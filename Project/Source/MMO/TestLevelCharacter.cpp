@@ -543,13 +543,13 @@ void ATestLevelCharacter::Tick(float const deltaSeconds)
 				}
 			}
 		}
-		if (_gameplayInput->Pressed(EGameplayAction::SeoyoonBody))
+		if (_gameplayInput->Pressed(EGameplayAction::FemaleBody))
 		{
-			_appearance->CycleFamily(TEXT("Seoyoon"));
+			_appearance->CycleFamily(TEXT("Female"));
 		}
-		else if (_gameplayInput->Pressed(EGameplayAction::WithBody))
+		else if (_gameplayInput->Pressed(EGameplayAction::MaleBody))
 		{
-			_appearance->CycleFamily(TEXT("With"));
+			_appearance->CycleFamily(TEXT("Male"));
 		}
 	}
 	if (FParse::Param(FCommandLine::Get(), TEXT("CaptureMainSetStyles")) && _styleCaptureStep < 4)

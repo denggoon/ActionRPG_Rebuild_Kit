@@ -1,4 +1,4 @@
-﻿#include "TestLevelHUDWidget.h"
+#include "TestLevelHUDWidget.h"
 #include "InputHelpWidget.h"
 #include "TimerManager.h"
 #include "GameplayInputPolicy.h"
@@ -324,7 +324,7 @@ void UTestLevelHUDWidget::VerifyInputHelp(float const deltaSeconds)
 			{EKeys::F1, TEXT("Help")}, {EKeys::F7, TEXT("ScreenshotCapture")}, {EKeys::F10, TEXT("ScreenshotMode")},
 			{EKeys::F2, TEXT("Style")}, {EKeys::F3, TEXT("CameraPreset")}, {EKeys::R, TEXT("ResetPosition")}, {EKeys::One, TEXT("Idle1")}, {EKeys::Six, TEXT("Idle6")},
 			{EKeys::F8, TEXT("ToggleOrientation")}
-			,{EKeys::F5,TEXT("SeoyoonBody")},{EKeys::F6,TEXT("WithBody")}
+			,{EKeys::F5,TEXT("FemaleBody")},{EKeys::F6,TEXT("MaleBody")}
 		};
 		for (auto const& item : expected)
 		{

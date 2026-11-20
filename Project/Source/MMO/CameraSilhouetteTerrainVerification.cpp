@@ -30,8 +30,12 @@ void UCameraOcclusionVerificationComponent::CaptureRealOcclusion()
 	FString requestedMesh;
 	FParse::Value(FCommandLine::Get(), TEXT("RealOcclusionMesh="), requestedMesh);
 	FName const targetMesh = requestedMesh.IsEmpty() ? FName(TEXT("SM_Castle_Wall")) : FName(*requestedMesh);
+	FString requestedTag;
+	FParse::Value(FCommandLine::Get(), TEXT("RealOcclusionTag="), requestedTag);
+	FName const targetTag(*requestedTag);
+	auto const targetName = targetTag.IsNone() ? targetMesh : targetTag;
 	auto const auditDirectory = FPaths::ProjectSavedDir() / TEXT("RealCameraOcclusion");
-	auto const directory = auditDirectory / FPaths::GetCleanFilename(targetMesh.ToString());
+	auto const directory = auditDirectory / FPaths::GetCleanFilename(targetName.ToString());
 	IFileManager::Get().MakeDirectory(*directory, true);
 	TObjectPtr<ATestLevelCharacter> const character = CastChecked<ATestLevelCharacter>(GetOwner());
 	TObjectPtr<UCameraOcclusionComponent> const visibility = character->FindComponentByClass<UCameraOcclusionComponent>();
@@ -82,36 +86,66 @@ void UCameraOcclusionVerificationComponent::CaptureRealOcclusion()
 		TObjectPtr<UStaticMeshComponent> wall;
 		for (TActorIterator<AActor> actor(GetWorld()); actor && !wall; ++actor)
 		{
+			if (!targetTag.IsNone() && !actor->ActorHasTag(targetTag))
+			{
+				continue;
+			}
 			TArray<TObjectPtr<UStaticMeshComponent>> meshes;
 			actor->GetComponents(meshes);
 			for (auto const mesh : meshes)
 			{
-				if (!mesh->GetStaticMesh() || mesh->GetStaticMesh()->GetFName() != targetMesh
+				if (!mesh->GetStaticMesh() || (targetTag.IsNone() && mesh->GetStaticMesh()->GetFName() != targetMesh)
 					|| !mesh->IsVisible() || mesh->GetCollisionEnabled() == ECollisionEnabled::NoCollision)
 				{
 					continue;
 				}
 				auto const& bounds = mesh->Bounds;
-				for (int32 const sign : {-1, 1})
+				FCollisionQueryParams const query(SCENE_QUERY_STAT(RealOcclusionWall), true, character);
+				auto const setView = [&](FVector const& groundProbe, FVector const& cameraOffset)
 				{
-					auto const extent = bounds.BoxExtent;
-					auto const axis = extent.X < extent.Y ? FVector::ForwardVector * sign : FVector::RightVector * sign;
-					auto position = bounds.Origin + axis * (FVector::DotProduct(axis.GetAbs(), extent) + 220);
 					FHitResult floor;
-					FCollisionQueryParams const query(SCENE_QUERY_STAT(RealOcclusionWall), true, character);
-					if (!GetWorld()->LineTraceSingleByChannel(floor, position + FVector(0, 0, 500), position - FVector(0, 0, 1000), ECC_Visibility, query))
+					if (!GetWorld()->LineTraceSingleByChannel(floor, groundProbe, groundProbe - FVector(0, 0, 1500), ECC_Visibility, query))
 					{
-						continue;
+						return false;
 					}
-					position.Z = floor.ImpactPoint.Z + character->GetCapsuleComponent()->GetScaledCapsuleHalfHeight();
-					auto const camera = position - axis * 1000 + FVector(0, 0, 160);
+					auto const position = floor.ImpactPoint + FVector(0, 0, character->GetCapsuleComponent()->GetScaledCapsuleHalfHeight());
+					auto const camera = position + cameraOffset;
 					FHitResult hit;
-					if (mesh->LineTraceComponent(hit, camera, position + FVector(0, 0, 20), query))
+					if (!mesh->LineTraceComponent(hit, camera, position + FVector(0, 0, 20), query))
 					{
-						wall = mesh;
-						character->SetActorLocation(position);
-						_terrainCamera = camera;
-						_terrainActive = true;
+						return false;
+					}
+					wall = mesh;
+					character->SetActorLocation(position);
+					_terrainCamera = camera;
+					_terrainActive = true;
+					return true;
+				};
+				if (mesh->ComponentHasTag(TEXT("CameraOcclusionThinSurface")))
+				{
+					// 지붕 아래 바닥에 캐릭터를 놓고 위에서 그 지붕을 가로지르는 시선을 검사한다.
+					if (setView(bounds.Origin - FVector(0, 0, bounds.BoxExtent.Z + 8), FVector(-240, 0, 800)))
+					{
+						break;
+					}
+					continue;
+				}
+				auto const extent = bounds.BoxExtent;
+				auto const shortAxis = extent.X < extent.Y ? FVector::ForwardVector : FVector::RightVector;
+				auto const otherAxis = extent.X < extent.Y ? FVector::RightVector : FVector::ForwardVector;
+				for (auto const& axis : {shortAxis, otherAxis})
+				{
+					for (int32 const sign : {-1, 1})
+					{
+						auto const direction = axis * sign;
+						auto const probe = bounds.Origin + direction * (FVector::DotProduct(axis, extent) + 220) + FVector(0, 0, 500);
+						if (setView(probe, -direction * 1000 + FVector(0, 0, 160)))
+						{
+							break;
+						}
+					}
+					if (wall)
+					{
 						break;
 					}
 				}
@@ -123,7 +157,7 @@ void UCameraOcclusionVerificationComponent::CaptureRealOcclusion()
 		}
 		if (!wall)
 		{
-			UE_LOG(LogTemp, Error, TEXT("실제 구조물 검사: %s를 통과하는 시선을 찾지 못했습니다."), *targetMesh.ToString());
+			UE_LOG(LogTemp, Error, TEXT("실제 구조물 검사: %s를 통과하는 시선을 찾지 못했습니다."), *targetName.ToString());
 			FPlatformMisc::RequestExitWithStatus(false, 1);
 			return;
 		}
@@ -147,8 +181,10 @@ void UCameraOcclusionVerificationComponent::CaptureRealOcclusion()
 	auto const mode = _captureStep / 2;
 	if (mode > 4)
 	{
+		auto const saved = FFileHelper::SaveStringToFile(TEXT("{\"passed\":true,\"checks\":5}\n"), *(directory / TEXT("results.json")),
+			FFileHelper::EEncodingOptions::ForceUTF8WithoutBOM);
 		GetWorld()->GetTimerManager().ClearTimer(_timer);
-		FPlatformMisc::RequestExitWithStatus(false, 0);
+		FPlatformMisc::RequestExitWithStatus(false, saved ? 0 : 1);
 		return;
 	}
 	if (_captureStep % 2 == 0)

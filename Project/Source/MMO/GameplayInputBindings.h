@@ -16,7 +16,7 @@ enum class EGameplayAction : uint8
 {
 	MoveForward, MoveBackward, MoveLeft, MoveRight, LookX, LookY, ZoomIn, ZoomOut,
 	Orbit, Attack, Target, PreviousTarget, NextTarget, JumpOrQuickStep, Dodge,
-	Idle1, Idle2, Idle3, Idle4, Idle5, Idle6, Style, ResetPosition, ScreenshotMode, ScreenshotCapture, ScreenshotExit, ToggleOrientation, WorldMap, Guard, CameraPreset, SeoyoonBody, WithBody, Mannequin, Count
+	Idle1, Idle2, Idle3, Idle4, Idle5, Idle6, Style, ResetPosition, ScreenshotMode, ScreenshotCapture, ScreenshotExit, ToggleOrientation, WorldMap, Guard, CameraPreset, FemaleBody, MaleBody, Mannequin, Count
 };
 
 // 물리 키 조회 없이 액션의 시작·유지·해제를 한 프레임의 입력 의도로 모은다.

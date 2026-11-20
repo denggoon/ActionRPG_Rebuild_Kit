@@ -47,7 +47,7 @@ void UGraphicsSettingsComponent::InitializeForCharacter(ATestLevelCharacter& cha
 		if (style != 0)
 		{
 			auto const prefix = style == 1 ? TEXT("MI_Cel_") : style == 2 ? TEXT("MI_Mabinogi_Cel_") : TEXT("MI_TreeOfSavior_Cel_");
-			TObjectPtr<UMaterialInterface> const material = LoadObject<UMaterialInterface>(nullptr, *(FString(TEXT("/Game/Ported/TestLevel/StylizedLook/")) + prefix + TEXT("M_SeoyoonSurface")));
+			TObjectPtr<UMaterialInterface> const material = LoadObject<UMaterialInterface>(nullptr, *(FString(TEXT("/Game/Ported/TestLevel/StylizedLook/")) + prefix + TEXT("M_FemaleSurface")));
 			for (auto const& pair : TArray<TPair<FName, FName>>{{TEXT("CharacterBrightness"), TEXT("Brightness")}, {TEXT("CharacterSaturation"), TEXT("Saturation")}, {TEXT("Threshold"), TEXT("Threshold")}, {TEXT("Softness"), TEXT("Softness")}, {TEXT("RimStrength"), TEXT("RimStrength")}, {TEXT("RimPower"), TEXT("RimPower")}})
 			{
 				if (IsValid(material))

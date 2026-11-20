@@ -1,4 +1,4 @@
-﻿// 같은 계산 안의 중복 조회를 줄이되 다음 계산의 장애물 변경은 즉시 반영한다.
+// 같은 계산 안의 중복 조회를 줄이되 다음 계산의 장애물 변경은 즉시 반영한다.
 component->Restore();
 component->_fadeEnabled = 0;
 component->_highViewEnabled = 0;

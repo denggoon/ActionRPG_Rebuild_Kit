@@ -30,6 +30,7 @@ public:
 	virtual void BeginPlay() override;
 	virtual void EndPlay(EEndPlayReason::Type const reason) override;
 private:
+	static void RegisterMannequinMaterials(ATestLevelCharacter& character);
 	void FinishPreparing(int32 const index, uint32 const serial);
 	void RestoreSavedProfile();
 	void Notify(FString const& message) const;

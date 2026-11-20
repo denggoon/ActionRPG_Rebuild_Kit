@@ -92,9 +92,9 @@ void UPlayerAppearanceVerificationComponent::Update()
 	if (IsValid(_camera))
 	{
 		auto const aim=character.GetActorLocation();
-		auto const offset=FParse::Param(FCommandLine::Get(),TEXT("WithArmFrontView"))
+		auto const offset=FParse::Param(FCommandLine::Get(),TEXT("MaleArmFrontView"))
 			? character.GetActorForwardVector()*850+character.GetActorRightVector()*-450+FVector(0,0,90)
-			: FParse::Param(FCommandLine::Get(),TEXT("WithIdleSideView")) ? character.GetActorRightVector()*-950+FVector(0,0,90) : FVector(650,-700,90);
+			: FParse::Param(FCommandLine::Get(),TEXT("MaleIdleSideView")) ? character.GetActorRightVector()*-950+FVector(0,0,90) : FVector(650,-700,90);
 		auto const position=aim+offset;
 		_camera->SetActorLocation(position);
 		_camera->SetActorRotation((aim-position).Rotation());
@@ -369,11 +369,11 @@ void UPlayerAppearanceVerificationComponent::Update()
 	else if (_phase==16 && _elapsed>.6F && !_appearance->IsLoading())
 	{
 		auto const panel=character._hudWidget->_characterSelection;
-		Check(TEXT("서윤 탭과 4.5등신 선택"),panel->GetFamilyIndex()==0 && panel->GetCandidateIndex()==0);
-		Check(TEXT("미제공 서윤 체형 선택 차단"),!panel->IsBodyAvailable(0) && !panel->IsBodyAvailable(1) && !panel->IsBodyAvailable(2) && panel->IsBodyAvailable(3));
+		Check(TEXT("여성 탭과 4.5등신 선택"),panel->GetFamilyIndex()==0 && panel->GetCandidateIndex()==0);
+		Check(TEXT("미제공 여성 체형 선택 차단"),!panel->IsBodyAvailable(0) && !panel->IsBodyAvailable(1) && !panel->IsBodyAvailable(2) && panel->IsBodyAvailable(3));
 		panel->SelectBody(0);
 		Check(TEXT("준비 중 체형 선택 시 후보 유지"),panel->GetCandidateIndex()==0);
-		Capture(TEXT("SelectionPanelSeoyoon"));
+		Capture(TEXT("SelectionPanelFemale"));
 		NextPhase(17);
 	}
 	else if (_phase==17 && _elapsed>.5F)
@@ -385,7 +385,7 @@ void UPlayerAppearanceVerificationComponent::Update()
 	}
 	else if (_phase==13 && _elapsed>.5F && !_appearance->IsLoading())
 	{
-		Check(TEXT("서윤 복귀"),_appearance->ApplyPrepared(0,error,false));
+		Check(TEXT("여성 복귀"),_appearance->ApplyPrepared(0,error,false));
 		FSlateApplication::Get().SetAllUserFocusToGameViewport();
 		NextPhase(20);
 	}
@@ -396,7 +396,7 @@ void UPlayerAppearanceVerificationComponent::Update()
 	}
 	else if (_phase==21 && _elapsed>.5F && !_appearance->IsLoading())
 	{
-		Check(FString::Printf(TEXT("F6 실제 키로 위드 순환 %d"),_cycleStep+1),_appearance->GetSelectedIndex()==_cycleStep%4+1);
+		Check(FString::Printf(TEXT("F6 실제 키로 남성 순환 %d"),_cycleStep+1),_appearance->GetSelectedIndex()==_cycleStep%4+1);
 		Check(TEXT("키 전환은 선택 UI를 열지 않음"),!character._hudWidget->IsCharacterSelectionOpen());
 		if (_cycleStep++==0)
 		{
@@ -425,14 +425,14 @@ void UPlayerAppearanceVerificationComponent::Update()
 	}
 	else if (_phase==22 && _elapsed>.5F && !_appearance->IsLoading())
 	{
-		Check(TEXT("F5 실제 키로 서윤 전환"),_appearance->GetSelectedIndex()==0);
+		Check(TEXT("F5 실제 키로 여성 전환"),_appearance->GetSelectedIndex()==0);
 		Shortcut(EKeys::F5,false);
 		Shortcut(EKeys::F5,true);
 		NextPhase(24);
 	}
 	else if (_phase==24 && _elapsed>.3F)
 	{
-		Check(TEXT("서윤 단일 체형은 현재 선택 유지"),_appearance->GetSelectedIndex()==0 && !_appearance->IsLoading());
+		Check(TEXT("여성 단일 체형은 현재 선택 유지"),_appearance->GetSelectedIndex()==0 && !_appearance->IsLoading());
 		Shortcut(EKeys::F5,false);
 		character._hudWidget->ToggleCharacterSelection();
 		Shortcut(EKeys::F6,true);
@@ -464,10 +464,10 @@ void UPlayerAppearanceVerificationComponent::Update()
 		FSlateApplication::Get().SetAllUserFocusToGameViewport();
 		TObjectPtr<UInputHelpWidget> const help=CreateWidget<UInputHelpWidget>(CastChecked<APlayerController>(character.GetController()),UInputHelpWidget::StaticClass());
 		help->RefreshBindings();
-		Check(TEXT("F1 도움말에 F5·F6 현재 매핑 반영"),help->HasBinding(EKeys::F5,TEXT("SeoyoonBody")) && help->HasBinding(EKeys::F6,TEXT("WithBody")));
+		Check(TEXT("F1 도움말에 F5·F6 현재 매핑 반영"),help->HasBinding(EKeys::F5,TEXT("FemaleBody")) && help->HasBinding(EKeys::F6,TEXT("MaleBody")));
 		FString savedId;
 		GConfig->GetString(TEXT("PlayerAppearance"),TEXT("ProfileId"),savedId,GGameUserSettingsIni);
-		Check(TEXT("단축키 선택값 저장"),savedId==TEXT("Seoyoon"));
+		Check(TEXT("단축키 선택값 저장"),savedId==TEXT("Female"));
 		NextPhase(28);
 	}
 	else if (_phase==28 && _elapsed>.3F)

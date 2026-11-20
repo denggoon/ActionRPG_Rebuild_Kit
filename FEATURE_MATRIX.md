@@ -6,7 +6,7 @@
 |---|---|---|---|
 | 0 | F12 입력 모드 | GameplayInputProcessor, GameplayInputBindings, InputModeVerificationComponent | 시작은 게임 입력, 게임·엔진 F키 분리, 표시 복원, 키 유지·모달 차단, Development 디버그 표시 지원 |
 | 1 | 이동·점프·회피·주목 | TestLevelCharacter, GameplayInputBindings, CharacterDodgeComponent, CharacterTargetingComponent | 카메라 기준 이동·구르기·주목·대상 전환·점프와 포커스 복귀 |
-| 1-1 | 플레이어·체형 선택 | PlayerAppearanceComponent, PlayerCharacterProfile, PlayerCharacterSelectionWidget | 서윤/위드 네 체형·비동기 미리보기·적용/취소·저장 복원·상태 유지·남성 이동·전투 모션 |
+| 1-1 | 플레이어·체형 선택 | PlayerAppearanceComponent, PlayerCharacterProfile, PlayerCharacterSelectionWidget | 여성/남성 네 체형·비동기 미리보기·적용/취소·저장 복원·상태 유지·남성 이동·전투 모션 |
 | 1-2 | 마네킹 외형 | MannequinAppearanceSubsystem, MannequinEditorLibrary, mannequin-meshes.json | 게임 F4 왕복, 언리얼 F4 조명 유지, 자세 유지, 키트의 열 가지 기본 목업, 무기·착석·보조 모션 확인 |
 | 2 | 전투·가드·킥·무기·판정 | CharacterCombatComponent, CharacterGuardComponent, CombatHitDetectionComponent, WeaponPresentationComponent | 정면 방어, 방향 고정과 카메라 기준 이동, 공격 유지/추가 입력 2타, 타격·피해·회수·무기 부착 |
 | 3 | 훈련·의뢰 | TrainingDummyActor, QuestProgressComponent | 콤보·후방 공격·주목 퀵스텝 판정과 의뢰 진행 |
@@ -39,9 +39,9 @@
 도약 준비의 빠른 펴기와 공중 다리 접기를 함께 보존한다. 공중에서 다리를 거의 편 대기처럼 보이는 상태는 합격으로 간주하지 않는다. 원본 모션의 비대칭 다리 접기와 발 방향을 복원한다.
 
 
-## 위드 상승·착지 팔 연결 — 2026-11-06
+## 남성 상승·착지 팔 연결 — 2026-11-06
 
-위드 네 체형에서 상승하며 벌림→공중 유지→착지하며 회수→대기 복귀를 확인한다. 착지 순간에 새로 팔을 벌리지 않으며 공중 다리 접기와 빠른 도약을 유지한다. 실제 메시 각도·화면은 Docs/Characters/With/JumpArms에 보관한다.
+남성 네 체형에서 상승하며 벌림→공중 유지→착지하며 회수→대기 복귀를 확인한다. 착지 순간에 새로 팔을 벌리지 않으며 공중 다리 접기와 빠른 도약을 유지한다. 실제 메시 각도·화면은 Docs/Characters/Male/JumpArms에 보관한다.
 
 
 ## 캐릭터 가림 표시 선택 · 2026-11-16
@@ -49,3 +49,5 @@
 켜고 끄기와 네 표시 방식, 방식별 설정, 원근·직교 시점, 이전 JSON 변환과 A/B 비교를 검사한다. 지원 나무에서는 가린 인스턴스만 반응하고 방식 전환 시 이전 데이터가 복구되는지도 확인한다.
 
 앱 시작 기본값은 실루엣이다. 실제 MainSet31 성벽에서 `-CaptureRealOcclusion`으로 꺼짐과 네 방식의 결과를 비교한다.
+
+경량판은 `Tools/verify.ps1 -Cases SandboxWall,SandboxTree,SandboxRoof,SandboxColumn1,SandboxColumn2`로 시험장에 저장된 구조물을 직접 검사한다. 재질의 마스크 렌더링 연결, 모드 전환에 따른 가림 상태, 실제 화면 다섯 장을 구조물마다 확인한다.

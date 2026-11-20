@@ -1,4 +1,4 @@
-﻿#include "TestLevelHUDWidget.h"
+#include "TestLevelHUDWidget.h"
 #include "RegionMapWidget.h"
 #include "Misc/ConfigCacheIni.h"
 #include "LocalMapSubsystem.h"

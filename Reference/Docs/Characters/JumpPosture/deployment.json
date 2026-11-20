@@ -1,8 +1,0 @@
-{
-  "passed": true,
-  "verified_at": "2026-11-06T15:15:30.3343680+09:00",
-  "executable_sha256": "87e65e5f8be54811e50295fd2842d323557e2db755c533b6df26a4410eaa57a3",
-  "container_count": 5,
-  "camera_settings_preserved": true,
-  "airborne_leg_fold_restored": true
-}

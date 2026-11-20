@@ -1,7 +1,0 @@
-{
-  "original_source_files": 221,
-  "only_kit_adaptation": [
-    "Source/MMO/GuardVerificationComponent.cpp"
-  ],
-  "game_logic_unchanged": true
-}

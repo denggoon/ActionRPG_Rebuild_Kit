@@ -14,7 +14,7 @@ namespace
 		TEXT("Attack"), TEXT("Target"), TEXT("PreviousTarget"), TEXT("NextTarget"),
 		TEXT("JumpOrQuickStep"), TEXT("Dodge"), TEXT("Idle1"), TEXT("Idle2"), TEXT("Idle3"),
 		TEXT("Idle4"), TEXT("Idle5"), TEXT("Idle6"), TEXT("Style"), TEXT("ResetPosition"),
-		TEXT("ScreenshotMode"), TEXT("ScreenshotCapture"), TEXT("ScreenshotExit"), TEXT("ToggleOrientation"), TEXT("WorldMap"), TEXT("Guard"), TEXT("CameraPreset"), TEXT("SeoyoonBody"), TEXT("WithBody"), TEXT("Mannequin")
+		TEXT("ScreenshotMode"), TEXT("ScreenshotCapture"), TEXT("ScreenshotExit"), TEXT("ToggleOrientation"), TEXT("WorldMap"), TEXT("Guard"), TEXT("CameraPreset"), TEXT("FemaleBody"), TEXT("MaleBody"), TEXT("Mannequin")
 	};
 }
 
@@ -120,8 +120,8 @@ void FGameplayInputBindings::Receive(EGameplayAction const action, FInputActionV
 	{
 		return;
 	}
-	if (_engineMode && (action==EGameplayAction::Style || action==EGameplayAction::CameraPreset || action==EGameplayAction::SeoyoonBody
-		|| action==EGameplayAction::WithBody || action==EGameplayAction::Mannequin || action==EGameplayAction::ScreenshotMode || action==EGameplayAction::ScreenshotCapture || action==EGameplayAction::ToggleOrientation))
+	if (_engineMode && (action==EGameplayAction::Style || action==EGameplayAction::CameraPreset || action==EGameplayAction::FemaleBody
+		|| action==EGameplayAction::MaleBody || action==EGameplayAction::Mannequin || action==EGameplayAction::ScreenshotMode || action==EGameplayAction::ScreenshotCapture || action==EGameplayAction::ToggleOrientation))
 	{
 		_states[static_cast<int32>(action)]={};
 		return;
@@ -182,7 +182,7 @@ bool FGameplayInputBindings::HasActivity() const
 		// 대기 동작 선택 자체는 대기를 취소할 활동으로 취급하지 않는다.
 		if ((index >= static_cast<int32>(EGameplayAction::Idle1) && index <= static_cast<int32>(EGameplayAction::Idle6))
 			|| (index >= static_cast<int32>(EGameplayAction::ScreenshotMode) && index != static_cast<int32>(EGameplayAction::Guard)
-				&& index != static_cast<int32>(EGameplayAction::SeoyoonBody) && index != static_cast<int32>(EGameplayAction::WithBody)))
+				&& index != static_cast<int32>(EGameplayAction::FemaleBody) && index != static_cast<int32>(EGameplayAction::MaleBody)))
 		{
 			continue;
 		}

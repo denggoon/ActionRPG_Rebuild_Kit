@@ -39,7 +39,7 @@ void UGraphicsSettingsComponent::ExpandDefaultValues(int32 const style, TMap<FNa
 		}
 	}
 	auto const prefix = style <= 1 ? TEXT("MI_Cel_") : style == 2 ? TEXT("MI_Mabinogi_Cel_") : TEXT("MI_TreeOfSavior_Cel_");
-	TObjectPtr<UMaterialInterface> const pc = LoadObject<UMaterialInterface>(nullptr, *(FString(TEXT("/Game/Ported/TestLevel/StylizedLook/")) + prefix + TEXT("M_SeoyoonSurface")));
+	TObjectPtr<UMaterialInterface> const pc = LoadObject<UMaterialInterface>(nullptr, *(FString(TEXT("/Game/Ported/TestLevel/StylizedLook/")) + prefix + TEXT("M_FemaleSurface")));
 	if (IsValid(pc))
 	{
 		for (auto const& pair : GraphicsParameters::CharacterColors())

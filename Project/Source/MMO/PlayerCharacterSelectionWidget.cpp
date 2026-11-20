@@ -38,7 +38,7 @@ TSharedRef<SWidget> UPlayerCharacterSelectionWidget::RebuildWidget()
 	TArray<FString> const ratios{TEXT("3.5등신"),TEXT("4등신"),TEXT("4.3등신"),TEXT("4.5등신")};
 	for (int32 body=0;body<4;++body)
 	{
-		_thumbnails[body]=LoadObject<UTexture2D>(nullptr,*FString::Printf(TEXT("/Game/Characters/With/Preview/T_With_%s.T_With_%s"),*suffixes[body],*suffixes[body]));
+		_thumbnails[body]=LoadObject<UTexture2D>(nullptr,*FString::Printf(TEXT("/Game/Characters/Male/Preview/T_Male_%s.T_Male_%s"),*suffixes[body],*suffixes[body]));
 		_cardBrushes[body].SetResourceObject(_thumbnails[body]);
 		_cardBrushes[body].ImageSize=FVector2D(130,182);
 	}
@@ -84,8 +84,8 @@ TSharedRef<SWidget> UPlayerCharacterSelectionWidget::RebuildWidget()
 	auto const left=SNew(SVerticalBox)
 		+SVerticalBox::Slot().AutoHeight().Padding(0,0,0,8)[text(TEXT("캐릭터"),16)]
 		+SVerticalBox::Slot().AutoHeight().Padding(0,0,0,18)[SNew(SHorizontalBox)
-		 +SHorizontalBox::Slot().FillWidth(1).Padding(0,0,4,0)[tab(0,TEXT("서윤"))]
-		 +SHorizontalBox::Slot().FillWidth(1).Padding(4,0,0,0)[tab(1,TEXT("위드"))]]
+		 +SHorizontalBox::Slot().FillWidth(1).Padding(0,0,4,0)[tab(0,TEXT("여성"))]
+		 +SHorizontalBox::Slot().FillWidth(1).Padding(4,0,0,0)[tab(1,TEXT("남성"))]]
 		+SVerticalBox::Slot().AutoHeight().Padding(0,0,0,8)[text(TEXT("체형"),16)]
 		+SVerticalBox::Slot().FillHeight(1).Padding(0,0,0,8)[SNew(SHorizontalBox)
 		 +SHorizontalBox::Slot().FillWidth(1).Padding(0,0,4,0)[card(0)]
@@ -135,19 +135,19 @@ FText UPlayerCharacterSelectionWidget::CandidateName() const
 FText UPlayerCharacterSelectionWidget::CurrentName() const
 {
 	auto const index = IsValid(_appearance) ? _appearance->GetSelectedIndex() : 0;
-	return FText::FromString(TEXT("현재 적용: ")+(IsValid(_appearance) ? _appearance->GetProfileLabel(index) : FString(TEXT("서윤 · 4.5등신"))));
+	return FText::FromString(TEXT("현재 적용: ")+(IsValid(_appearance) ? _appearance->GetProfileLabel(index) : FString(TEXT("여성 · 4.5등신"))));
 }
 
 bool UPlayerCharacterSelectionWidget::IsBodyAvailable(int32 const body) const
 {
-	return IsValid(_appearance) && _appearance->GetBodyProfile(_family==0 ? FName(TEXT("Seoyoon")) : FName(TEXT("With")),body)!=INDEX_NONE;
+	return IsValid(_appearance) && _appearance->GetBodyProfile(_family==0 ? FName(TEXT("Female")) : FName(TEXT("Male")),body)!=INDEX_NONE;
 }
 
 void UPlayerCharacterSelectionWidget::SelectBody(int32 const body)
 {
 	if (IsBodyAvailable(body))
 	{
-		Select(_appearance->GetBodyProfile(_family==0 ? FName(TEXT("Seoyoon")) : FName(TEXT("With")),body));
+		Select(_appearance->GetBodyProfile(_family==0 ? FName(TEXT("Female")) : FName(TEXT("Male")),body));
 	}
 }
 
@@ -199,7 +199,7 @@ void UPlayerCharacterSelectionWidget::Select(int32 const index)
 	{
 		return;
 	}
-	_family=_appearance->GetFamily(index)==TEXT("With") ? 1 : 0;
+	_family=_appearance->GetFamily(index)==TEXT("Male") ? 1 : 0;
 	for (int32 body=0;body<4;++body)
 	{
 		if (_appearance->GetBodyProfile(_appearance->GetFamily(index),body)==index)
@@ -290,7 +290,7 @@ void UPlayerCharacterSelectionWidget::RefreshPreview()
 		_capture->ShowFlags.SetPostProcessing(false);
 		_capture->SetWorldLocation(FVector(350,0,100090));
 		_capture->SetWorldRotation(FRotator(0,180,0));
-		auto const material=LoadObject<UMaterialInterface>(nullptr,TEXT("/Game/Characters/With/Preview/M_PlayerPreview.M_PlayerPreview"));
+		auto const material=LoadObject<UMaterialInterface>(nullptr,TEXT("/Game/Characters/Male/Preview/M_PlayerPreview.M_PlayerPreview"));
 		_previewMaterial=UMaterialInstanceDynamic::Create(material,this);
 		if (IsValid(_previewMaterial))
 		{

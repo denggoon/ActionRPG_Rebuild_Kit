@@ -134,7 +134,7 @@ void UInputModeVerificationComponent::Update()
 		{
 			return;
 		}
-		Check(TEXT("검수용 위드 적용"),appearance->ApplyPrepared(1,error,false));
+		Check(TEXT("검수용 남성 적용"),appearance->ApplyPrepared(1,error,false));
 		Key(EKeys::F5,true);
 		break;
 	}
@@ -144,7 +144,7 @@ void UInputModeVerificationComponent::Update()
 		{
 			return;
 		}
-		Check(TEXT("게임 F5는 서윤으로 전환"),appearance->GetSelectedIndex()==0);
+		Check(TEXT("게임 F5는 여성으로 전환"),appearance->GetSelectedIndex()==0);
 		Check(TEXT("게임 F5는 화면 표시 모드를 바꾸지 않음"),view()==_viewMode);
 		Key(EKeys::F5,false);
 		Capture(TEXT("GameMode"));
@@ -171,7 +171,7 @@ void UInputModeVerificationComponent::Update()
 		{
 			return;
 		}
-		Check(TEXT("게임 F6는 위드 체형 전환"),appearance->GetSelectedIndex()==1);
+		Check(TEXT("게임 F6는 남성 체형 전환"),appearance->GetSelectedIndex()==1);
 		Key(EKeys::F6,false);
 		_style=character._graphicsSettings->GetSelectedPreset();
 		_camera=camera();
@@ -201,7 +201,7 @@ void UInputModeVerificationComponent::Update()
 	{
 		FIntPoint size;
 		controller->GetViewportSize(size.X,size.Y);
-		Check(TEXT("언리얼 F6는 위드 체형을 순환하지 않음"),appearance->GetSelectedIndex()==1);
+		Check(TEXT("언리얼 F6는 남성 체형을 순환하지 않음"),appearance->GetSelectedIndex()==1);
 		Check(TEXT("언리얼 F7 F8 F10 게임 기능 차단"),!character._screenshotMode->IsScreenshotActive() && size==_viewportSize);
 		Tap(EKeys::F2);
 		break;

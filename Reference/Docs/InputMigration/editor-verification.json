@@ -1,8 +1,0 @@
-{
-  "passed": true,
-  "checks": 36,
-  "mode": "UnrealEditor -game",
-  "editor_build_log": "EnhancedInputEditorBuild.log",
-  "runtime_log": "EnhancedInputEditorVerification.log",
-  "module_sha256": "151368CBD59FE61566E87F02EA4B2428E4D8A1BEB13617D1694763F30018BD53"
-}

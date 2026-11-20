@@ -1,4 +1,4 @@
-﻿#include "TestLevelHUDWidget.h"
+#include "TestLevelHUDWidget.h"
 #include "RegionMapWidget.h"
 #include "InputHelpWidget.h"
 #include "TestLevelCharacter.h"
@@ -298,7 +298,7 @@ void UTestLevelHUDWidget::BindDesignerLayout()
     for (auto const& value : _source)
     {
         auto const data = value->AsObject();
-        auto const path = data->GetStringField(TEXT("path")).Replace(TEXT("GoldenOathHUD/SafeArea/"), TEXT(""));
+        auto const path = data->GetStringField(TEXT("path")).Replace(TEXT("AdventureSandboxHUD/SafeArea/"), TEXT(""));
         TObjectPtr<UCanvasPanel> const node = Cast<UCanvasPanel>(WidgetTree->FindWidget(HudName(TEXT("Panel"), path)));
         if (IsValid(node))
         {
@@ -335,7 +335,7 @@ void UTestLevelHUDWidget::BindActions()
     for (auto const& value : _source)
     {
         auto const data = value->AsObject();
-        auto const path = data->GetStringField(TEXT("path")).Replace(TEXT("GoldenOathHUD/SafeArea/"), TEXT(""));
+        auto const path = data->GetStringField(TEXT("path")).Replace(TEXT("AdventureSandboxHUD/SafeArea/"), TEXT(""));
         TObjectPtr<UButton> const button = Cast<UButton>(WidgetTree->FindWidget(HudName(TEXT("Button"), path)));
         if (!IsValid(button))
         {
@@ -399,7 +399,7 @@ void UTestLevelHUDWidget::BuildDefaultLayout()
 	for (auto const& value : _source)
 	{
 		auto const data = value->AsObject();
-		auto const path = data->GetStringField(TEXT("path")).Replace(TEXT("GoldenOathHUD/SafeArea/"),TEXT(""));
+		auto const path = data->GetStringField(TEXT("path")).Replace(TEXT("AdventureSandboxHUD/SafeArea/"),TEXT(""));
 		TObjectPtr<UCanvasPanel> const node = WidgetTree->ConstructWidget<UCanvasPanel>(UCanvasPanel::StaticClass(), HudName(TEXT("Panel"), path));
 		auto const parent = static_cast<int32>(data->GetNumberField(TEXT("parent")));
 		(parent < 0 ? _root : _nodes[parent])->AddChild(node);
@@ -819,7 +819,7 @@ void UTestLevelHUDWidget::UpdateLayout(FVector2D const viewport)
 		auto const data = value->AsObject();
 		if (data->HasField(TEXT("slider")))
 		{
-			auto const path = data->GetStringField(TEXT("path")).Replace(TEXT("GoldenOathHUD/SafeArea/"),TEXT("")) + TEXT("/FillArea/Fill");
+			auto const path = data->GetStringField(TEXT("path")).Replace(TEXT("AdventureSandboxHUD/SafeArea/"),TEXT("")) + TEXT("/FillArea/Fill");
 			if (_paths.Contains(path))
 			{
 				TObjectPtr<UCanvasPanelSlot> const slot = Cast<UCanvasPanelSlot>(_paths[path]->Slot);
@@ -1174,7 +1174,7 @@ bool UTestLevelHUDWidget::BlocksWorldAttack() const
 	for (auto const& entry : _paths)
 	{
 		// HUD 최상위 패널 위의 클릭이 뒤쪽 월드 공격으로 중복 전달되지 않게 한다.
-		if (!entry.Key.Contains(TEXT("/")) && entry.Key != TEXT("GoldenOathHUD") && entry.Key != TEXT("PopupLayer") && IsValid(entry.Value) &&
+		if (!entry.Key.Contains(TEXT("/")) && entry.Key != TEXT("AdventureSandboxHUD") && entry.Key != TEXT("PopupLayer") && IsValid(entry.Value) &&
 			entry.Value->GetVisibility() != ESlateVisibility::Collapsed && entry.Value->GetVisibility() != ESlateVisibility::Hidden &&
 			entry.Value->GetCachedGeometry().IsUnderLocation(cursor))
 		{
@@ -1507,7 +1507,7 @@ void UTestLevelHUDWidget::ExecuteAction(FString const& method, FString const& ar
 	else if (method==TEXT("SelectChatTab"))
 	{
 		TArray<FString> const channels={TEXT("전체"),TEXT("길드"),TEXT("파티"),TEXT("귓속말")};
-		SetLabel(TEXT("ChatPanel/ChatPreview"),FString::Printf(TEXT("[%s] 황금서약에 오신 것을 환영합니다.\n[시스템] 채팅은 화면 미리보기입니다.\n모험을 시작해 보세요."),*channels[FMath::Clamp(index,0,3)]));
+		SetLabel(TEXT("ChatPanel/ChatPreview"),FString::Printf(TEXT("[%s] 모험 시험장에 오신 것을 환영합니다.\n[시스템] 채팅은 화면 미리보기입니다.\n모험을 시작해 보세요."),*channels[FMath::Clamp(index,0,3)]));
 	}
 	else if (method==TEXT("Jump"))
 	{

@@ -1,9 +1,0 @@
-{
-  "passed": true,
-  "date": "2026-11-02T14:09:30",
-  "executable_sha256": "062BC76EA5AB3CB0B5CFF398714F3B51775E56F3650274C8116929567657B38F",
-  "checks": 13,
-  "captures": 5,
-  "roof_depth_checked": true,
-  "motion_checks": 18
-}

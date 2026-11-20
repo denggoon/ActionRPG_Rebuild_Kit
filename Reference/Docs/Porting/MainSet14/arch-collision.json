@@ -1,9 +1,0 @@
-{
-  "arch_path_blocked": false,
-  "side_wall_blocked": true,
-  "arch_hit_actor": "None",
-  "arch_hit_component": "None",
-  "side_hit_actor": "<Object '/Game/Levels/MainSet14_MMO.MainSet14_MMO:PersistentLevel.StaticMeshActor_37' (0x000001E332085A00) Class 'StaticMeshActor'>",
-  "capsule_radius": 25.0,
-  "capsule_half_height": 50.0
-}
