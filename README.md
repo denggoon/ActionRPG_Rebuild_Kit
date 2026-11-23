@@ -1,8 +1,10 @@
-# MMO 리빌드 키트
+# ActionRPG 리빌드 키트
 
-**MMO 리빌드 키트는 AI와의 대화를 통해 쌓아 온 게임 기능을 새 PC와 새 AI 세션에서도 재현하고, 그 위에서 개발을 이어가기 위해 만들었습니다.**
+**ActionRPG 리빌드 키트는 AI와의 대화를 통해 쌓아 온 게임 기능을 새 PC와 새 AI 세션에서도 재현하고, 그 위에서 개발을 이어가기 위해 만들었습니다.**
 
 용량이 크거나 공유하기 어려운 원본 그래픽은 마네킹과 목업으로 대체합니다. 키트에는 구현 사양, 핵심 코드와 필수 에셋, 목업 생성 도구, 검증 절차를 담았습니다. 가장 중요한 기준은 이동·전투·카메라 같은 게임 기능을 재현하고 직접 확인할 수 있는 것이며, 이를 전달하는 키트의 용량은 가능한 한 작게 유지합니다.
+
+현재 프로젝트는 로컬 플레이용 액션 RPG입니다.
 
 기능 검증용 마네킹과 시험장을 바탕으로 Unreal Engine 프로젝트를 재구축합니다. 여성·남성 네 체형·주민 다섯 종류의 마네킹과 주요 목업 그래픽은 외부 PC에서 생성합니다.
 
@@ -24,7 +26,7 @@
 pwsh -NoProfile -File ./Tools/Rebuild.ps1 -EngineRoot 'C:/Program Files/Epic Games/UE_5.8' -Blender 'C:/Program Files/Blender Foundation/Blender 5.2/blender.exe' -Package
 ```
 
-3. `Output/Windows/MMO.exe`를 실행합니다. 게임을 종료한 뒤 `pwsh -NoProfile -File ./Tools/verify.ps1`로 카메라·입력·가드·그래픽을 검사합니다. 목업 생성 결과는 `Project/Saved/GeneratedKitArt.json`, 시험장 보고는 `Project/Saved/RebuildBootstrap.json`에 있습니다.
+3. `Output/Windows/ActionRPG.exe`를 실행합니다. 게임을 종료한 뒤 `pwsh -NoProfile -File ./Tools/verify.ps1`로 카메라·입력·가드·그래픽을 검사합니다. 목업 생성 결과는 `Project/Saved/GeneratedKitArt.json`, 시험장 보고는 `Project/Saved/RebuildBootstrap.json`에 있습니다.
 
 카메라 프리셋 저장, 캐릭터 선택, 주민과 지도를 추가로 검사하는 명령입니다.
 
@@ -38,7 +40,7 @@ pwsh -NoProfile -File ./Tools/Rebuild.ps1 -EngineRoot 'C:/Program Files/Epic Gam
 & ./Tools/verify.ps1 -Cases SandboxWall,SandboxTree,SandboxRoof,SandboxColumn1,SandboxColumn2
 ```
 
-각 구조물에서 끄기·전체 페이드·주변 디더링·주변 컷아웃·실루엣을 차례로 확인합니다. 화면은 패키지의 `MMO/Saved/RealCameraOcclusion`에 저장됩니다.
+각 구조물에서 끄기·전체 페이드·주변 디더링·주변 컷아웃·실루엣을 차례로 확인합니다. 화면은 패키지의 `ActionRPG/Saved/RealCameraOcclusion`에 저장됩니다.
 
 [전체 기능 검수 체크리스트](GAMEPLAY_QA_CHECKLIST.md)에서 플레이 확인 항목과 원본 맵 또는 별도 장비가 필요한 항목을 확인할 수 있습니다.
 

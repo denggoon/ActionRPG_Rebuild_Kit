@@ -8,7 +8,7 @@ param(
 $ErrorActionPreference = 'Stop'
 $kit = Split-Path -Parent $PSScriptRoot
 $projectDirectory = Join-Path $kit 'Project'
-$project = Join-Path $projectDirectory 'MMO.uproject'
+$project = Join-Path $projectDirectory 'ActionRPG.uproject'
 $manifest = Get-Content -LiteralPath (Join-Path $kit 'Manifest.json') -Raw | ConvertFrom-Json
 $light = $manifest.format -eq 'MMO_REBUILD_KIT_LIGHT'
 if (!$light -and $manifest.format -ne 'MMO_REBUILD_KIT_FEMALE_PILOT') { throw '재구축 후보 키트에서 실행하세요.' }
@@ -69,7 +69,7 @@ if ($light)
     }
 }
 
-& $builder MMOEditor Win64 Development "-Project=$project" -WaitMutex
+& $builder ActionRPGEditor Win64 Development "-Project=$project" -WaitMutex
 if ($LASTEXITCODE -ne 0) { throw '여성 후보 에디터 컴파일 실패' }
 
 $generator = if ($light) { 'GenerateLightAssets.py' } else { 'GenerateFemale.py' }

@@ -209,7 +209,7 @@ task.automated = True
 task.replace_existing = True
 task.save = True
 tools.import_asset_tasks([task])
-map_data = data('DA_RebuildSandbox', unreal.load_class(None, '/Script/MMO.LocalMapData'), '/Game/UI/Maps')
+map_data = data('DA_RebuildSandbox', unreal.load_class(None, '/Script/ActionRPG.LocalMapData'), '/Game/UI/Maps')
 map_data.set_editor_property('_title', '재구축 기능 시험장')
 map_data.set_editor_property('_minimum', unreal.Vector2D(-8000,-8000))
 map_data.set_editor_property('_worldSize', 16000)

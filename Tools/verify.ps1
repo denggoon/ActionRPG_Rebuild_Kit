@@ -7,8 +7,8 @@ param(
 $ErrorActionPreference = 'Stop'
 $kit = Split-Path -Parent $PSScriptRoot
 if (!$PackageDirectory) { $PackageDirectory = Join-Path $kit 'Output/Windows' }
-$exe = Join-Path $PackageDirectory 'MMO/Binaries/Win64/MMO.exe'
-$saved = Join-Path $PackageDirectory 'MMO/Saved'
+$exe = Join-Path $PackageDirectory 'ActionRPG/Binaries/Win64/ActionRPG.exe'
+$saved = Join-Path $PackageDirectory 'ActionRPG/Saved'
 $report = Join-Path $kit 'Verification'
 New-Item -ItemType Directory -Force -Path $report | Out-Null
 $definitions = @{
