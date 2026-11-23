@@ -3083,8 +3083,8 @@
       "bytes": 335
     },
     "README.md": {
-      "bytes": 2710,
-      "sha256": "fdbcb1555f00e4e07da4643136683f4f73010b9f11a9c67a7ba9ebeab3073ae0"
+      "bytes": 3334,
+      "sha256": "de2c3cc13c657a999703779db2b743f57ca6a0925f3d6033e2423507d839a898"
     },
     "RESOURCE_CONTRACTS.md": {
       "sha256": "91f0370ad6368fbe8d2f9a94a1872716615e0585e39cec2a852ef05e2c8bc37c",
@@ -3171,7 +3171,7 @@
       "sha256": "9a71ab4903af0b452f2339c2046bb66c79914593131fc993fdec982f3cf6041e"
     }
   },
-  "payload_bytes": 65427942,
+  "payload_bytes": 65428566,
   "generated_meshes": {
     "/Game/Characters/Female/SecondaryMotion/Female_SecondaryMotion/SkeletalMeshes/Female_SecondaryMotion": "/Game/Characters/Mannequins/Female_SecondaryMotion",
     "/Game/Characters/Male/Variants/V_3_5_Final/SK_Male_3_5": "/Game/Characters/Mannequins/SK_Male_3_5",
