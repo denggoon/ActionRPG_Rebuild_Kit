@@ -41,12 +41,19 @@ if (!(Get-ChildItem -LiteralPath $sdkIncludes -Directory -ErrorAction SilentlyCo
 }
 if (!(Test-Path -LiteralPath $Blender -PathType Leaf))
 {
-    $missing += 'Blender 5.2.1을 설치하고 -Blender로 blender.exe를 지정하세요.'
+    $missing += 'Blender 5.2.1 이상을 설치하고 -Blender로 blender.exe를 지정하세요.'
 }
 else
 {
-    $version = & $Blender --version | Select-Object -First 1
-    if ($version -notmatch '^Blender 5\.2\.1\b') { $missing += '동일 파츠 재현에 확인된 Blender 5.2.1이 필요합니다.' }
+    $versionLine = & $Blender --version | Select-Object -First 1
+    if ($LASTEXITCODE -ne 0 -or $versionLine -notmatch '^Blender\s+([0-9]+\.[0-9]+\.[0-9]+)\b')
+    {
+        $missing += 'Blender 버전을 확인할 수 없습니다. -Blender에 blender.exe 경로를 지정하세요.'
+    }
+    elseif ([version]$Matches[1] -lt [version]'5.2.1')
+    {
+        $missing += 'Blender 5.2.1 이상이 필요합니다.'
+    }
 }
 if ($missing.Count) { throw ("필수 프로그램이 준비되기 전에는 프로젝트를 재구축할 수 없습니다.`n" + ($missing -join "`n")) }
 

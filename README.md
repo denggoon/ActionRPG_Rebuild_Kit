@@ -32,7 +32,7 @@
 - PowerShell 7
 - Unreal Engine 5.8과 Unreal AutomationTool
 - Visual Studio 2022의 MSVC x64 C++ 빌드 도구와 호환 Windows SDK
-- Blender 5.2.1
+- Blender **5.2.1 이상**. 마네킹 파츠의 기준 해시는 5.2.1로 검증했습니다. 상위 버전에서도 생성된 파츠를 같은 해시로 검사합니다.
 
 1. `C:/ActionRPG/Kit`처럼 쓰기 가능한 짧은 경로에 키트를 풉니다.
 2. 아래 명령을 키트 루트에서 실행합니다. 설치 경로가 다르면 `-EngineRoot`와 `-Blender` 값을 바꿉니다. Codex로 진행하려면 터미널 실행이 가능한 환경에서 키트 폴더를 열고 [재구축 시작 안내](PROJECT_REBUILD_PROMPT.md)를 전달합니다.

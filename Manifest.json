@@ -17,8 +17,8 @@
       "bytes": 5992
     },
     "PROJECT_REBUILD_PROMPT.md": {
-      "sha256": "794b3b1da22f2f61cf8670c17a2fa19111f23961879a70bf41ee5ddf32bbb30e",
-      "bytes": 2301
+      "bytes": 2308,
+      "sha256": "09a5638a745c0986149ccc07b18d1206eba6acf6403c14dd8f345b076bdb1848"
     },
     "Project/AGENTS.md": {
       "sha256": "80d7cf044e784ac3f7e57dc4379f51462c807b9a089cd2cca8e338afc7ab2c1a",
@@ -3085,8 +3085,8 @@
       "bytes": 341
     },
     "README.md": {
-      "bytes": 4864,
-      "sha256": "568bd64a1026c7a16d697dd5d8c1aead922cb2ae22b6ec9e50c2ca5fe0853bfa"
+      "bytes": 5019,
+      "sha256": "5109decc9dd3f5a636012015dabdaa40ad8d6ebab127a317ad528b6f3746208f"
     },
     "RESOURCE_CONTRACTS.md": {
       "sha256": "91f0370ad6368fbe8d2f9a94a1872716615e0585e39cec2a852ef05e2c8bc37c",
@@ -3157,8 +3157,8 @@
       "bytes": 11566
     },
     "Tools/Rebuild.ps1": {
-      "sha256": "35a1f21d4f19bd893ceef1cc00d814fc584bcfa4c22eb51126bac7596deffadd",
-      "bytes": 5543
+      "bytes": 5776,
+      "sha256": "d8d39d82d6d6cb2ee658901f51c9727b490c4211efffca119117cf4ca2e6568d"
     },
     "Tools/bootstrap_mock.py": {
       "sha256": "112763eaf47af65d8031cd42dbd2517011d59d71562565ffc56904f27064ce6d",
@@ -3169,11 +3169,11 @@
       "bytes": 4955
     },
     "GAMEPLAY_QA_CHECKLIST.md": {
-      "bytes": 18392,
-      "sha256": "56782d74937e78603da07188ebca0898b2b1090bbf682fce8cecebe97ee074e0"
+      "bytes": 18399,
+      "sha256": "f3be511272d75f67012e56d6ff57f9e5a5f4d2b6fe55d582bcfdc229ab0bab02"
     }
   },
-  "payload_bytes": 65432908,
+  "payload_bytes": 65433310,
   "generated_meshes": {
     "/Game/Characters/Female/SecondaryMotion/Female_SecondaryMotion/SkeletalMeshes/Female_SecondaryMotion": "/Game/Characters/Mannequins/Female_SecondaryMotion",
     "/Game/Characters/Male/Variants/V_3_5_Final/SK_Male_3_5": "/Game/Characters/Mannequins/SK_Male_3_5",
@@ -3230,7 +3230,7 @@
     "SK_Innkeeper_Resident": "18a1e6d78a077215009d84b4b0518eb23dcbf0b08dc542e94773a8b9f53fd791",
     "SK_Child_Seated": "e2cfd046e50f0fe417210073f4cf88fc93daa2322bfe2801c9596a617b30a12f"
   },
-  "restore_signature": "a530ccca959619a38652e45e77739f53079b9931be3b5ab70ac63474a2cbce03",
+  "restore_signature": "ab175ce73d190222e855d069c108f6004768facfb8bc94ce93983c633d9e74e1",
   "published_at": "2026-11-23T15:51:44.307056+09:00",
   "candidate_sha256": "14fa8b3b424666b7c53bd456885154573f0ad2af60268fe0746eec785c553c79",
   "validation": {
@@ -3238,5 +3238,6 @@
     "independent_build": true,
     "all_features": false
   },
-  "verified_rebuild_executable_sha256": "c6be4fa16a211e947bdb84514b2b5f202f8793f954b40f539ca98b4f0f7daee5"
+  "verified_rebuild_executable_sha256": "c6be4fa16a211e947bdb84514b2b5f202f8793f954b40f539ca98b4f0f7daee5",
+  "blender_minimum": "5.2.1"
 }

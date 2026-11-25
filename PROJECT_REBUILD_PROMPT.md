@@ -4,7 +4,7 @@
 
 Project/AGENTS.md의 코드 지침을 따른다. 거기에 적힌 원본 배포 및 빌드 사본 경로는 작업 중인 키트 사본에 대응시킨다. 외부 재구축의 실제 실행 절차는 이 파일과 README, 리소스 연결은 RESOURCE_CONTRACTS.md를 기준으로 한다.
 
-1. README의 Windows, PowerShell 7, Unreal Engine 5.8, Visual Studio 2022 MSVC x64와 Windows SDK, Blender 5.2.1을 확인한다. 에이전트가 작업 폴더를 읽고 쓰고 로컬 도구를 실행할 수 있어야 한다. 필수 프로그램이 없으면 사용자가 설치하기 전에는 프로젝트를 재구축할 수 없다고 안내한다.
+1. README의 Windows, PowerShell 7, Unreal Engine 5.8, Visual Studio 2022 MSVC x64와 Windows SDK, Blender 5.2.1 이상을 확인한다. 에이전트가 작업 폴더를 읽고 쓰고 로컬 도구를 실행할 수 있어야 한다. 필수 프로그램이 없으면 사용자가 설치하기 전에는 프로젝트를 재구축할 수 없다고 안내한다.
 2. 첫 빌드 전에 Manifest의 파일 해시를 확인한다. 에이전트가 키트 폴더를 수정했다면 생성된 파일과 원본 키트 파일을 구분한다. 작업을 이어갈 때 `PROJECT_STATE.md`의 작업 범위와 로그를 읽는다.
 3. `Tools/Rebuild.ps1 -EngineRoot <실제 UE 경로> -Blender <실제 blender.exe> -Package`를 실행한다. Blender로 여성, 남성 네 체형과 주민 다섯 종류의 파츠를 생성하고 기준 해시를 확인한다. 언리얼 단계가 Rig 명세의 뼈 계층, 기준 자세와 무기 부착점으로 게임용 메시를 만든다. 텍스처 경로에 필요한 가벼운 이미지와 마네킹 재질을 만들고 시험장을 생성한다.
 4. 생성 보고서와 패키지를 확인한다. F5와 F6, 캐릭터 선택 확대 미리보기, 전투와 착석, 여성 머리와 로브, F2 화풍 전환과 캐릭터 재질 조정, F3 카메라 순환, 미니맵 나침반, F1 도움말을 검사한다. 환경과 다른 기능의 판정은 `FEATURE_MATRIX.md`를 기준으로 확인한다.
